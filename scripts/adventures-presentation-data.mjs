@@ -2941,6 +2941,20 @@ export default {
       "source": "pervasive",
       "after": "持续全程",
       "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-421",
+      "surface": "journey",
+      "source": "Journey Endurance Formula",
+      "after": "旅行耐力公式",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-422",
+      "surface": "journey",
+      "source": "Each journey member's maximum Endurance. @actor and other roll data is available. The result is rounded down and never below 0.",
+      "after": "每位旅行成员的耐力上限。可以使用 @actor 及其他掷骰数据。结果向下取整，且不会低于 0。",
+      "disposition": "translated"
     }
   ]
 };

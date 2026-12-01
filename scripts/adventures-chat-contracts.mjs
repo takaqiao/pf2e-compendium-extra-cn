@@ -1,7 +1,8 @@
 // Notification call contracts for Adventures+; the module version is not an activation gate.
 // `shape` is the SHA-256 of the reviewed call's normalized shape (notificationCallShape),
 // so builds that only rename minified names keep matching. `producer` is the enclosing
-// function's name in the reviewed build and is not checked.
+// function's name in the reviewed build and is not checked. An id listed twice accepts
+// both shapes of a reworded call: since 1.2.0, #224 takes its pf2e/sf2e sentence from a variable.
 export default [
   {
     "id": 2,
@@ -50,6 +51,12 @@ export default [
     "method": "warn",
     "producer": "Hl",
     "shape": "95db05232b871c5fef7605efd47d2a1c5f0cc98c1d366282a4cd677255459287"
+  },
+  {
+    "id": 224,
+    "method": "warn",
+    "producer": "lu",
+    "shape": "f4aea56e4aab69aef960aa44df43c8d58752f60e1260802acc0b21d8aaf75501"
   },
   {
     "id": 225,

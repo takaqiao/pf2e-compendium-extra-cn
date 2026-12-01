@@ -128,11 +128,12 @@ test('real Babele merges versioned descriptions with rule text and preserves unk
   }
 }));
 
-test('published Scientist variants translate the official 1.0.0 and 1.0.1 PF/SF descriptions', {
+// The PF2e pack now carries only the 1.2.1 Scientist description; the SF2e pack keeps both older variants.
+test('published Scientist variants translate the official 1.0.0 and 1.0.1 SF descriptions', {
   skip: !(process.env.BABELE_MODULE_ROOT && process.env.ADVENTURES_100_RAW_ROOT && process.env.ADVENTURES_101_RAW_ROOT)
     && 'set BABELE_MODULE_ROOT, ADVENTURES_100_RAW_ROOT and ADVENTURES_101_RAW_ROOT for official source regression',
 }, async () => withBabele(makePack => {
-  for (const edition of ['pf2e', 'sf2e']) {
+  for (const edition of ['sf2e']) {
     const id = `pf2e-team-plus-adventures.${edition}-items`;
     const translations = JSON.parse(readFileSync(new URL(`../compendium/${id}.json`, import.meta.url), 'utf8'));
     const pack = makePack(id, translations);

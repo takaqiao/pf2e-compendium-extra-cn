@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {createAdventuresChat, notificationCallShape, notificationCallsites, sourceCallAt} from '../scripts/adventures-chat.mjs';
+import reviewedContracts from '../scripts/adventures-chat-contracts.mjs';
 import translations from '../scripts/adventures-presentation-data.mjs';
 
 const moduleId = 'pf2e-team-plus-adventures';
@@ -203,6 +206,34 @@ test('all notification templates retain dynamic names and values', () => {
     for (const name of preserved) assert.ok(result.includes(name), `${id}: ${name}`);
   }
 });
+
+test('the set-out warning is recognised in its literal and its system-dependent form', () => {
+  const site = text => notificationCallsites(`function f(e){${text}}`, reviewedContracts).map(row => row.id);
+  assert.deepEqual(site('ui.notifications.warn(`Add characters to the party in the Actors sidebar before setting out.`)'), [224]);
+  assert.deepEqual(site('ui.notifications.warn(`${e} before setting out.`)'), [224]);
+  assert.deepEqual(site('ui.notifications.warn(`${e} before leaving.`)'), []);
+  const chat = createAdventuresChat({game: context(), data: translations});
+  assert.equal(chat.notification(224, 'Add characters to the party in the Actors sidebar before setting out.'), '出发前，请在角色侧边栏中将角色加入队伍。');
+  // Only shown outside pf2e/sf2e, where the adapter is inactive.
+  assert.equal(chat.notification(224, 'Assign characters to the players in User Configuration before setting out.'), null);
+});
+
+// Released Adventures+ builds are not kept in this repository; each variable names a saved copy of
+// dist/pf2e-team-plus-adventures.js, identified by its hash so the test cannot read a different build.
+const adventuresBuilds = [
+  {version: '1.1.3', env: 'ADVENTURES_113_DIST', sha256: '38d933137a11e3a7ffd30ca8ea58b6ed987d27e7d1464d2a45bdebc858b6cf78'},
+  {version: '1.2.1', env: 'ADVENTURES_121_DIST', sha256: '060e19ca69e22f3e45b2e16c21b4daa1995e3f0690456c2f7c78b78714cee1a4'},
+];
+for (const {version, env, sha256} of adventuresBuilds) {
+  const path = process.env[env];
+  test(`every notification contract finds exactly one call in Adventures+ ${version}`, {skip: path ? false : `${env} is not set`}, () => {
+    const bytes = readFileSync(path);
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), sha256);
+    const ids = notificationCallsites(bytes.toString('utf8'), reviewedContracts).map(call => call.id).sort((a, b) => a - b);
+    assert.deepEqual(ids, [...new Set(reviewedContracts.map(contract => contract.id))].sort((a, b) => a - b));
+    assert.equal(ids.length, 17);
+  });
+}
 
 test('creaturedex statistics translate generated numeric suffixes and retain names', () => {
   const game = context();

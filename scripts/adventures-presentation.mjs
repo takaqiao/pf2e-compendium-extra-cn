@@ -170,7 +170,8 @@ export function createAdventuresPresentation({game, data, fromUuid = globalThis.
   }
 
   function settings(root) {
-    for (const [key, surface] of [['bossTurnAutomation', 'boss'], ['creaturedexPartyKnowledge', 'creaturedex']]) {
+    for (const [key, surface] of [['bossTurnAutomation', 'boss'], ['creaturedexPartyKnowledge', 'creaturedex'],
+      ['journeyEnduranceFormula', 'journey']]) {
       const group = root.querySelector(`[name="${MODULE}.${key}"]`)?.closest('.form-group');
       if (group) for (const el of group.querySelectorAll('label,.hint,.notes')) present(el, surface);
     }
