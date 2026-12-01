@@ -7701,6 +7701,30 @@
       "cu825MCImBiSaJTQ": "憎恨魔窟 Abomination Vaults"
     }
   },
+  "pf2e-animal-companions.AC-Advanced-Maneuvers": {
+    "folders": {},
+    "titles": {
+      "B9xO4pLtRMCSoLNG": "撕咬厄运 Worrying Doom",
+      "EVoA5xmVjUUxPMWG": "振奋高洁 Invigorating Nobility",
+      "GU0PFBSV7n5Ge0j8": "蜻蜓俯冲 Dragonfly Swoop"
+    }
+  },
+  "pf2e-animal-companions.AC-Ancestries-and-Class": {
+    "folders": {},
+    "titles": {
+      "0vPoztJIf2GiscEe": "巨蜻蜓 Giant Dragonfly",
+      "G1Y31ZS4A1yv99Ak": "猎犬精 Cu Sith",
+      "gwHzSEKRGcKrHsqS": "独角兽 Unicorn"
+    }
+  },
+  "pf2e-animal-companions.AC-Support": {
+    "folders": {},
+    "titles": {
+      "4LPBQsUeZTE3j0de": "独角兽-支援增益 Unicorn Support Benefit",
+      "d21ssjt6AbL2guYQ": "猎犬精-支援增益 Cu Sith Support Benefit",
+      "hop7JzPCldVWav0R": "巨蜻蜓-支援增益 Giant Dragonfly Support Benefit"
+    }
+  },
   "pf2e-bastion-of-blasphemies.bastion-of-blasphemies": {
     "folders": {},
     "titles": {

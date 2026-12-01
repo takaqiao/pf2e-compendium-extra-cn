@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "4LPBQsUeZTE3j0de": {
+      "name": "独角兽-支援增益 Unicorn Support Benefit",
+      "description": "<p>你的独角兽的角闪耀着珍珠般的神圣光芒，驱散黑暗。直到你的下个回合开始前，你的独角兽发出半径10尺的明亮光照；在此光照中，你和你的打击获得圣洁特征，并享有幽冥符文的效果。</p>"
+    },
+    "d21ssjt6AbL2guYQ": {
+      "name": "猎犬精-支援增益 Cu Sith Support Benefit",
+      "description": "<p>你的猎犬精发出骇人的吠叫，令敌人失魂落魄。直到你的下个回合开始前，当你命中猎犬精触及范围内的生物并对其造成伤害时，目标陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞1}。</p>"
+    },
+    "hop7JzPCldVWav0R": {
+      "name": "巨蜻蜓-支援增益 Giant Dragonfly Support Benefit",
+      "description": "<p>你的巨蜻蜓腾空而起，还可能把敌人一并带走。直到你的下个回合开始前，当你命中巨蜻蜓触及范围内的生物并对其造成伤害时，巨蜻蜓可以以自由动作飞行。若你的巨蜻蜓正使一个生物@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}，它可以带着该生物一同移动，并将所有方格视为困难地形。</p>"
+    }
+  }
+}

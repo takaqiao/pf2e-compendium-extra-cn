@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "B9xO4pLtRMCSoLNG": {
+      "name": "撕咬厄运 Worrying Doom",
+      "description": "<p>猎犬精撕咬一个因它而@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}的生物，将其拖向末路。该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}，且在你的下个回合开始前，其惊惧状态值无法降到1以下。</p>"
+    },
+    "EVoA5xmVjUUxPMWG": {
+      "name": "振奋高洁 Invigorating Nobility",
+      "description": "<p>独角兽以角轻触倒下的贤善之人，将其从死亡边缘拉回。独角兽为一个相邻生物恢复生命值，数值等于你的@Damage[(2d8+@actor.level)[healing,vitality]]{2d8+你的等级}。若目标处于@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}状态，它可以以自由动作站立。之后该生物在10分钟内免疫振奋高洁。</p>"
+    },
+    "GU0PFBSV7n5Ge0j8": {
+      "name": "蜻蜓俯冲 Dragonfly Swoop",
+      "description": "<p>巨蜻蜓飞行，并可以在移动过程中的任意时点进行一次虫颚打击。</p>"
+    }
+  }
+}
