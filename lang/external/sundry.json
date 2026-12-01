@@ -1,0 +1,46 @@
+{
+  "sundry": {
+    "module-settings": {
+      "colorize": {
+        "message": {
+          "choices": {
+            "top-border": "顶部边框"
+          }
+        }
+      },
+      "display": {
+        "voice-activity": {
+          "enabled": {
+            "name": "语音活动 - 启用",
+            "hint": "[需重启] 通过浏览器检测你麦克风的语音活动（不会实际录制任何音频），并在用户所属角色的指示物上显示提示标记；如果该角色没有活动中的指示物，则显示在受控的指示物上"
+          },
+          "threshold": {
+            "name": "语音活动 - 阈值",
+            "hint": "判定语音活动所用的音量阈值，单位为分贝（每位用户单独设置）"
+          }
+        }
+      },
+      "highlight": {
+        "exploration-activities": {
+          "name": "显示探索活动 - GM",
+          "hint": "每当你高亮指示物（默认按键为Alt）时，还会叠加显示代表其探索活动的图标（注意：需要Sequencer模组；修改探索活动的图标即可改变显示内容）"
+        }
+      }
+    },
+    "controls": {
+      "mute-voice-activity": {
+        "name": "语音活动静音",
+        "hint": "静音后，语音活动提示标记不再响应你的声音",
+        "notification": {
+          "muted": "[Sundry] 语音活动已静音",
+          "unmuted": "[Sundry] 语音活动已取消静音"
+        }
+      }
+    },
+    "notification": {
+      "voice-activity": {
+        "notice": "GM启用了语音活动功能，会像Discord那样在你说话时高亮你的指示物。除了根据音量分贝判断何时显示提示标记外，它不会录制、共享或保存任何麦克风或摄像头数据。如需调整阈值，请前往 模组设定 -> Sundry -> 语音活动 - 阈值（也可以将阈值设为0，或禁止访问摄像头和麦克风，这样就不会显示任何提示标记）"
+      }
+    }
+  }
+}
