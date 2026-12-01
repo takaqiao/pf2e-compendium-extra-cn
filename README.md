@@ -16,6 +16,19 @@
 - Hero Action Deck：52 张英雄行动牌、52 张中文卡面、29 条界面文字
 - Adventures+：宿主、诡术师、旅行、首领、生物图鉴与房规
 
+## 第三方模组跟版（v1.0.84）
+
+- Stealthy：1.5.0 的探索隐秘判定窗口、开战确认里的判定按钮和替代技能提示显示中文；1.5.0 改短的几条开战提示，译文跟着改；1.6.1 新增的传奇潜行者提示。
+- Adventures+ 1.2.1 的 PF2e 包：新增压抑恐惧、受骗温顺两个条目，上游删掉的狡黠反应一并删掉；改过原文的条目和日志页按新原文重译；Blessing of the Mortal 统一作「凡人祝福」；新设置「旅行耐力公式」及其说明显示中文。出发前的提示改成先按系统选句子再拼进警告，通知契约补登了新形状，仍显示中文。SF2e 包没动。
+- Sundry 1.13.1：语音活动、探索活动图标等 12 条新界面文字。Sundry 自带 cn.json，`lang/external/sundry.json` 只收它没有的键。
+- Stylish Shop 2.2.0：库存池的掷骰公式与按公式定价共 13 条。商品属性栏和显示属性窗口里的 DMG，zzz_mod_chn 留着英文，改为「伤害」，放在 `stylish-shop-overrides.json`。
+- Animal Companions 7.8：巨蜻蜓、猎犬精、独角兽三个伙伴族裔，加上各自的支援增益和进阶战技，共 9 个条目。这三个包的其余条目仍由 pf2e_compendium_chn 翻译。Babele 按条目合并同一个包的多个文件，Extra 的文件只放这 9 个条目，不带包名和字段映射，chn 已有的译文不受影响。
+- Cinematic Cut-Ins 3.0.5：对决设置新增的「角色限在各自一侧」开关和说明。对决面板其余文字 zzz_mod_chn 也没有，仍是英文。
+
+Sundry 和 Cinematic Cut-Ins 的文件由 `scripts/module-language-files.mjs` 在 `init` 时登记到 Extra 的语言文件，更新后需刷新客户端。
+
+回归测试：`node --test tests/stealthy-i18n.test.mjs tests/adventures-chat.test.mjs tests/adventures-description.test.mjs tests/module-language-files.test.mjs tests/stylish-shop-i18n.test.mjs tests/animal-companions.test.mjs`。对照真实上游的几项要设环境变量才跑：`ADVENTURES_113_DIST`、`ADVENTURES_121_DIST`、`SUNDRY_MODULE_ROOT`、`CUT_INS_MODULE_ROOT` 加 `ZZZ_MOD_CHN_ROOT`、`BABELE_MODULE_ROOT`。
+
 ## Stylish Shop 补译（v1.0.82、v1.0.83）
 
 v1.0.82 补上 Stylish Shop 2.1.1 新增的 61 条界面文字：古玩店主题的文字字段、未鉴定物品上架、按物品类型限制出售、窗口模式、显示属性公式和图标选择器。
