@@ -145,7 +145,7 @@ test('published Scientist variants translate the official 1.0.0 and 1.0.1 SF des
       assert.equal(entry.description.sources[index].source, source.system.description.value);
       const translated = pack.translate(source);
       assert.equal(translated.system.description.value, entry.description.sources[index].translation);
-      const blessing = translated.system.description.value.match(/<p><strong>宿主祝福<\/strong>.*?<\/p>/)?.[0];
+      const blessing = translated.system.description.value.match(/<p><strong>凡人祝福<\/strong>.*?<\/p>/)?.[0];
       assert.ok(blessing, `${edition} ${index}: missing Blessing paragraph`);
       assert.equal(blessing.includes('{释放怪物}'), index === 0);
       assert.equal(pack.translate(translated), translated);
