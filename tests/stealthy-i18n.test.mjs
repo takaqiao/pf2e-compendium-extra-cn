@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import test from 'node:test';
 
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
@@ -71,4 +72,34 @@ test('a different module filter on the same path does not suppress Stealthy regi
   const runtime = environment({languages: [{lang: 'cn', path: languagePath, module: 'other'}]});
   runtime.init();
   assert.equal([...runtime.module.languages].filter(entry => entry.module === STEALTHY_ID).length, 3);
+});
+
+test('combat prompts follow the installed English text and preserve other Chinese translations', async () => {
+  const data = JSON.parse(readFileSync(new URL(languagePath), 'utf8'));
+  const current = data[STEALTHY_ID].startCombat;
+  const english = {
+    unrolled1: '{name} needs to roll initiative before stealth can be evaluated',
+    unrolled2: '{name1} and {name2} need to roll initiative before stealth can be evaluated',
+    unrolled: '{count} needs to roll initiative before stealth can be evaluated',
+    choice: '{message}<p>Do you wish to proceed with combat start?</p>',
+  };
+  const render = async (source, overrides = {}) => {
+    const startCombat = {...current, ...overrides};
+    globalThis.game = {system: {id: 'pf2e'}, modules: new Map([
+      [EXTRA_ID, {active: true}], [STEALTHY_ID, {active: true}],
+    ]), i18n: {lang: 'cn', _fallback: {[STEALTHY_ID]: {startCombat: source}},
+      translations: {[STEALTHY_ID]: {startCombat}}}};
+    for (const hook of hooks.get('i18nInit')) await hook();
+    return startCombat;
+  };
+
+  assert.equal(current.unrolled1, '{name}需要进行先攻检定。');
+  assert.equal(current.choice, '{message}<p>仍要开始战斗吗？</p>');
+  const old = await render(english);
+  assert.equal(old.unrolled1, '{name}需要先进行先攻检定，才能判定隐秘状态。');
+  assert.equal(old.unrolled2, '{name1}和{name2}需要先进行先攻检定，才能判定隐秘状态。');
+  assert.equal(old.unrolled, '{count}名参战者需要先进行先攻检定，才能判定隐秘状态。');
+  assert.equal(old.choice, '{message}<p>是否继续开始战斗？</p>');
+  assert.deepEqual(await render({unrolled1: '{name} needs to roll initiative'}), current);
+  assert.equal((await render(english, {unrolled1: '本团自定提示'})).unrolled1, '本团自定提示');
 });

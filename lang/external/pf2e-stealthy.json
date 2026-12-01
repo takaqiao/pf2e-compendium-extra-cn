@@ -173,7 +173,14 @@
         "disabledLabel": "拉开先攻数值间距（需要已开始战斗）",
         "hint": "保留先攻顺序，同时拉开所有先攻数值的间距。"
       },
-      "endOfList": "列表末尾，方便维护逗号"
+      "endOfList": "列表末尾，方便维护逗号",
+      "explorationCheck": {
+        "avoidLabel": "判定是否察觉避人耳目的角色",
+        "ambushLabel": "判定是否察觉伏击者",
+        "bothLabel": "判定伏击方与避人耳目方能否互相察觉",
+        "naLabel": "无需判定探索时的隐秘状态",
+        "hint": "为所有正在潜行的{type}指示物进行隐秘对抗察觉的检定。"
+      }
     },
     "effects": {
       "stealthy": {
@@ -242,15 +249,37 @@
       "initLabel": "先攻（{stat}）检定：",
       "ineligible": "不符合条件的玩家角色",
       "ineligibleBecause": "这些玩家角色必须使用“避人耳目”活动，才能获得隐秘状态。",
-      "unrolled1": "{name}需要先进行先攻检定，才能判定隐秘状态。",
-      "unrolled2": "{name1}和{name2}需要先进行先攻检定，才能判定隐秘状态。",
-      "unrolled": "{count}名参战者需要先进行先攻检定，才能判定隐秘状态。",
+      "unrolled1": "{name}需要进行先攻检定。",
+      "unrolled2": "{name1}和{name2}需要进行先攻检定。",
+      "unrolled": "{count}名参战者需要进行先攻检定。",
       "proceedTitle": "PF2e Stealthy - 确认开始战斗",
-      "choice": "{message}<p>是否继续开始战斗？</p>"
+      "choice": "{message}<p>仍要开始战斗吗？</p>",
+      "substitute": "（使用{skill}）",
+      "initCheck": "隐秘检定{substitute}：{result}"
     },
     "distractingShadows": {
       "bigger": "潜于阴影：次等掩蔽来自体型更大的生物",
       "maybe": "潜于阴影：次等掩蔽可能来自体型更大的生物？"
+    },
+    "explorationCheck": {
+      "title": "探索隐秘判定",
+      "checkLabel": "检定结果：",
+      "observed": "可见：{count}",
+      "hidden": "藏匿：{count}",
+      "undetected": "无踪：{count}",
+      "createEncounter": "全部加入战斗",
+      "observedEnemies": "可被察觉的敌人",
+      "observedFriendlies": "可被察觉的队员",
+      "reopen": "重新打开判定窗口"
+    },
+    "explorationCheckDialog": {
+      "title": "判定探索时的隐秘状态",
+      "cancel": "暂不进入战斗",
+      "confirm": "将参战者加入战斗",
+      "missingActors": "请先在画布上使用“{clownCar}”，再将参战者加入战斗。",
+      "noticableEnemies": "可被察觉的敌人",
+      "noticableFriendlies": "可被察觉的队员",
+      "stealthResult": "隐秘检定："
     }
   }
 }
