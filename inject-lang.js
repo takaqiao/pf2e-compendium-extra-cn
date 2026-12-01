@@ -1,6 +1,6 @@
 import './scripts/stealthy-i18n.mjs';
 import './scripts/stylish-shop-i18n.mjs';
-import './scripts/sundry-i18n.mjs';
+import './scripts/module-language-files.mjs';
 
 /**
  * Inject external module i18n strings into game.i18n.translations.

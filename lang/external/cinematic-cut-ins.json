@@ -1,0 +1,12 @@
+{
+  "CINEMATIC": {
+    "Versus": {
+      "Label": {
+        "KeepSides": "角色限在各自一侧"
+      },
+      "Hint": {
+        "KeepSides": "开启后，角色图像越到另一侧的部分，会在两侧的分界线处被裁掉。"
+      }
+    }
+  }
+}
