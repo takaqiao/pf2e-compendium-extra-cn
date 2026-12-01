@@ -70,8 +70,9 @@ const EXTERNAL_LANG_SOURCES = [
   'battlezoo-eldamon-legends-pf2e',
   // zzz_mod_chn carries most Stylish Shop strings and Foundry merges its cn.json after Extra's
   // own language files (game.modules order). The keys zzz lacks live in stylish-shop.json,
-  // registered by scripts/stylish-shop-i18n.mjs. The few keys whose English changed in 2.1
-  // are merged here instead: i18nInit runs after every language file, so they replace zzz.
+  // registered by scripts/stylish-shop-i18n.mjs. The few keys whose English changed in 2.1,
+  // and the DMG labels zzz leaves in English, are merged here instead: i18nInit runs after
+  // every language file, so they replace zzz.
   'stylish-shop',
 ];
 // Sources whose file under lang/external/ is not named after the module.

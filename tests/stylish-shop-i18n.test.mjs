@@ -81,8 +81,15 @@ const REWORDED = [
   'settingsCenter.sections.personal.interface.description',
   'settingsCenter.tabs.world.description',
 ];
+// Keys zzz_mod_chn leaves in English although PF2e's own Chinese has a word for them.
+const UNTRANSLATED = [
+  'config.displayStatsDialog.defaults.damage',
+  'ui.statDMG',
+];
+const OVERRIDDEN = [...REWORDED, ...UNTRANSLATED];
 // zzz_mod_chn 13.99's strings for those keys, plus one key 2.1 left alone.
 const ZZZ = {STYLISH_SHOP: {
+  ui: {statDMG: 'DMG'},
   settingsCenter: {
     tabs: {world: {description: '新商店与互动默认值'}},
     sections: {personal: {interface: {description: '在标题栏空间有限时保持角色卡控件紧凑。'}}},
@@ -96,6 +103,7 @@ const ZZZ = {STYLISH_SHOP: {
       sfx: {SHOP_OPEN: '商店打开'},
     },
     identity: {directoryArtHint: '可选覆盖此商店目录卡片上显示的图片。留空则回退到 NPC 立绘（然后是角色头像）。'},
+    displayStatsDialog: {defaults: {damage: 'DMG'}},
   },
 }};
 
@@ -131,12 +139,12 @@ async function initializeLocalization({lang = 'cn', system = 'pf2e', shop = true
   return {native, before, translations, fetched};
 }
 
-test('Stylish Shop 2.1 rewordings replace the zzz_mod_chn strings at i18nInit', async t => {
+test('the override file replaces the zzz_mod_chn strings at i18nInit', async t => {
   t.mock.method(console, 'log', () => {});
   const overrides = await readJson(overridesPath);
   const {native, translations, fetched} = await initializeLocalization();
   assert.deepEqual(fetched, [`modules/${EXTRA_ID}/lang/external/stylish-shop-overrides.json`]);
-  for (const key of REWORDED) {
+  for (const key of OVERRIDDEN) {
     assert.equal(get(translations.STYLISH_SHOP, key), get(overrides.STYLISH_SHOP, key), key);
     assert.notEqual(get(translations.STYLISH_SHOP, key), get(ZZZ.STYLISH_SHOP, key), key);
   }
@@ -153,9 +161,9 @@ test('English clients, other systems and a disabled Stylish Shop keep the zzz_mo
   }
 });
 
-test('the override file holds exactly the reworded keys, and the native file none of them', async () => {
+test('the override file holds exactly the keys zzz_mod_chn gets wrong, and the native file none of them', async () => {
   const overrides = await readJson(overridesPath);
   const native = await readJson(new URL(languagePath));
-  assert.deepEqual(leafPaths(overrides.STYLISH_SHOP).sort(), [...REWORDED].sort());
-  for (const key of REWORDED) assert.equal(get(native.STYLISH_SHOP, key), undefined, key);
+  assert.deepEqual(leafPaths(overrides.STYLISH_SHOP).sort(), [...OVERRIDDEN].sort());
+  for (const key of OVERRIDDEN) assert.equal(get(native.STYLISH_SHOP, key), undefined, key);
 });

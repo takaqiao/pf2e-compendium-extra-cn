@@ -25,7 +25,15 @@
       "identity": {
         "directoryArtHint": "商店目录卡片的可选图片。留空时，若 NPC 立绘是图片就使用它，否则使用角色头像。"
       },
-      "npcArt": "店主立绘"
+      "npcArt": "店主立绘",
+      "displayStatsDialog": {
+        "defaults": {
+          "damage": "伤害"
+        }
+      }
+    },
+    "ui": {
+      "statDMG": "伤害"
     }
   }
 }

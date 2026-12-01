@@ -510,6 +510,23 @@
         "reset": "默认",
         "showPanel": "编辑工具",
         "themeWide": "应用于整个主题"
+      },
+      "stockPool": {
+        "formulaLabel": "掷骰公式",
+        "formulaHint": "使用 2d6 或 1d6 + 2 这样的公式。小数向下取整，负数结果计为 0。库存池中的物品抽完后即停止抽取。按计划轮换库存池时，公式会重新掷骰；「全部补货」会把库存补回上次掷出的数量。",
+        "invalidFormula": "请输入不含 @data 引用的有效数量公式：{formula}",
+        "defaultPriceLabel": "掷出物品的默认价格",
+        "priceLabel": "价格",
+        "priceFormula": "价格公式",
+        "priceCurrency": "货币",
+        "selectPriceCurrency": "选择货币……",
+        "priceHint": "要设为 3d6 × 100 gp，请输入 3d6 * 100 并选择 gp。每件物品各自掷出价格，按该货币的精度和增量取整；负数结果计为 0。应用时保留预览中的价格。按计划轮换库存池时会重新掷骰，「全部补货」则保留原价。这些物品不使用价格浮动，但商店倍率和折扣仍然适用。",
+        "invalidPriceFormula": "请输入不带货币后缀、不含 @data 引用的有效价格公式：{formula}",
+        "unavailablePriceCurrency": "货币不可用：{currency}",
+        "price": {
+          "default": "使用库存池默认值",
+          "source": "源物品价格"
+        }
       }
     },
     "sell": {
