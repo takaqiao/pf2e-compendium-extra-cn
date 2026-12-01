@@ -213,6 +213,7 @@
     "sneak": {
       "observed": "先决条件：处于藏匿或无踪状态",
       "sneakAdept": "精巧潜行",
+      "legendarySneak": "传奇潜行者：无需掩蔽或隐蔽",
       "seesInvisible": "识破无形"
     },
     "seek": {
