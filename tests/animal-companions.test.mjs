@@ -21,6 +21,42 @@ test('the Animal Companions files hold only entries, keyed by document id', () =
   }
 });
 
+test('the dragonfly Strike binds after the NPC slug adapter and defers to an upstream label', async () => {
+  for (const [active, upstreamLabel, shouldBind] of [[true, false, true], [false, false, false], [true, true, false]]) {
+    const hooks = new Map();
+    globalThis.Hooks = {once(name, callback) {
+      if (!hooks.has(name)) hooks.set(name, []);
+      hooks.get(name).push(callback);
+    }};
+    let npcInstalled = false;
+    const bound = [];
+    class Strike {
+      static cleanData(rule) {
+        bound.push({npcInstalled, label: rule.label});
+        return rule;
+      }
+      beforePrepareData() {}
+    }
+    class FlatModifier {beforePrepareData() {}}
+    class Item {prepareRuleElements() {}}
+    globalThis.CONFIG = {Item: {documentClass: Item}};
+    globalThis.game = {
+      system: {id: 'pf2e'}, modules: new Map([['pf2e-animal-companions', {active}]]),
+      i18n: {lang: 'cn', has: () => upstreamLabel}, pf2e: {RuleElements: {all: {Strike, FlatModifier}}},
+    };
+    try {
+      await import(`../scripts/animal-companions-strike.mjs?active=${active}&label=${upstreamLabel}`);
+      Hooks.once('i18nInit', () => {npcInstalled = true;});
+      for (const event of ['init', 'i18nInit']) for (const callback of hooks.get(event)) callback();
+      assert.deepEqual(bound, shouldBind ? [{npcInstalled: true, label: 'PF2E.BattleForm.Attack.Mandible'}] : []);
+    } finally {
+      delete globalThis.Hooks;
+      delete globalThis.CONFIG;
+      delete globalThis.game;
+    }
+  }
+});
+
 // Use an installed Babele release; third-party runtime sources are not vendored into this repository.
 test('Babele adds our entries to chn\'s pack whichever file it loads first', {
   skip: !process.env.BABELE_MODULE_ROOT && 'set BABELE_MODULE_ROOT to a Babele 2.9.1 installation',

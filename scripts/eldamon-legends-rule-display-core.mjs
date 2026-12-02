@@ -1,5 +1,3 @@
-const SOURCE_PREFIX = 'Compendium.battlezoo-eldamon-legends-pf2e.';
-
 function sameValue(left, right) {
   if (left === right) return true;
   if (!left || !right || typeof left !== 'object' || typeof right !== 'object'
@@ -9,7 +7,7 @@ function sameValue(left, right) {
     && keys.every(key => Object.hasOwn(right, key) && sameValue(left[key], right[key]));
 }
 
-export function installEldamonRuleDisplay({ItemClass, classes, bindings, isEnabled}) {
+export function installEldamonRuleDisplay({ItemClass, classes, bindings, isEnabled, sourceModule = 'battlezoo-eldamon-legends-pf2e'}) {
   const prototype = ItemClass?.prototype;
   const own = prototype && Object.getOwnPropertyDescriptor(prototype, 'prepareRuleElements');
   const prepareRules = prototype?.prepareRuleElements;
@@ -25,7 +23,7 @@ export function installEldamonRuleDisplay({ItemClass, classes, bindings, isEnabl
   }));
   const rows = new Map();
   for (const row of bindings) {
-    if (!row.sourceId.startsWith(SOURCE_PREFIX) || !['FlatModifier', 'Strike'].includes(row.rule.key)) continue;
+    if (!row.sourceId.startsWith(`Compendium.${sourceModule}.`) || !['FlatModifier', 'Strike'].includes(row.rule.key)) continue;
     try {
       const normalized = classes[row.rule.key].cleanData(structuredClone(row.rule));
       if (!normalized || typeof normalized !== 'object' || Array.isArray(normalized)
