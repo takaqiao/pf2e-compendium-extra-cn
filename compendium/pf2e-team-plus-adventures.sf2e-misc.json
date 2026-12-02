@@ -399,7 +399,7 @@
     },
     "E02tu8HPGfEPc3p4": {
       "name": "怪物精力 Monstrous Vigor",
-      "description": "<p>你的怪物拥有惊人的运动能力。你@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}至多等于你的速度的距离，然后@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}或@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}。</p>"
+      "description": "<p>你的怪物拥有惊人的运动能力。当你以单个动作@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}或@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}时，仍可以进行起始的@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}，但该动作获得绝技和潜能特征。</p>"
     },
     "E9CLWaNP0QjvV8fe": {
       "name": "热病战栗 Fever Shiver",
@@ -827,7 +827,7 @@
     },
     "SmbSt89u47RJJK6W": {
       "name": "惑敌伏击 Confounding Waylay",
-      "description": "<p>生物很难挣脱你的诡计之网。当你用狡黠伏击反应成功打击一个受骗状态值已达到其上限的敌人时，该生物陷入@UUID[Compendium.sf2e.conditions.yblD8fOR1J8rDwEQ]{困惑}1轮。若该生物不再受骗，此困惑自动结束。</p>"
+      "description": "<p>生物很难挣脱你的诡计之网。当你用狡黠伏击反应成功打击一个受骗状态值已达到其上限的敌人时，该生物必须进行一次@Check[will|against:spell]{对抗你法术DC的意志豁免}。豁免失败的生物陷入@UUID[Compendium.sf2e.conditions.yblD8fOR1J8rDwEQ]{困惑}1轮；若大失败，则改为陷入困惑[[/r 1d4 #Rounds confused]]{1d4轮}。若该生物不再受骗，此困惑自动结束。</p>"
     },
     "SsTK8Qgtcrk2fNGP": {
       "name": "瞬时效果：费解谜语（诡术师） Ephemeral Effect: Perplexing Riddle (Trickster)",
@@ -1021,7 +1021,7 @@
     },
     "XVI2R9rDmLWxEKFD": {
       "name": "内在怪物 The Monster Within",
-      "description": "<p>每一次小小的挫折，都会给你深埋体内的东西一个向外爬出的机会。你无法减轻或规避自己宿主能力的情绪、恐惧或心灵效果。</p><p>当你受到等于或超过你等级两倍的伤害时，你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}；若你已经处于躁郁状态，则躁郁状态值增加1。如果你以怪物形态开始回合，且在你的下个回合开始前没有采取敌对行动，你的躁郁状态值增加1。</p><p>当你处于凡人形态且具有躁郁状态时，在每个回合结束时，你必须尝试一次@Check[flat|showDC:none|traits:monster-within|dc:resolve(5+@actor.flags.sf2e.frustrated)]{DC为5 + 你的躁郁状态值}的纯骰检定。若纯骰检定失败，你便失去控制，立即变为怪物形态，并使躁郁状态值增加1。你可以选择在此检定中自动失败。你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.7mb6j31vBk3ZqUA1]{释放怪物}动作与@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.nGrOVlTxvmz43zak]{争夺控制}反应。</p>",
+      "description": "<p>每一次小小的挫折，都会给你深埋体内的东西一个向外爬出的机会。你无法减轻或规避自己宿主能力的情绪、恐惧或心灵效果。你的怪物形态是一种变形效果。</p><p>当你受到等于或超过你等级两倍的伤害时，你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}；若你已经处于躁郁状态，则躁郁状态值增加1。如果你以怪物形态开始回合，且在你的下个回合开始前没有采取敌对行动，你的躁郁状态值增加1。</p><p>当你处于凡人形态且具有躁郁状态时，在每个回合结束时，你必须尝试一次@Check[flat|showDC:none|traits:monster-within|dc:resolve(5+@actor.flags.sf2e.frustrated)]{DC为5 + 你的躁郁状态值}的纯骰检定。若纯骰检定失败，你便失去控制，立即变为怪物形态，并使躁郁状态值增加1，即使你本轮已经提高过躁郁状态值也是如此。你可以选择在此检定中自动失败，而不必掷这次纯骰检定。你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.7mb6j31vBk3ZqUA1]{释放怪物}动作与@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.nGrOVlTxvmz43zak]{争夺控制}反应。</p>",
       "adventuresText": [
         {
           "path": [
@@ -1038,8 +1038,8 @@
             3,
             "text"
           ],
-          "source": "You immediately transform into your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.RVW4jEY3Gd4dri1a]{monster form} and increase your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.CfeBcwR1XPkOlWMd]{frustrated} condition by 1.",
-          "translation": "你立即变为@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.RVW4jEY3Gd4dri1a]{怪物形态}，并使你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.CfeBcwR1XPkOlWMd]{躁郁}状态值增加1。"
+          "source": "You immediately transform into your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.RVW4jEY3Gd4dri1a]{monster form} and increase your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.CfeBcwR1XPkOlWMd]{frustrated} condition by 1, even if you already increased your frustrated condition this round.",
+          "translation": "你立即变为@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.RVW4jEY3Gd4dri1a]{怪物形态}，并使你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.CfeBcwR1XPkOlWMd]{躁郁}状态值增加1，即使你本轮已经提高过躁郁状态值也是如此。"
         },
         {
           "path": [
@@ -1047,8 +1047,8 @@
             4,
             "text"
           ],
-          "source": "You keep control of your monster. You can still choose to get an automatic failure to transform.",
-          "translation": "你维持住了对怪物的控制。你仍可选择自动失败以变身。"
+          "source": "You keep control of your monster.",
+          "translation": "你维持住了对怪物的控制。"
         }
       ]
     },
@@ -1861,7 +1861,7 @@
     },
     "wvZxkCAUwwKETzzG": {
       "name": "释放恐怖 Release Horrors",
-      "description": "<p>你释放出狂舞的肢体、内脏或更骇人的东西，撕裂敌人。你对@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内的所有生物造成@Damage[(4+floor((@actor.level-7)/2))d10[bludgeoning]|options:area-damage]{4d10钝击}、@Damage[(4+floor((@actor.level-7)/2))d10[piercing]|options:area-damage]{穿刺}或@Damage[(4+floor((@actor.level-7)/2))d10[slashing]|options:area-damage]{挥砍}伤害，目标可进行@Check[reflex|against:class|basic]{对抗你职业DC的基础反射豁免}。豁免大失败的生物还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。</p><p>到9级及其后的每2级，伤害增加1d10。</p>"
+      "description": "<p>你释放出狂舞的肢体、内脏或更骇人的东西，撕裂敌人。你对@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内的所有生物造成@Damage[(4+floor((@actor.level-7)/2))d10[bludgeoning]|options:area-damage]{4d10钝击}、@Damage[(4+floor((@actor.level-7)/2))d10[piercing]|options:area-damage]{穿刺}或@Damage[(4+floor((@actor.level-7)/2))d10[slashing]|options:area-damage]{挥砍}伤害，目标可进行@Check[reflex|against:class|basic]{对抗你职业DC的基础反射豁免}。豁免大失败的生物还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。然后你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态值增加1。</p><p>到9级及其后的每2级，伤害增加1d10。</p>"
     },
     "xBN0xuc8K2PjOQIE": {
       "name": "效果：我还没完 Effect: I’m Not Finished",

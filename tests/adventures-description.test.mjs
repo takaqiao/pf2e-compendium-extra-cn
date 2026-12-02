@@ -128,31 +128,34 @@ test('real Babele merges versioned descriptions with rule text and preserves unk
   }
 }));
 
-// The PF2e pack now carries only the 1.2.1 Scientist description; the SF2e pack keeps both older variants.
-test('published Scientist variants translate the official 1.0.0 and 1.0.1 SF descriptions', {
-  skip: !(process.env.BABELE_MODULE_ROOT && process.env.ADVENTURES_100_RAW_ROOT && process.env.ADVENTURES_101_RAW_ROOT)
-    && 'set BABELE_MODULE_ROOT, ADVENTURES_100_RAW_ROOT and ADVENTURES_101_RAW_ROOT for official source regression',
-}, async () => withBabele(makePack => {
-  for (const edition of ['sf2e']) {
-    const id = `pf2e-team-plus-adventures.${edition}-items`;
-    const translations = JSON.parse(readFileSync(new URL(`../compendium/${id}.json`, import.meta.url), 'utf8'));
-    const pack = makePack(id, translations);
-    for (const [index, rawRoot] of [process.env.ADVENTURES_100_RAW_ROOT, process.env.ADVENTURES_101_RAW_ROOT].entries()) {
+for (const [version, rawRoot, heading] of [
+  ['1.0.0', process.env.ADVENTURES_100_RAW_ROOT, '宿主祝福'],
+  ['1.0.1', process.env.ADVENTURES_101_RAW_ROOT, '宿主祝福'],
+  ['1.2.1', process.env.ADVENTURES_121_RAW_ROOT, '凡人祝福'],
+]) {
+  test(`published Scientist descriptions match both editions of Adventures+ ${version}`, {
+    skip: !(process.env.BABELE_MODULE_ROOT && rawRoot) && 'set BABELE_MODULE_ROOT and the official Adventures+ raw root',
+  }, async () => withBabele(makePack => {
+    for (const edition of ['pf2e', 'sf2e']) {
+      const id = `pf2e-team-plus-adventures.${edition}-items`;
+      const translations = JSON.parse(readFileSync(new URL(`../compendium/${id}.json`, import.meta.url), 'utf8'));
+      const pack = makePack(id, translations);
       const docs = JSON.parse(readFileSync(resolve(rawRoot, `${edition}-items.json`), 'utf8')).docs;
       const source = docs.find(item => item.name === 'Scientist');
       const before = structuredClone(source);
-      const entry = translations.entries[source._id];
-      assert.equal(entry.description.sources[index].source, source.system.description.value);
+      const row = translations.entries[source._id].description.sources.find(row => row.source === source.system.description.value);
+      assert.ok(row, `${edition}: missing official ${version} source`);
       const translated = pack.translate(source);
-      assert.equal(translated.system.description.value, entry.description.sources[index].translation);
-      const blessing = translated.system.description.value.match(/<p><strong>凡人祝福<\/strong>.*?<\/p>/)?.[0];
-      assert.ok(blessing, `${edition} ${index}: missing Blessing paragraph`);
-      assert.equal(blessing.includes('{释放怪物}'), index === 0);
+      assert.equal(translated.system.description.value, row.translation);
+      const blessing = row.translation.split('<p>').find(paragraph => paragraph.startsWith(`<strong>${heading}</strong>`));
+      assert.ok(blessing, `${edition}: missing ${heading} paragraph`);
+      assert.equal(blessing.includes('{释放怪物}'), version === '1.0.0');
+      assert.equal(blessing.includes('使用动作'), version === '1.2.1');
       assert.equal(pack.translate(translated), translated);
       assert.deepEqual(source, before);
       const unknown = structuredClone(source);
       unknown.system.description.value += '<p>Future change.</p>';
       assert.equal(pack.translate(unknown).system.description.value, unknown.system.description.value);
     }
-  }
-}));
+  }));
+}

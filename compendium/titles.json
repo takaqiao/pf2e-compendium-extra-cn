@@ -7704,8 +7704,8 @@
   "pf2e-animal-companions.AC-Advanced-Maneuvers": {
     "folders": {},
     "titles": {
-      "B9xO4pLtRMCSoLNG": "撕咬厄运 Worrying Doom",
-      "EVoA5xmVjUUxPMWG": "振奋高洁 Invigorating Nobility",
+      "B9xO4pLtRMCSoLNG": "毁灭忧患 Worrying Doom",
+      "EVoA5xmVjUUxPMWG": "激励贵人 Invigorating Nobility",
       "GU0PFBSV7n5Ge0j8": "蜻蜓俯冲 Dragonfly Swoop"
     }
   },
@@ -7713,7 +7713,7 @@
     "folders": {},
     "titles": {
       "0vPoztJIf2GiscEe": "巨蜻蜓 Giant Dragonfly",
-      "G1Y31ZS4A1yv99Ak": "猎犬精 Cu Sith",
+      "G1Y31ZS4A1yv99Ak": "犬妖精 Cu Sith",
       "gwHzSEKRGcKrHsqS": "独角兽 Unicorn"
     }
   },
@@ -7721,7 +7721,7 @@
     "folders": {},
     "titles": {
       "4LPBQsUeZTE3j0de": "独角兽-支援增益 Unicorn Support Benefit",
-      "d21ssjt6AbL2guYQ": "猎犬精-支援增益 Cu Sith Support Benefit",
+      "d21ssjt6AbL2guYQ": "犬妖精-支援增益 Cu Sith Support Benefit",
       "hop7JzPCldVWav0R": "巨蜻蜓-支援增益 Giant Dragonfly Support Benefit"
     }
   },
@@ -9975,7 +9975,6 @@
       "31Ul74fkj6meKof4": "双人搭档 Double Act",
       "34ELinj7Nz7fuukv": "英勇恢复 Heroic Recovery",
       "35KUmM61w0bAVheZ": "困住猎物 Trap Prey",
-      "3Ny5y5h4rqyQxhIL": "狡黠反应 Cunning Reactions",
       "3c2mOvxBgzevD35J": "垂钓 Go Fishing",
       "3e14e8L7Gd7Yaq2z": "复仇打击 Avenging Strike",
       "432vAf5euwHMz0wb": "转眼不见 Now You Don’t",
@@ -10076,10 +10075,12 @@
       "KpdB9GAd4OBMkKxt": "效果：魔法鱼（威吓） Effect: Magic Fish (Intimidation)",
       "KuLyrVPaipjskeWD": "多样诡计 Ruse Diversity",
       "KxysfUjPZGjkvQ3w": "杂兵 Underling",
+      "LBZpvpnIAaBK933j": "负担计数器 Burden Counter",
       "LN2Qg1siq5AGhzuL": "打破第四面墙 Fourth Wall Break",
       "LRfG71l2UXHrjDsU": "怪物能力 Monster Ability",
       "LYSKHiEufdBiG5hP": "随时欢迎 Always Welcome",
       "LYqufFBfSWyqjgkf": "失控 Overwhelmed",
+      "LaW1SgkX4oavXfwc": "压抑恐惧 Stifle Dread",
       "LgC5ooD3yDhipthI": "惊不惊喜 Surprise, Surprise",
       "Lprzw4X9Sn5Qghk7": "爆裂 Volatile",
       "LvfnfRJ4MtGAFdK0": "回忆知识（生物图鉴） Recall Knowledge (Creaturedex)",
@@ -10289,6 +10290,7 @@
       "tKxJwXkxkVK9SlBu": "自由奔跑 Free Running",
       "tjDINkMVIK0Lu0Ux": "故乡回忆 Memories of Home",
       "tlTps7nkIyDDuFan": "恐惧值 Dread",
+      "tpbAfjZ2zCwiUMt3": "受骗温顺 Duped and Docile",
       "txkpjDUWsEPXdXtj": "延伸挥击 Vaulting Swing",
       "tybpCDdpAk6dtcSW": "巨型怪物 Huge Monster",
       "uWWOv5uQvKSfLrg4": "改变命运 Change Fate",

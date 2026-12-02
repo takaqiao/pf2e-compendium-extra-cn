@@ -147,7 +147,7 @@
     },
     "27VMu4Akwhi2KbGy": {
       "name": "谜团 Enigma",
-      "description": "<p>你为何要做那些事？任何解释真的能让人满意吗？世上有已知与未知，而在两者之外，还有更多事物。你是谜团的化身，朦胧的来历与隐秘的动机赋予你令人惊异的力量。</p><p><strong>传承</strong> 异能</p><p><strong>诡计技能</strong> 神秘</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.vLzFcIaSXs7YTIqJ]{传讯术}；1环：@UUID[Compendium.pf2e.spells-srd.pBevG6bSQOiyflev]{迷惑术}；2环：@UUID[Compendium.pf2e.spells-srd.GF7mOra8KPTW5Ggb]{损友难防}；3环：@UUID[Compendium.pf2e.spells-srd.GurWFDj4IjKv73kL]{词库摘除}；4环：@UUID[Compendium.pf2e.spells-srd.FwW2asotQE8dH1WP]{虚空低语}；5环：@UUID[Compendium.pf2e.spells-srd.mcck9womUsTf07nP]{舌音术}；6环：@UUID[Compendium.sf2e.spells.WPXzPl7YbMEIGWfi]{假像术}；7环：@UUID[Compendium.pf2e.spells-srd.gMbrNFKz9NP3TR4s]{不竭猜忌}；8环：@UUID[Compendium.pf2e.spells-srd.y2cQYLr5mljDSu1G]{无休监控}；9环：@UUID[Compendium.pf2e.spells-srd.HHCgEEkeeShVQf8d]{二重身}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.KIB2sgklcpLwtB8i]{费解谜语}</p><p><strong>惯用手法</strong> 你的心理把戏令敌人摸不着头脑。当一个受骗的生物受到你创造的心灵效果影响时，你对抗该生物的AC获得等于其受骗状态值的环境加值。如果该心灵效果没有持续时间，或持续时间短于1轮，则此AC环境加值持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.gPGU6FlqTYyyBXCq]{效果：谜团惯用手法}</p>",
+      "description": "<p>你为何要做那些事？任何解释真的能让人满意吗？世上有已知与未知，而在两者之外，还有更多事物。你是谜团的化身，朦胧的来历与隐秘的动机赋予你令人惊异的力量。</p><p><strong>传承</strong> 异能</p><p><strong>诡计技能</strong> 神秘</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.vLzFcIaSXs7YTIqJ]{传讯术}；1环：@UUID[Compendium.pf2e.spells-srd.Item.pBevG6bSQOiyflev]{迷惑术}；2环：@UUID[Compendium.pf2e.spells-srd.Item.GF7mOra8KPTW5Ggb]{损友难防}；3环：@UUID[Compendium.pf2e.spells-srd.Item.GurWFDj4IjKv73kL]{词库摘除}；4环：@UUID[Compendium.pf2e.spells-srd.Item.FwW2asotQE8dH1WP]{虚空低语}；5环：@UUID[Compendium.pf2e.spells-srd.Item.mcck9womUsTf07nP]{舌音术}；6环：@UUID[Compendium.sf2e.spells.WPXzPl7YbMEIGWfi]{假像术}；7环：@UUID[Compendium.pf2e.spells-srd.Item.gMbrNFKz9NP3TR4s]{不竭猜忌}；8环：@UUID[Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G]{无休监控}；9环：@UUID[Compendium.pf2e.spells-srd.Item.HHCgEEkeeShVQf8d]{二重身}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.KIB2sgklcpLwtB8i]{费解谜语}</p><p><strong>惯用手法</strong> 你的心理把戏令敌人摸不着头脑。当一个受骗的生物受到你创造的心灵效果影响时，你对抗该生物的AC获得等于其受骗状态值的环境加值。如果该心灵效果没有持续时间，或持续时间短于1轮，则此AC环境加值持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.gPGU6FlqTYyyBXCq]{效果：谜团惯用手法}</p>",
       "adventuresText": [
         {
           "path": [
@@ -175,7 +175,7 @@
     },
     "31Ul74fkj6meKof4": {
       "name": "双人搭档 Double Act",
-      "description": "<p>盟友的一次配合移动能带来极大帮助，尤其是在它为你创造破绽的时候。</p><p><strong>技能提升</strong> 你的特技熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.5XwTj6DBX2a2q97E]{翻滚协作}</p><p><strong>狡黠伏击触发条件</strong> 你的盟友@UUID[Compendium.sf2e.actions.UHpkTuCtyaPqiCAB]{快步}进入与一个生物邻接的空间。</p><p><strong>愚弄伎俩</strong> 如果你的@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}将触发受骗生物的反应，该生物在该反应中的攻击检定与技能检定承受等于其受骗状态值的环境减值。</p>",
+      "description": "<p>盟友的一次配合移动能带来极大帮助，尤其是在它为你创造破绽的时候。</p><p><strong>技能提升</strong> 你的特技熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.5XwTj6DBX2a2q97E]{翻滚协作}</p><p><strong>狡黠伏击触发条件</strong> 你的盟友@UUID[Compendium.sf2e.actions.UHpkTuCtyaPqiCAB]{快步}进入与一个生物邻接的空间。</p><p><strong>愚弄伎俩</strong> 如果你的@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}将触发受骗生物的反应，该生物在该反应中的攻击检定与技能检定承受等于其受骗状态值的环境减值。</p>",
       "prerequisites": [
         {
           "value": "特技受训"
@@ -209,10 +209,6 @@
     "35KUmM61w0bAVheZ": {
       "name": "困住猎物 Trap Prey",
       "description": "<p><strong>频率</strong> 每轮一次</p><p><strong>触发</strong> 首领使一个生物陷入@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}状态。</p><hr /><p>首领尝试用蛛网、藤蔓或其他手段困住敌人。目标必须进行一次@Check[reflex|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]。无论结果如何，若首领的破绽被触发，此效果便立即结束。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 首领可以立即将触发此能力的状态改为持续至某个生物花费一个@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{交互}动作结束该状态，取代通常的持续时间。以这种方式施加状态时，首领无须继续维持相应情况或需求，例如擒拿所需的空闲手。</p><p><strong>失败</strong> 如同成功，但生物无法通过交互结束该状态。被困生物可以通过@Check[athletics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]或@Check[acrobatics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]尝试@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}，其他生物则可以通过一次成功的@Check[athletics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]尝试解救被困生物。</p><p><strong>大失败</strong> 如同失败，但所有解救被困生物的尝试均承受–2状态减值。</p>"
-    },
-    "3Ny5y5h4rqyQxhIL": {
-      "name": "狡黠反应 Cunning Reactions",
-      "description": "<p>机敏的反应正是狡黠的体现。在你的每个回合开始、恢复动作时，你获得一个额外反应，只能用于进行@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}。</p>"
     },
     "3c2mOvxBgzevD35J": {
       "name": "垂钓 Go Fishing",
@@ -491,7 +487,7 @@
     },
     "5bBgLLXLVdLNm4tM": {
       "name": "精魂密谋 Conspiring Spirits",
-      "description": "<p>精魂不仅能够预言，也能参与密谋。</p><p><strong>技能提升</strong> 你的先决条件技能熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.fvYwsHM9O1twQa5N]{请教精魂}</p><p><strong>狡黠伏击触发条件</strong> 你与一个曾通过请教精魂了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。</p><p><strong>愚弄伎俩</strong> 对于你通过请教精魂了解的受骗生物，你对抗其打击的防御等级获得等于其受骗状态值的环境加值。这仅适用于你使用请教精魂之后与该生物的首次遭遇。</p><p></p>",
+      "description": "<p>精魂不仅能够预言，也能参与密谋。</p><p><strong>技能提升</strong> 你的先决条件技能熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.fvYwsHM9O1twQa5N]{请教精魂}</p><p><strong>狡黠伏击触发条件</strong> 你与一个曾通过请教精魂了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。</p><p><strong>愚弄伎俩</strong> 对于你通过请教精魂了解的受骗生物，你对抗其打击的防御等级获得等于其受骗状态值的环境加值。这仅适用于你使用请教精魂之后与该生物的首次遭遇。</p><p></p>",
       "prerequisites": [
         {
           "value": "自然、神秘或宗教专家"
@@ -517,8 +513,8 @@
             0,
             "text"
           ],
-          "source": "When you end your turn during an encounter with a creature you previously learned about using @UUID[Compendium.pf2e.feats-srd.fvYwsHM9O1twQa5N]{Consult the Spirits}. After you use @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{Cunning Waylay} with this trigger, you cannot do so again unless you Consult the Spirits about the creature again.",
-          "translation": "你与一个曾通过@UUID[Compendium.pf2e.feats-srd.fvYwsHM9O1twQa5N]{请教精魂}了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。"
+          "source": "When you end your turn during an encounter with a creature you previously learned about using @UUID[Compendium.pf2e.feats-srd.Item.fvYwsHM9O1twQa5N]{Consult the Spirits}. After you use @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{Cunning Waylay} with this trigger, you cannot do so again unless you Consult the Spirits about the creature again.",
+          "translation": "你与一个曾通过@UUID[Compendium.pf2e.feats-srd.Item.fvYwsHM9O1twQa5N]{请教精魂}了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。"
         },
         {
           "path": [
@@ -539,8 +535,8 @@
             0,
             "text"
           ],
-          "source": "When you end your turn during an encounter with a creature you previously learned about using @UUID[Compendium.pf2e.feats-srd.fvYwsHM9O1twQa5N]{Consult the Spirits}. After you use @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{Cunning Waylay} with this trigger, you cannot do so again unless you Consult the Spirits about the creature again.",
-          "translation": "你与一个曾通过@UUID[Compendium.pf2e.feats-srd.fvYwsHM9O1twQa5N]{请教精魂}了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。"
+          "source": "When you end your turn during an encounter with a creature you previously learned about using @UUID[Compendium.pf2e.feats-srd.Item.fvYwsHM9O1twQa5N]{Consult the Spirits}. After you use @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{Cunning Waylay} with this trigger, you cannot do so again unless you Consult the Spirits about the creature again.",
+          "translation": "你与一个曾通过@UUID[Compendium.pf2e.feats-srd.Item.fvYwsHM9O1twQa5N]{请教精魂}了解的生物处于同一遭遇中，并结束你的回合。以此条件触发@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次针对该生物请教精魂，否则不能再次如此触发。"
         },
         {
           "path": [
@@ -765,7 +761,7 @@
     },
     "8bYmQfeUVwz4klYp": {
       "name": "万众瞩目 All Eyes On Me",
-      "description": "<p>只要你有需要，你就能一直成为众人关注的焦点。</p><p><strong>技能提升</strong> 你的表演熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.4UXyMtXLaOxuH6Js]{注目表演}</p><p><strong>狡黠伏击</strong> <strong>触发</strong> 你使用注目表演对一个生物成功@UUID[Compendium.sf2e.actions.GkmbTGfg8KcgynOA]{分神}。</p><p><strong>愚弄伎俩</strong> 当你对处于受骗状态的生物使用分神时，藏匿状态的持续轮数等于其受骗状态值，取代通常的持续时间；除非处于藏匿状态的生物对目标或其盟友使用敌对动作，否则藏匿状态不会自动结束。</p>",
+      "description": "<p>只要你有需要，你就能一直成为众人关注的焦点。</p><p><strong>技能提升</strong> 你的表演熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.4UXyMtXLaOxuH6Js]{注目表演}</p><p><strong>狡黠伏击</strong> <strong>触发</strong> 你使用注目表演对一个生物成功@UUID[Compendium.sf2e.actions.GkmbTGfg8KcgynOA]{分神}。</p><p><strong>愚弄伎俩</strong> 当你对处于受骗状态的生物使用分神时，藏匿状态的持续轮数等于其受骗状态值，取代通常的持续时间；除非处于藏匿状态的生物对目标或其盟友使用敌对动作，否则藏匿状态不会自动结束。</p>",
       "prerequisites": [
         {
           "value": "表演受训"
@@ -813,7 +809,7 @@
     },
     "8kwdi7vCfhSu8afr": {
       "name": "正是在下 T’was I",
-      "description": "<p>受害者经历过的每一件坏事，幕后黑手都是你。</p><p><strong>技能提升</strong> 你的欺骗熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{披露诡术}</p><p><strong>狡黠伏击触发</strong> 你通过@UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。</p><p><strong>愚弄伎俩</strong> 你使用披露诡术的欺骗检定获得等于目标受骗状态值的状态加值。</p>",
+      "description": "<p>受害者经历过的每一件坏事，幕后黑手都是你。</p><p><strong>技能提升</strong> 你的欺骗熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{披露诡术}</p><p><strong>狡黠伏击触发</strong> 你通过@UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。</p><p><strong>愚弄伎俩</strong> 你使用披露诡术的欺骗检定获得等于目标受骗状态值的状态加值。</p>",
       "prerequisites": [
         {
           "value": "欺骗大师"
@@ -839,8 +835,8 @@
             0,
             "text"
           ],
-          "source": "When you frighten a creature through @UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{Reveal Machinations}.",
-          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。"
+          "source": "When you frighten a creature through @UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{Reveal Machinations}.",
+          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。"
         },
         {
           "path": [
@@ -861,8 +857,8 @@
             0,
             "text"
           ],
-          "source": "When you frighten a creature through @UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{Reveal Machinations}.",
-          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。"
+          "source": "When you frighten a creature through @UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{Reveal Machinations}.",
+          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.Item.XZcd1wFHy111klu2]{披露诡术}使一个生物惊惧。"
         },
         {
           "path": [
@@ -1008,7 +1004,7 @@
     },
     "AzCWhDtxHm9Z8GUh": {
       "name": "疑惧之影 Shadow of a Doubt",
-      "description": "<p>阴影尤其擅长散播恐惧与怀疑。</p><p><strong>技能提升</strong> 你的隐秘熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.N7IsnLDFt73r7x56]{暗影印记}</p><p><strong>狡黠伏击触发</strong> 你的回合开始时，你对一个生物处于@UUID[Compendium.sf2e.conditions.iU0fEDdBp3rXpTMC]{藏匿}或@UUID[Compendium.sf2e.conditions.VRSef5y1LmL2Hkjf]{无踪}状态。</p><p><strong>愚弄伎俩</strong> 处于藏匿状态时对受骗生物进行打击，你不会立即变为可见，而是改为在回合结束时变为可见；若你本可因其他原因继续藏匿，则仍保持藏匿（由主持人裁定）。</p>",
+      "description": "<p>阴影尤其擅长散播恐惧与怀疑。</p><p><strong>技能提升</strong> 你的隐秘熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.N7IsnLDFt73r7x56]{暗影印记}</p><p><strong>狡黠伏击触发</strong> 你的回合开始时，你对一个生物处于@UUID[Compendium.sf2e.conditions.iU0fEDdBp3rXpTMC]{藏匿}或@UUID[Compendium.sf2e.conditions.VRSef5y1LmL2Hkjf]{无踪}状态。</p><p><strong>愚弄伎俩</strong> 处于藏匿状态时对受骗生物进行打击，你不会立即变为可见，而是改为在回合结束时变为可见；若你本可因其他原因继续藏匿，则仍保持藏匿（由主持人裁定）。</p>",
       "prerequisites": [
         {
           "value": "隐秘受训"
@@ -1066,11 +1062,11 @@
     },
     "Bw0jSzyK8wQc2GrW": {
       "name": "乱世客 Pandemon",
-      "description": "<p>你别无追求，只为混乱而制造混乱。在这个充满规则与法律的世界，你认为只有自己才是真正自由的人——只要别人愿意学习，你也乐意与他们分享这份自由。</p><p><strong>传承</strong> 奥术</p><p><strong>诡计技能</strong> 奥法</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.5gophZ4AOKW4VW27]{相位矢}；1阶：@UUID[Compendium.pf2e.spells-srd.r8g7oSumKOHDqJsd]{躁动术}；2阶：@UUID[Compendium.pf2e.spells-srd.j8vIoIEWElvpwkcI]{镜影术}；3阶：@UUID[Compendium.pf2e.spells-srd.LpMeT0CW1OEKdaQL]{残响跃迁}；4阶：@UUID[Compendium.sf2e.spells.zR67Rt3UMHKC5evy]{闪烁术}；5阶：@UUID[Compendium.pf2e.spells-srd.m4Mc5XbdML92BKOE]{奇异几何}；6阶：@UUID[Compendium.sf2e.spells.5BbU1V6wGSGbrmRD]{失智术}；7阶：@UUID[Compendium.pf2e.spells-srd.37ESlJzUvVbOudOT]{反重力}；8阶：@UUID[Compendium.pf2e.spells-srd.uEyfLoFQsRKBRIcB]{困惑炫彩}；9阶：@UUID[Compendium.pf2e.spells-srd.m815cJACTzePdZAG]{重塑肉体}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5OQOWtGfW0VfOYBS]{熵乱裂隙}</p><p><strong>惯用手法</strong> 随机的机遇与不可知的结果让你如鱼得水。当你掷骰查表来决定随机结果时（例如@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5OQOWtGfW0VfOYBS]{熵乱裂隙}嘲弄法术或@UUID[Compendium.pf2e.equipment-srd.bL7HnxNYGq6nTpgp]{癫狂陀螺}），你可以掷两次并选择其中一个结果。若受骗生物在其回合中使用了交互动作，或花费动作来减轻持续中的状态（例如干呕以移除恶心状态），则你对抗该生物的防御等级获得环境加值。此防御等级环境加值等于该生物的受骗状态值，从其使用相应动作起持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.hdNO0ibT4Qk6xet8]{效果：乱世客惯用手法}</p>"
+      "description": "<p>你别无追求，只为混乱而制造混乱。在这个充满规则与法律的世界，你认为只有自己才是真正自由的人——只要别人愿意学习，你也乐意与他们分享这份自由。</p><p><strong>传承</strong> 奥术</p><p><strong>诡计技能</strong> 奥法</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.Item.5gophZ4AOKW4VW27]{相位矢}；1阶：@UUID[Compendium.pf2e.spells-srd.Item.r8g7oSumKOHDqJsd]{躁动术}；2阶：@UUID[Compendium.pf2e.spells-srd.Item.j8vIoIEWElvpwkcI]{镜影术}；3阶：@UUID[Compendium.pf2e.spells-srd.Item.LpMeT0CW1OEKdaQL]{残响跃迁}；4阶：@UUID[Compendium.sf2e.spells.zR67Rt3UMHKC5evy]{闪烁术}；5阶：@UUID[Compendium.pf2e.spells-srd.Item.m4Mc5XbdML92BKOE]{奇异几何}；6阶：@UUID[Compendium.sf2e.spells.5BbU1V6wGSGbrmRD]{失智术}；7阶：@UUID[Compendium.pf2e.spells-srd.Item.37ESlJzUvVbOudOT]{反重力}；8阶：@UUID[Compendium.pf2e.spells-srd.Item.uEyfLoFQsRKBRIcB]{困惑炫彩}；9阶：@UUID[Compendium.pf2e.spells-srd.Item.m815cJACTzePdZAG]{重塑肉体}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5OQOWtGfW0VfOYBS]{熵乱裂隙}</p><p><strong>惯用手法</strong> 随机的机遇与不可知的结果让你如鱼得水。当你掷骰查表来决定随机结果时（例如@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5OQOWtGfW0VfOYBS]{熵乱裂隙}嘲弄法术或@UUID[Compendium.pf2e.equipment-srd.Item.bL7HnxNYGq6nTpgp]{癫狂陀螺}），你可以掷两次并选择其中一个结果。若受骗生物在其回合中使用了交互动作，或花费动作来减轻持续中的状态（例如干呕以移除恶心状态），则你对抗该生物的防御等级获得环境加值。此防御等级环境加值等于该生物的受骗状态值，从其使用相应动作起持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.hdNO0ibT4Qk6xet8]{效果：乱世客惯用手法}</p>"
     },
     "C2mvgC1r2SbzDJcz": {
       "name": "兽首者 Therioceph",
-      "description": "<p>你发现自己热爱化身动物带来的自由。你在各种形态间切换，如同别人换衣服一样轻松，并利用偏爱动物的特性扰乱、智取并击败那些墨守成规的敌人。</p><p><strong>传承</strong> 原能</p><p><strong>诡计技能</strong> 自然</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.MPxbKoR54gkYkqLO]{凿爪术}；1阶：@UUID[Compendium.pf2e.spells-srd.rVRyA7UQog633nTe]{圣兽降临}；2阶：@UUID[Compendium.sf2e.spells.BBvV7qoXGdw09q1C]{动物交谈}；3阶：@UUID[Compendium.pf2e.spells-srd.1HfusQ8NDWutGvMx]{动物视觉}；4阶：@UUID[Compendium.pf2e.spells-srd.1NLMPmyCB2MBoCuR]{龟兔赛跑}；5阶：@UUID[Compendium.pf2e.spells-srd.I7oklLZy4aTHIdc3]{困惑嚎叫}；6阶：@UUID[Compendium.pf2e.spells-srd.OOMQ8Z6EIrGt5NJ6]{意外换位}；7阶：@UUID[Compendium.sf2e.spells.0873MWM0qKDDv81O]{投影术}；8阶：@UUID[Compendium.pf2e.spells-srd.U0hL0LLaprcnAyzC]{大迁徙}；9阶：@UUID[Compendium.sf2e.spells.pswdik31kuHEvdno]{形体万变}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.jAsbzw6ewYyjjKXx]{无害兽形}</p><p><strong>惯用手法</strong> 未知的威胁难以察觉。改变形态时，你对抗受骗生物的防御等级获得环境加值。此防御等级环境加值等于该生物的受骗状态值，从你改变形态时起持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.RgafKEN3QO0OV5kZ]{效果：兽首者惯用手法}</p>",
+      "description": "<p>你发现自己热爱化身动物带来的自由。你在各种形态间切换，如同别人换衣服一样轻松，并利用偏爱动物的特性扰乱、智取并击败那些墨守成规的敌人。</p><p><strong>传承</strong> 原能</p><p><strong>诡计技能</strong> 自然</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.MPxbKoR54gkYkqLO]{凿爪术}；1阶：@UUID[Compendium.pf2e.spells-srd.Item.rVRyA7UQog633nTe]{圣兽降临}；2阶：@UUID[Compendium.sf2e.spells.BBvV7qoXGdw09q1C]{动物交谈}；3阶：@UUID[Compendium.pf2e.spells-srd.Item.1HfusQ8NDWutGvMx]{动物视觉}；4阶：@UUID[Compendium.pf2e.spells-srd.Item.1NLMPmyCB2MBoCuR]{龟兔赛跑}；5阶：@UUID[Compendium.pf2e.spells-srd.Item.I7oklLZy4aTHIdc3]{困惑嚎叫}；6阶：@UUID[Compendium.pf2e.spells-srd.Item.OOMQ8Z6EIrGt5NJ6]{意外换位}；7阶：@UUID[Compendium.sf2e.spells.0873MWM0qKDDv81O]{投影术}；8阶：@UUID[Compendium.pf2e.spells-srd.Item.U0hL0LLaprcnAyzC]{大迁徙}；9阶：@UUID[Compendium.sf2e.spells.pswdik31kuHEvdno]{形体万变}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.jAsbzw6ewYyjjKXx]{无害兽形}</p><p><strong>惯用手法</strong> 未知的威胁难以察觉。改变形态时，你对抗受骗生物的防御等级获得环境加值。此防御等级环境加值等于该生物的受骗状态值，从你改变形态时起持续1轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.RgafKEN3QO0OV5kZ]{效果：兽首者惯用手法}</p>",
       "adventuresText": [
         {
           "path": [
@@ -1150,7 +1146,7 @@
     },
     "DqWssJG3zsXtI5Fi": {
       "name": "宿主入门 Vessel Dedication",
-      "description": "<p>从特技或运动中选择一项技能，你在该技能上受训；如果你的特技和运动都已受训，则改为一项自选技能受训。你的宿主职业DC受训。</p><p>选择一种怪物形态；你不会从所选怪物获得任何能力，但在满足专长资格时，视为具有该怪物形态的宿主，并获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.jHOEhMbPkSGuhVzB]{释放怪物}动作。你的怪物形态不会吸收装备，你也不会互换属性。你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.6ofnO7Lo4y9deO2F]{怪物凶暴}职业特性，但必须选择近战无武装攻击，且怪物形态无武装攻击的伤害骰比正常小一级。</p><p>你可以陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态，当你受到超过你等级的伤害时，你的躁郁状态值增加1。如果你陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.LYqufFBfSWyqjgkf]{失控}状态，立即受到@Damage[@actor.flags.sf2e.frustrated + @actor.level]{等于你的躁郁状态值加上你的等级的伤害}，并将躁郁状态值降至0，迫使你离开怪物形态。</p><p>进入怪物形态时，你呈现出怪物的外貌，并获得为怪物形态选择的无武装攻击。你从怪物形态获得的无武装攻击造成等于你的躁郁状态值的额外伤害。</p><p>在你处于怪物形态的每个回合开始时，你受到@Damage[@actor.flags.sf2e.frustrated]{等于你的躁郁状态值的伤害}。此伤害类型由你的怪物的苦痛躁郁决定，你对此伤害类型的任何免疫或抗力都会受到抑制。</p>",
+      "description": "<p>你在特技或运动中选择一项，其熟练度提升至受训；若你已在特技和运动中均受训，则改为在一项自选技能中受训。你的宿主职业难度等级熟练度提升至受训。</p><p>选择一种怪物形态；你不会从所选怪物获得任何能力，但在满足专长条件时视为具有该怪物形态的宿主，并获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.jHOEhMbPkSGuhVzB]{释放怪物}动作。你的怪物形态不会吸收装备，你也不会交换属性。你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.6ofnO7Lo4y9deO2F]{怪物凶暴}职业特性，但必须选择一种近战无武装攻击，且你的怪物形态的无武装攻击伤害骰比正常骰阶低一阶。</p><p>你可以陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}，且当你受到大于自身等级的伤害时，你的躁郁状态值提高 1。若你陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.LYqufFBfSWyqjgkf]{失控}，你立刻受到@Damage[@actor.flags.sf2e.frustrated + @actor.level]{等于你的躁郁状态值加自身等级的伤害}，并将你的躁郁状态值降至 0，迫使你退出怪物形态。</p><p>进入怪物形态时，你呈现怪物的外貌，并获得为怪物形态选择的无武装攻击。你从怪物形态获得的无武装攻击造成等于你的躁郁状态值的额外伤害。</p><p>处于怪物形态时，在每个回合开始时，你受到@Damage[@actor.flags.sf2e.frustrated]{等于你的躁郁状态值的伤害}。该伤害的类型由怪物的苦痛躁郁决定，你对该伤害类型的任何免疫或抗力均被抑制。</p><p>@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.TRz7fup7GUAd7oWj#vessel-archetype]{宿主变体}</p>",
       "prerequisites": [
         {
           "value": "力量 +2 或敏捷 +2"
@@ -1235,7 +1231,7 @@
     },
     "EQclkm6kuGLhEvwA": {
       "name": "诡术师入门 Trickster Dedication",
-      "description": "<p>你成为一名诡术师。选择一种@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.wKnqAN8kuw1fDMNA]{诡计}。你的诡计技能与欺骗技能受训；如果已经受训，则改为一项自选技能受训。你如同诡术师一样施放法术。你获得施放法术活动的使用权。你获得一个法术库，其中包含两道常见戏法，可以从与你的诡计相关的法术列表、诡计给予的法术，或你学会或发现的该传承其他戏法中选择。你的法术攻击调整值和法术DC熟练度为受训。诡术师变体法术的关键施法属性为魅力，这些法术是属于你的诡计传承的诡术师法术。你不会从所选诡计获得任何其他能力。</p><p>除非你拥有@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.eFj7Zm2RuKE0XEE2]{嘲弄法术}诡术师变体专长，否则无法选择会施加受骗状态的诡术师专长。</p>",
+      "description": "<p>你是一名诡术师。选择一种@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.wKnqAN8kuw1fDMNA]{诡计}。你在该诡计的诡计技能与欺骗上的熟练度提升至受训；若某项已经受训，则改为一项自选技能受训。你像诡术师一样施法。你能够使用施法活动。你获得法术库，其中包含两个普通戏法，可从与你的诡计关联的法术列表、诡计赋予的法术，或你学会或发现的该传承的其他戏法中选择。你的法术攻击调整值和法术难度等级熟练度为受训。诡术师变体法术的关键施法属性为魅力，它们属于你所选诡计传承的诡术师法术。你不会从所选诡计获得其他任何能力。</p><p>除非你拥有@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.eFj7Zm2RuKE0XEE2]{嘲弄法术}诡术师变体专长，否则你无法选择会施加受骗状态的诡术师专长。</p><p>@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.vwrDiPYaR1HzwPNO#trickster-archetype]{诡术师变体}</p>",
       "prerequisites": [
         {
           "value": "力量+2，或敏捷+2"
@@ -1504,7 +1500,7 @@
     },
     "H4D8qVYfeOshhCIv": {
       "name": "元素 Elemental",
-      "description": "<p>你的身体与某个元素位面相连，一个强大的元素生物正试图以此为通道，伸手触及我们的世界。你可能遭遇了位面事故，也可能在濒死经历中与元素生物融为一体。你尽力遏制体内的元素之力，但当它挣脱束缚时，你便成为一场活生生的天灾。</p><p><strong>特征</strong> 元素、原能、与你的元素核心相关的一种元素特征</p><p><strong>属性</strong> 敏捷或力量</p><p><strong>苦痛躁郁</strong> 如你的元素核心所列</p><p><strong>感官</strong> 如你的元素核心所列</p><p><strong>宿主威压</strong> 在你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内结束回合的生物，获得对元素核心伤害的弱点，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>初级怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.DyvpkcT4tu9XPHTp]{元素核心}</p><p><strong>进阶怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.bNSNsuQ8WdECotXa]{能量奔涌}</p><p><strong>高等怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.al1Yu0CfpVJbkrEX]{活体风暴}</p>",
+      "description": "<p>你的身体与某个元素位面相连，一个强大的元素生物正试图以此为通道，伸手触及我们的世界。你可能遭遇了位面事故，也可能在濒死经历中与元素生物融为一体。你尽力遏制体内的元素之力，但当它挣脱束缚时，你便成为一场活生生的天灾。</p><p><strong>特征</strong> 元素、原能、与你的元素核心相关的一种元素特征</p><p><strong>属性</strong> 敏捷或力量</p><p><strong>苦痛躁郁</strong> 如你的元素核心所列</p><p><strong>感官</strong> 如你的元素核心所列</p><p><strong>宿主威压</strong> 在你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内结束回合的生物，获得对元素核心伤害的弱点，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值，直到它们离开该区域为止。若生物已具有对你元素核心伤害的弱点，你改为对其造成等同于你躁郁状态值的同类型伤害。</p><p><strong>初级怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.DyvpkcT4tu9XPHTp]{元素核心}</p><p><strong>进阶怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.bNSNsuQ8WdECotXa]{能量奔涌}</p><p><strong>高等怪物能力</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.al1Yu0CfpVJbkrEX]{活体风暴}</p>",
       "adventuresText": [
         {
           "path": [
@@ -1604,7 +1600,7 @@
     },
     "I3nWyBZMIAEcjZ4E": {
       "name": "你不知道？ You Didn’t Know?",
-      "description": "<p>一点惊世骇俗的知识便能产生深远影响。</p><p><strong>技能提升</strong> 你的神秘熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{惊世胡言}</p><p><strong>狡黠伏击触发</strong> 你通过@UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。</p><p><strong>愚弄伎俩</strong> 当你提高一个生物的受骗状态值时，它失去对你的惊世胡言的免疫。</p>",
+      "description": "<p>一点惊世骇俗的知识便能产生深远影响。</p><p><strong>技能提升</strong> 你的神秘熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{惊世胡言}</p><p><strong>狡黠伏击触发</strong> 你通过@UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。</p><p><strong>愚弄伎俩</strong> 当你提高一个生物的受骗状态值时，它失去对你的惊世胡言的免疫。</p>",
       "prerequisites": [
         {
           "value": "神秘专家"
@@ -1630,8 +1626,8 @@
             0,
             "text"
           ],
-          "source": "When you cause a creature to become @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{frightened} from @UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{Disturbing Knowledge}.",
-          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。"
+          "source": "When you cause a creature to become @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{frightened} from @UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{Disturbing Knowledge}.",
+          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。"
         },
         {
           "path": [
@@ -1652,8 +1648,8 @@
             0,
             "text"
           ],
-          "source": "When you cause a creature to become @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{frightened} from @UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{Disturbing Knowledge}.",
-          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。"
+          "source": "When you cause a creature to become @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{frightened} from @UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{Disturbing Knowledge}.",
+          "translation": "你通过@UUID[Compendium.pf2e.feats-srd.Item.hkSuxXOc9qBleJbd]{惊世胡言}使一个生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧}。"
         },
         {
           "path": [
@@ -1927,6 +1923,10 @@
         }
       ]
     },
+    "LBZpvpnIAaBK933j": {
+      "name": "负担计数器 Burden Counter",
+      "description": "<p>此效果记录角色因@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.e9nykXPZit7kJXIP#never-die]{永不死亡}变体规则而免于死亡的次数。</p><p>这是一个永久效果，会使承受者致死所需的濒死值降低，降低量等于计数器数值。每次角色以这种方式“死亡”，这项减值都会累积。当角色的濒死值上限降至 0 时，他们会直接死亡，或在恢复意识后发誓不再冒险；玩家必须创建一个新角色。</p>"
+    },
     "LN2Qg1siq5AGhzuL": {
       "name": "打破第四面墙 Fourth Wall Break",
       "description": "<p>有时你仿佛能看透现实，直接对操纵现实的力量说话。进行一次对抗自身等级困难DC的@Check[deception|dc:@self.level|adjustment:2]检定，直接向GM陈述你当前的处境。如果检定成功，你可以尝试影响GM，让你的处境变得更有利。通常，这会使你下一次与当前处境有关的检定获得+2状态加值；如果欺骗检定大成功，则为+4状态加值，但也可能包含额外效果（由GM酌情决定）。其他生物能看见并听见你说出这些话，却不知道你在对谁说，通常会不予理会。</p><p>例如，你在同一个冒险日第二次遭遇僵尸时说：“又是僵尸？”这会使你下一次对它们的攻击获得加值，但GM也可能在此效果之外，将僵尸替换为骷髅。又例如，你虽不会说龙语，却在遇到龙语文字时说：“这些年学的龙语总算派上用场了。”以此获得解译文书的加值，但GM也可能直接允许你读懂这些龙语。</p>"
@@ -1947,6 +1947,10 @@
     "LYqufFBfSWyqjgkf": {
       "name": "失控 Overwhelmed",
       "description": "<p>你的躁郁已攀至顶点，直至失控。若你原本处于凡人形态，则在使你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}增加的动作或触发事件结算后，你变为@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.RVW4jEY3Gd4dri1a]{怪物形态}。若你无法变为怪物形态，则改为陷入@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}。你处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。若你处于怪物形态，你必须尽可能迅速地用每个动作尝试对躁郁状态的来源进行@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}、攻击或其他进攻性动作（例如使用移动动作接近）。你只能使用包含打击的反应或@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.nGrOVlTxvmz43zak]{争夺控制}反应。来源通常是最近一次使你的躁郁状态增加的效果或生物；若不是其他生物或效果使你的躁郁状态增加，则来源是你能察觉到的距离最近的生物。若某个效果没有来源，且范围内没有合适的生物，则由主持人决定什么引起你的怒火。失控期间，你无法@UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{延迟}或@UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{准备}，也无法使用会增加躁郁状态的动作。</p><p>若你的躁郁状态来源的生命值降至0、丧失行动能力，或以其他方式不再构成威胁，则你的躁郁状态降至0，移除失控状态并立即恢复凡人形态。</p>"
+    },
+    "LaW1SgkX4oavXfwc": {
+      "name": "压抑恐惧 Stifle Dread",
+      "description": "<p><strong>需求</strong> 你身处恐惧区域内。</p><hr><p>你花费10分钟尝试压抑自己的恐惧。进行一次对抗你等级标准DC的@Check[Will|dc:@self.level]{意志豁免}。</p><p><strong>大成功</strong> 你的恐惧值降低2。</p><p><strong>成功</strong> 你的恐惧值降低1。</p><p><strong>失败</strong> 你未能降低恐惧值。</p><p><strong>大失败</strong> 你触发一次@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.0Xzg4xhLvy2d55c9]{惊吓}。</p>"
     },
     "LgC5ooD3yDhipthI": {
       "name": "惊不惊喜 Surprise, Surprise",
@@ -2164,7 +2168,7 @@
     },
     "OaCkXCBtShSHLwvG": {
       "name": "亵渎！ Blasphemy!",
-      "description": "<p>惹怒虔诚信徒的最佳方式，就是用他们自己的话反驳他们。</p><p><strong>技能提升</strong> 你的宗教熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.QvBIYW6aAqoiyim3]{崇信忠告}</p><p><strong>狡黠伏击触发条件</strong> 你对一个生物进行宗教检定并成功，而该检定通常需要使用交涉或威吓。</p><p><strong>愚弄伎俩</strong> 当你进行宗教检定，对受骗生物使用@UUID[Compendium.sf2e.actions.tHCqgwjtQtzNqVvd]{胁迫}或提出@UUID[Compendium.sf2e.actions.DCb62iCBrJXy0Ik6]{请求}时，你可以使用魅力调整值取代感知调整值。</p>",
+      "description": "<p>惹怒虔诚信徒的最佳方式，就是用他们自己的话反驳他们。</p><p><strong>技能提升</strong> 你的宗教熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.QvBIYW6aAqoiyim3]{崇信忠告}</p><p><strong>狡黠伏击触发条件</strong> 你对一个生物进行宗教检定并成功，而该检定通常需要使用交涉或威吓。</p><p><strong>愚弄伎俩</strong> 当你进行宗教检定，对受骗生物使用@UUID[Compendium.sf2e.actions.tHCqgwjtQtzNqVvd]{胁迫}或提出@UUID[Compendium.sf2e.actions.DCb62iCBrJXy0Ik6]{请求}时，你可以使用魅力调整值取代感知调整值。</p>",
       "prerequisites": [
         {
           "value": "宗教受训"
@@ -2312,7 +2316,7 @@
     },
     "PpNpYqhAihDryx56": {
       "name": "奇异饰物 Strange Baubles",
-      "description": "<p>你佩戴着各式饰物与小玩意，让人难以分辨哪些只为好看，哪些蕴含神秘力量。</p><p><strong>技能提升</strong> 你的手艺熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.x9xA8P2Vlz98He7C]{快速附着}</p><p><strong>狡黠伏击触发</strong> 你启动一道以生物为目标的护符。</p><p><strong>愚弄伎俩</strong> 你以护符效果指定一个受骗生物为目标，且该效果要求你对抗其某项难度等级进行检定或要求其进行豁免时，该生物的相应难度等级或豁免承受状态减值，数值等于其受骗状态值。若受骗状态已经使目标的该项难度等级或豁免承受状态减值，则对抗该效果时此减值增加1。</p>",
+      "description": "<p>你佩戴着各式饰物与小玩意，让人难以分辨哪些只为好看，哪些蕴含神秘力量。</p><p><strong>技能提升</strong> 你的手艺熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.x9xA8P2Vlz98He7C]{快速附着}</p><p><strong>狡黠伏击触发</strong> 你启动一道以生物为目标的护符。</p><p><strong>愚弄伎俩</strong> 你以护符效果指定一个受骗生物为目标，且该效果要求你对抗其某项难度等级进行检定或要求其进行豁免时，该生物的相应难度等级或豁免承受状态减值，数值等于其受骗状态值。若受骗状态已经使目标的该项难度等级或豁免承受状态减值，则对抗该效果时此减值增加1。</p>",
       "prerequisites": [
         {
           "value": "手艺专家"
@@ -2398,7 +2402,7 @@
     },
     "QKpyHGERIooBQt91": {
       "name": "耍诈 Foul Play",
-      "description": "<p>傻瓜和笨蛋才会遵守公平，而你两者都不是。</p><p><strong>技能提升</strong> 你的贼活达到受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.5eNKs6738aykAhK2]{阴招}</p><p><strong>狡黠伏击触发</strong> 当你使一个生物陷入@UUID[Compendium.sf2e.conditions.i3OJZU2nk64Df3xm]{笨拙}时。</p><p><strong>愚弄伎俩</strong> 每当受骗的生物在笨拙期间尝试使用移动动作时，除非它成功通过DC等于5 +其受骗值的纯骰检定，否则该动作被打断。</p><p></p>",
+      "description": "<p>傻瓜和笨蛋才会遵守公平，而你两者都不是。</p><p><strong>技能提升</strong> 你的贼活达到受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{阴招}</p><p><strong>狡黠伏击触发</strong> 当你使一个生物陷入@UUID[Compendium.sf2e.conditions.i3OJZU2nk64Df3xm]{笨拙}时。</p><p><strong>愚弄伎俩</strong> 每当受骗的生物在笨拙期间尝试使用移动动作时，除非它成功通过DC等于5 +其受骗值的纯骰检定，否则该动作被打断。</p><p></p>",
       "adventuresText": [
         {
           "path": [
@@ -2677,7 +2681,7 @@
     },
     "SS6tZLaybT49TPwB": {
       "name": "隐士 Hermit",
-      "description": "<p>人类的律法并不能束缚你。你栖居在社会边缘，过着如妖精或精魂般的生活。这种生活方式让你明白，自己从不如想象中那样孤独，而你也很乐意让那些尚未睁开双眼的人看见这一点。</p><p><strong>传承</strong> 原能</p><p><strong>诡计技能</strong> 自然</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.izcxFQFwf3woCnFs]{神导术}；1环：@UUID[Compendium.pf2e.spells-srd.iohRnd4gUCmJlh54]{迷失方向}；2环：@UUID[Compendium.pf2e.spells-srd.XXqE1eY3w3z6xJCB]{隐形术}；3环：@UUID[Compendium.pf2e.spells-srd.kvZCQz4NoMAfjvif]{沼泽之息}；4环：@UUID[Compendium.pf2e.spells-srd.e36Z2t6tLdW3RUzZ]{元素馈赠}；5环：@UUID[Compendium.pf2e.spells-srd.wTtStmTk5SjFE1sh]{天际面纱}；6环：@UUID[Compendium.pf2e.spells-srd.YtBZq49N4Um1cwm7]{自然复仇}；7环：@UUID[Compendium.pf2e.spells-srd.jBGAYmR0BkkbpJvG]{大难临头}；8环：@UUID[Compendium.sf2e.spells.wi405lBjPcbF1DeR]{惩戒烈风}；9环：@UUID[Compendium.pf2e.spells-srd.Tc5NLaMu71vrGTJQ]{自然之敌}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.9mhn99Gsn1HDKwHZ]{揭露周遭}</p><p><strong>惯用手法</strong> 你不会混淆眼中所见与真正存在的事物。即使目标看不见你，你仍可用视觉效果指定受骗的生物为目标。当你对某个生物而言处于@UUID[Compendium.sf2e.conditions.DmAIPqOBomZ7H95W]{隐蔽}、@UUID[Compendium.sf2e.conditions.iU0fEDdBp3rXpTMC]{藏匿}、@UUID[Compendium.sf2e.conditions.zJxUflt9np0q4yML]{隐形}、@UUID[Compendium.sf2e.conditions.VRSef5y1LmL2Hkjf]{无踪}或@UUID[Compendium.sf2e.conditions.9evPzg9E6muFcoSk]{未发现}状态时，你对抗该生物的AC获得等于其受骗状态值的环境加值，并使受骗生物以你为目标时所需纯骰检定的DC增加相同数值。</p>"
+      "description": "<p>人类的律法并不能束缚你。你栖居在社会边缘，过着如妖精或精魂般的生活。这种生活方式让你明白，自己从不如想象中那样孤独，而你也很乐意让那些尚未睁开双眼的人看见这一点。</p><p><strong>传承</strong> 原能</p><p><strong>诡计技能</strong> 自然</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.izcxFQFwf3woCnFs]{神导术}；1环：@UUID[Compendium.pf2e.spells-srd.Item.iohRnd4gUCmJlh54]{迷失方向}；2环：@UUID[Compendium.sf2e.spells.Item.XXqE1eY3w3z6xJCB]{隐形术}；3环：@UUID[Compendium.pf2e.spells-srd.Item.kvZCQz4NoMAfjvif]{沼泽之息}；4环：@UUID[Compendium.pf2e.spells-srd.Item.e36Z2t6tLdW3RUzZ]{元素馈赠}；5环：@UUID[Compendium.pf2e.spells-srd.Item.wTtStmTk5SjFE1sh]{天际面纱}；6环：@UUID[Compendium.pf2e.spells-srd.Item.YtBZq49N4Um1cwm7]{自然复仇}；7环：@UUID[Compendium.pf2e.spells-srd.Item.jBGAYmR0BkkbpJvG]{大难临头}；8环：@UUID[Compendium.sf2e.spells.wi405lBjPcbF1DeR]{惩戒烈风}；9环：@UUID[Compendium.pf2e.spells-srd.Item.Tc5NLaMu71vrGTJQ]{自然之敌}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.9mhn99Gsn1HDKwHZ]{揭露周遭}</p><p><strong>惯用手法</strong> 你不会混淆眼中所见与真正存在的事物。即使目标看不见你，你仍可用视觉效果指定受骗的生物为目标。当你对某个生物而言处于@UUID[Compendium.sf2e.conditions.DmAIPqOBomZ7H95W]{隐蔽}、@UUID[Compendium.sf2e.conditions.iU0fEDdBp3rXpTMC]{藏匿}、@UUID[Compendium.sf2e.conditions.zJxUflt9np0q4yML]{隐形}、@UUID[Compendium.sf2e.conditions.VRSef5y1LmL2Hkjf]{无踪}或@UUID[Compendium.sf2e.conditions.9evPzg9E6muFcoSk]{未发现}状态时，你对抗该生物的AC获得等于其受骗状态值的环境加值，并使受骗生物以你为目标时所需纯骰检定的DC增加相同数值。</p>"
     },
     "SSimA3ey0ZakPErS": {
       "name": "血肉缝合 Flesh Stitching",
@@ -3077,7 +3081,7 @@
     },
     "WQhjSYQZlEjEjm2M": {
       "name": "瞧瞧你自己 Just Look at You",
-      "description": "<p>敏锐的双眼总能发现他人的缺点。</p><p><strong>技能提升</strong> 你的社群达到大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.WqTqHPDbargixuej]{观识眼}</p><p><strong>狡黠伏击</strong><strong>触发</strong> 当你花费一个动作，当着某个生物的面揭露其生平的可靠信息时。此动作可以作为另一个需要沟通的动作的一部分，例如@UUID[Compendium.sf2e.actions.2u915NdUyQan6uKF]{挫败士气}，但如果该动作原本没有语言特征，则获得语言特征。</p><p><strong>愚弄伎俩</strong> 当你对受骗的生物尝试@UUID[Compendium.sf2e.actions.1OagaWtBpVXExToo]{回忆知识}时，检定获得等于其受骗状态值的环境加值。</p>",
+      "description": "<p>敏锐的双眼总能发现他人的缺点。</p><p><strong>技能提升</strong> 你的社群达到大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.WqTqHPDbargixuej]{观识眼}</p><p><strong>狡黠伏击</strong><strong>触发</strong> 当你花费一个动作，当着某个生物的面揭露其生平的可靠信息时。此动作可以作为另一个需要沟通的动作的一部分，例如@UUID[Compendium.sf2e.actions.2u915NdUyQan6uKF]{挫败士气}，但如果该动作原本没有语言特征，则获得语言特征。</p><p><strong>愚弄伎俩</strong> 当你对受骗的生物尝试@UUID[Compendium.sf2e.actions.1OagaWtBpVXExToo]{回忆知识}时，检定获得等于其受骗状态值的环境加值。</p>",
       "prerequisites": [
         {
           "value": "社群达到专家"
@@ -3136,7 +3140,7 @@
     },
     "WYtWd4aC8TTGDvBN": {
       "name": "两面之舌 Forked Tongue",
-      "description": "<p>只要他们还在说话，就说明放下了戒备，那就让他们继续说下去吧。</p><p><strong>技能提升</strong> 你的交涉达到受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.0GF2j54roPFIDmXf]{当头棒喝}</p><p><strong>狡黠伏击触发</strong> 当一个生物使用具有语言特征的动作时。</p><p><strong>愚弄伎俩</strong> 当你对受骗的生物使用语言动作时，只要该生物至少理解一种语言，便视为你们具有共同语言。使用语言动作时，你仍然必须说话。</p>",
+      "description": "<p>只要他们还在说话，就说明放下了戒备，那就让他们继续说下去吧。</p><p><strong>技能提升</strong> 你的交涉达到受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.0GF2j54roPFIDmXf]{当头棒喝}</p><p><strong>狡黠伏击触发</strong> 当一个生物使用具有语言特征的动作时。</p><p><strong>愚弄伎俩</strong> 当你对受骗的生物使用语言动作时，只要该生物至少理解一种语言，便视为你们具有共同语言。使用语言动作时，你仍然必须说话。</p>",
       "adventuresText": [
         {
           "path": [
@@ -3213,7 +3217,7 @@
     },
     "XW6wx6nMg770DShC": {
       "name": "双重炫技 Double Dazzle",
-      "description": "<p><strong>需求</strong> 你正持握两件武器，每只手各持一件。</p><hr><p>你在战斗中旋转挥舞双武器，舞出令人眼花缭乱的攻势。你用一件武器的攻击分散敌人注意力，掩护另一角度袭来的第二次攻击。用每件武器各进行一次打击，两次都针对同一目标。只要两次打击都不是大失败，在两次打击均结算后，目标便陷入受骗1；若它原本已经受骗，则其受骗状态值增加1。照常对这些打击应用多次攻击减值。</p><p></p>"
+      "description": "<p><strong>条件</strong> 你双手各持用一把武器。</p><hr><p>你在战斗中旋转并挥舞武器，舞出令人目眩的招式。你用一把武器的攻击分散敌人的注意力，让另一击从不同角度袭来。你用每把武器各进行一次打击，均对同一目标。在两次打击结算完毕后，只要两次打击都不是大失败，目标就会陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗1}；如果其已经处于受骗状态，则受骗状态值增加1。正常将你的多次攻击减值应用于这些打击。</p><p></p>"
     },
     "Xc8n9f4dJRKzyXIf": {
       "name": "奚落 Heckle",
@@ -3298,7 +3302,7 @@
     },
     "XmD06ZAhIJqLsjKF": {
       "name": "表演家 Showman",
-      "description": "<p>你骨子里就是个表演者，为人们带来欢笑、惊奇，甚至出人意料的洞见。无论你是王廷中的弄臣、舞台上的魔术师，还是四处流浪的愚者，你都想用自己的把戏让世人眼花缭乱、不知所措。</p><p><strong>传承</strong> 异能</p><p><strong>诡计技能</strong> 神秘</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.0zU8CPejjQFnhZFI]{虚构幻术}；1阶：@UUID[Compendium.pf2e.spells-srd.YgbYvkLvnWJ4WfEA]{华丽消失}；2阶：@UUID[Compendium.pf2e.spells-srd.CI7F5qdwp6YngyFt]{五彩纸屑}；3阶：@UUID[Compendium.pf2e.spells-srd.tFKJCPvOQZxKq6ON]{顽皮疯猴}；4阶：@UUID[Compendium.pf2e.spells-srd.S7ylpCJyq0CYkux9]{丑角诅咒}；5阶：@UUID[Compendium.pf2e.spells-srd.TCk2MDwf5L5OYjFC]{炫彩披风}；6阶：@UUID[Compendium.pf2e.spells-srd.oCdcZ8EqoC1K0Drq]{失不再来}；7阶：@UUID[Compendium.pf2e.spells-srd.Vw2CNwlRRKABsuZi]{迷人魔眼}；8阶：@UUID[Compendium.pf2e.spells-srd.bfdiKEZQLVvslcDi]{各就各位}；9阶：@UUID[Compendium.pf2e.spells-srd.kUSShxXzY1sPtJA0]{魔爆裂解}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.tvsnP7VdHWWXHRt0]{小戏法}</p><p><strong>惯用手法</strong> 你的把戏靠的是让目标始终处于被动。对抗对你变得@UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{措手不及}的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物时，你的防御等级获得环境加值，数值等于该生物的受骗状态值。此加值从该生物对你变得措手不及时起持续1轮，也适用于使生物对一次打击措手不及的动作（例如虚招）。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.KYpSzlyC5bgc3zzL]{效果：表演家惯用手法}</p>"
+      "description": "<p>你骨子里就是个表演者，为人们带来欢笑、惊奇，甚至出人意料的洞见。无论你是王廷中的弄臣、舞台上的魔术师，还是四处流浪的愚者，你都想用自己的把戏让世人眼花缭乱、不知所措。</p><p><strong>传承</strong> 异能</p><p><strong>诡计技能</strong> 神秘</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.Item.0zU8CPejjQFnhZFI]{虚构幻术}；1阶：@UUID[Compendium.pf2e.spells-srd.Item.YgbYvkLvnWJ4WfEA]{华丽消失}；2阶：@UUID[Compendium.pf2e.spells-srd.Item.CI7F5qdwp6YngyFt]{五彩纸屑}；3阶：@UUID[Compendium.pf2e.spells-srd.Item.tFKJCPvOQZxKq6ON]{顽皮疯猴}；4阶：@UUID[Compendium.pf2e.spells-srd.Item.S7ylpCJyq0CYkux9]{丑角诅咒}；5阶：@UUID[Compendium.pf2e.spells-srd.Item.TCk2MDwf5L5OYjFC]{炫彩披风}；6阶：@UUID[Compendium.pf2e.spells-srd.Item.oCdcZ8EqoC1K0Drq]{失不再来}；7阶：@UUID[Compendium.pf2e.spells-srd.Item.Vw2CNwlRRKABsuZi]{迷人魔眼}；8阶：@UUID[Compendium.pf2e.spells-srd.Item.bfdiKEZQLVvslcDi]{各就各位}；9阶：@UUID[Compendium.pf2e.spells-srd.Item.kUSShxXzY1sPtJA0]{魔爆裂解}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.tvsnP7VdHWWXHRt0]{小戏法}</p><p><strong>惯用手法</strong> 你的把戏靠的是让目标始终处于被动。对抗对你变得@UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{措手不及}的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物时，你的防御等级获得环境加值，数值等于该生物的受骗状态值。此加值从该生物对你变得措手不及时起持续1轮，也适用于使生物对一次打击措手不及的动作（例如虚招）。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.KYpSzlyC5bgc3zzL]{效果：表演家惯用手法}</p>"
     },
     "Xr3LTp2NDlWHshPh": {
       "name": "异世影响 Unearthly Influence",
@@ -3306,7 +3310,7 @@
     },
     "Xvuq3WMLzKCkcRWU": {
       "name": "我的地盘 My Territory",
-      "description": "<p>即便身处最茂密的灌木丛与最荒野的森林，你也如鱼得水。</p><p><strong>技能提升</strong> 你的生存熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Vk7BzAb3D9r226sI]{传奇向导}</p><p><strong>狡黠伏击触发</strong> 你@UUID[Compendium.sf2e.actions.Bcxarzksqt9ezrs6]{行走}穿过困难地形，并在一个生物相邻处结束回合时。</p><p><strong>愚弄伎俩</strong> 受骗生物将困难地形视为高等困难地形。</p>",
+      "description": "<p>即便身处最茂密的灌木丛与最荒野的森林，你也如鱼得水。</p><p><strong>技能提升</strong> 你的生存熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.Vk7BzAb3D9r226sI]{传奇向导}</p><p><strong>狡黠伏击触发</strong> 你@UUID[Compendium.sf2e.actions.Bcxarzksqt9ezrs6]{行走}穿过困难地形，并在一个生物相邻处结束回合时。</p><p><strong>愚弄伎俩</strong> 受骗生物将困难地形视为高等困难地形。</p>",
       "prerequisites": [
         {
           "value": "生存大师"
@@ -3378,7 +3382,7 @@
     },
     "YNIqaPziMCxmXlxd": {
       "name": "四足怪物 Quadrupedal Monster",
-      "description": "<p>你四肢着地时与双脚站立时一样自在。</p><p><strong>凡人——应激爬行</strong> 即便处于凡人形态，你也知道如何在地上迅速爬行。你获得@UUID[Compendium.pf2e.feats-srd.Item.5I97q0FfAeXcUQhs]{灵巧爬行}技能专长，即使你不满足其先决条件。处于@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态时，你能爬行的距离增加5尺；若你处于躁郁3，则改为增加10尺。</p><p><strong>怪物——四肢着地</strong> 你能够轻松切换四足与双足姿态。双手空着时，你的速度获得+10尺环境加值，且每次@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}期间，你可以将一格困难地形视为普通地形；若你处于躁郁3，则可以将至多两格如此处理。</p>"
+      "description": "<p>你四肢着地时与双脚站立时一样自在。</p><p><strong>凡人——应激爬行</strong> 即便处于凡人形态，你也知道如何在地上迅速爬行。你获得@UUID[Compendium.pf2e.feats-srd.Item.5I97q0FfAeXcUQhs]{灵巧爬行}技能专长，即使你不满足其先决条件。处于@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态时，你能爬行的距离增加5尺；若你处于躁郁3，则改为增加10尺。</p><p><strong>怪物——四肢着地</strong> （潜能）你能够轻松切换四足与双足姿态。双手空着时，你的速度获得+10尺环境加值，且每次@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}期间，你可以将一格困难地形视为普通地形；若你处于躁郁3，则可以将至多两格如此处理。</p>"
     },
     "ZKGGU9Hl2HYSydoX": {
       "name": "愚者待宰 Fools to Slaughter",
@@ -3476,7 +3480,7 @@
     },
     "aEjLEM4J7sUaXyUg": {
       "name": "社交操控 Social Engineering",
-      "description": "<p>从最高贵的宫殿到最卑贱的贫民窟，你都知道该用何种措辞与举止融入其中。</p><p><strong>技能提升</strong> 你的社群熟练度提升至受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.JtjnFsOToBLnSRO9]{贵族风范}</p><p><strong>狡黠伏击触发</strong> 你向一个被你的贵族风范蒙骗的生物揭露自己的真实身份时（通常是通过成功@UUID[Compendium.sf2e.actions.OX4fy22hQgUHDr0q]{建立印象}或@UUID[Compendium.sf2e.actions.AJstokjdG6iDjVjE]{乔装}将其蒙骗）。</p><p><strong>愚弄伎俩</strong> 当你向被贵族风范蒙骗的生物揭露真实身份时，受骗生物仍相信你先前声称的身份，除非你再次说明自己的真实身份；在那之后，同一个说辞便无法再次蒙骗它们。</p>",
+      "description": "<p>从最高贵的宫殿到最卑贱的贫民窟，你都知道该用何种措辞与举止融入其中。</p><p><strong>技能提升</strong> 你的社群熟练度提升至受训</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.JtjnFsOToBLnSRO9]{贵族风范}</p><p><strong>狡黠伏击触发</strong> 你向一个被你的贵族风范蒙骗的生物揭露自己的真实身份时（通常是通过成功@UUID[Compendium.sf2e.actions.OX4fy22hQgUHDr0q]{建立印象}或@UUID[Compendium.sf2e.actions.AJstokjdG6iDjVjE]{乔装}将其蒙骗）。</p><p><strong>愚弄伎俩</strong> 当你向被贵族风范蒙骗的生物揭露真实身份时，受骗生物仍相信你先前声称的身份，除非你再次说明自己的真实身份；在那之后，同一个说辞便无法再次蒙骗它们。</p>",
       "adventuresText": [
         {
           "path": [
@@ -3521,7 +3525,7 @@
     },
     "afPS9kb3VqoIGtzZ": {
       "name": "掠过顺走 Snatch-and-Grab",
-      "description": "<p>你精于设计掠过他人身边时顺手偷走东西的计划。</p><p><strong>技能提升</strong> 你的特技或贼活熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{顺手牵羊}</p><p><strong>狡黠伏击触发</strong> 你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。</p><p><strong>愚弄伎俩</strong> 你成功对一个受骗生物使用顺手牵羊时，可以用自由动作使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}。</p>",
+      "description": "<p>你精于设计掠过他人身边时顺手偷走东西的计划。</p><p><strong>技能提升</strong> 你的特技或贼活熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{顺手牵羊}</p><p><strong>狡黠伏击触发</strong> 你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。</p><p><strong>愚弄伎俩</strong> 你成功对一个受骗生物使用顺手牵羊时，可以用自由动作使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}。</p>",
       "prerequisites": [
         {
           "value": "特技和贼活专家"
@@ -3547,8 +3551,8 @@
             0,
             "text"
           ],
-          "source": "When you successfully use @UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{Tumbling Theft} on a creature to @UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{Tumble Through} their space and @UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{Steal} from them.",
-          "translation": "你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。"
+          "source": "When you successfully use @UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{Tumbling Theft} on a creature to @UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{Tumble Through} their space and @UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{Steal} from them.",
+          "translation": "你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。"
         },
         {
           "path": [
@@ -3569,8 +3573,8 @@
             0,
             "text"
           ],
-          "source": "When you successfully use @UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{Tumbling Theft} on a creature to @UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{Tumble Through} their space and @UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{Steal} from them.",
-          "translation": "你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。"
+          "source": "When you successfully use @UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{Tumbling Theft} on a creature to @UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{Tumble Through} their space and @UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{Steal} from them.",
+          "translation": "你成功对一个生物使用@UUID[Compendium.pf2e.feats-srd.Item.80AC6Q1m0eQiE7Et]{顺手牵羊}，@UUID[Compendium.sf2e.actions.21WIfSu7Xd7uKqV8]{翻滚}穿过其空间并对其@UUID[Compendium.sf2e.actions.RDXXE7wMrSPCLv5k]{盗窃}时。"
         },
         {
           "path": [
@@ -3788,7 +3792,7 @@
     },
     "efZwqY8KPnYvOrCX": {
       "name": "欺诈师 Swindler",
-      "description": "<p>荣誉、国家乃至诸神，你全都抛在脑后，唯独向黄金效忠。巨额财富不会落到未曾付出的人手中……除非他们像你一样，能找到大多数人不敢走的捷径。无论你是江湖骗子、奸诈律师，还是贩卖违禁之物的商人，你毕生唯一的追求都是让自己的钱袋更沉——代价往往是让别人的钱袋更轻。</p><p><strong>传承</strong> 奥术</p><p><strong>诡计技能</strong> 奥法</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.EqdSKqr8Qj5TUhMR]{估量术}；1阶：@UUID[Compendium.pf2e.spells-srd.4ZGte0i9YbLh4dRi]{伪装物件}；2阶：@UUID[Compendium.pf2e.spells-srd.UirEIHILQgip87qv]{慈善冲动}；3阶：@UUID[Compendium.sf2e.spells.ZYoC630tNGutgbE0]{极化认知}；4阶：@UUID[Compendium.sf2e.spells.JyxTmqjYYn63V5LY]{甜言蜜语}；5阶：@UUID[Compendium.sf2e.spells.U58aQWJ47VrI36yP]{镜花水月}；6阶：@UUID[Compendium.pf2e.spells-srd.k0qJfSZH5xUEggwU]{报应临头}；7阶：@UUID[Compendium.sf2e.spells.WG91Z5TiR6oO5FOw]{触发}；8阶：@UUID[Compendium.sf2e.spells.wfleiawxsfhpRRwf]{无影无踪}；9阶：@UUID[Compendium.sf2e.actions.VOEWhPQfN3lvHivK]{预警术}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.ckLVYZ4cGi2vNtQh]{巧舌如簧}</p><p><strong>惯用手法</strong> 你的话语萦绕在目标心头，即使它本该保持清醒。被你@UUID[Compendium.sf2e.conditions.AdPVz7rbaVSRxHFg]{迷魂}的生物，在你以外的生物采取敌对动作时，不会自动结束迷魂状态。当受骗生物被你迷魂时，你对抗该生物的防御等级获得环境加值，数值等于其受骗状态值。</p>"
+      "description": "<p>荣誉、国家乃至诸神，你全都抛在脑后，唯独向黄金效忠。巨额财富不会落到未曾付出的人手中……除非他们像你一样，能找到大多数人不敢走的捷径。无论你是江湖骗子、奸诈律师，还是贩卖违禁之物的商人，你毕生唯一的追求都是让自己的钱袋更沉——代价往往是让别人的钱袋更轻。</p><p><strong>传承</strong> 奥术</p><p><strong>诡计技能</strong> 奥法</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.Item.EqdSKqr8Qj5TUhMR]{估量术}；1阶：@UUID[Compendium.pf2e.spells-srd.Item.4ZGte0i9YbLh4dRi]{伪装物件}；2阶：@UUID[Compendium.pf2e.spells-srd.Item.UirEIHILQgip87qv]{慈善冲动}；3阶：@UUID[Compendium.sf2e.spells.ZYoC630tNGutgbE0]{极化认知}；4阶：@UUID[Compendium.sf2e.spells.JyxTmqjYYn63V5LY]{甜言蜜语}；5阶：@UUID[Compendium.sf2e.spells.U58aQWJ47VrI36yP]{镜花水月}；6阶：@UUID[Compendium.pf2e.spells-srd.Item.k0qJfSZH5xUEggwU]{报应临头}；7阶：@UUID[Compendium.sf2e.spells.WG91Z5TiR6oO5FOw]{触发}；8阶：@UUID[Compendium.sf2e.spells.wfleiawxsfhpRRwf]{无影无踪}；9阶：@UUID[Compendium.sf2e.actions.VOEWhPQfN3lvHivK]{预警术}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.ckLVYZ4cGi2vNtQh]{巧舌如簧}</p><p><strong>惯用手法</strong> 你的话语萦绕在目标心头，即使它本该保持清醒。被你@UUID[Compendium.sf2e.conditions.AdPVz7rbaVSRxHFg]{迷魂}的生物，在你以外的生物采取敌对动作时，不会自动结束迷魂状态。当受骗生物被你迷魂时，你对抗该生物的防御等级获得环境加值，数值等于其受骗状态值。</p>"
     },
     "ejl0L5IVoJLWDHAm": {
       "name": "凶猛冲锋 Vicious Charge",
@@ -3837,7 +3841,7 @@
     },
     "fGlr24vtKkN2QE1c": {
       "name": "盘旋尾旋 Tailspin",
-      "description": "<p>旋转是个好把戏。</p><p><strong>技能提升</strong> 你的特技熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.pKnX7MGZayqZui0Z]{特级飞行员}</p><p><strong>狡黠伏击触发</strong> 你在一个生物相邻处结束@UUID[Compendium.sf2e.actions.Qf1ylAbdVi1rkc8M]{空中机动}带来的移动。</p><p><strong>愚弄伎俩</strong> 你进行空中机动时，不会触发受骗生物的反应。</p>",
+      "description": "<p>旋转是个好把戏。</p><p><strong>技能提升</strong> 你的特技熟练度提升至大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.pKnX7MGZayqZui0Z]{特级飞行员}</p><p><strong>狡黠伏击触发</strong> 你在一个生物相邻处结束@UUID[Compendium.sf2e.actions.Qf1ylAbdVi1rkc8M]{空中机动}带来的移动。</p><p><strong>愚弄伎俩</strong> 你进行空中机动时，不会触发受骗生物的反应。</p>",
       "prerequisites": [
         {
           "value": "特技专家"
@@ -3942,7 +3946,7 @@
     },
     "fWwadrMvOzjS8r40": {
       "name": "无需介绍 Needs No Introduction",
-      "description": "<p>所有人都认识你，而你能利用他们的预期。</p><p><strong>技能提升</strong> 你的表演或学识技能熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.sf2e.feats.467qQoiy6bjWU1G8]{传奇艺者}或@UUID[Compendium.sf2e.feats.GZba7ped7ZxYHchf]{传奇业者}</p><p><strong>狡黠伏击触发</strong> 你在一个因你的@UUID[Compendium.sf2e.actions.QyzlsLrqM0EEwd7j]{赚取收入}活动而认识你的生物30尺内结束回合。以此触发条件使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次赚取收入，否则不能再对同一生物如此做。</p><p><strong>愚弄伎俩</strong> 因传奇艺者或传奇业者而认出你的生物陷入受骗1。对抗因你的赚取收入活动而认识你且处于受骗状态的生物的打击时，你的AC获得环境加值。这仅适用于你使用赚取收入后与该生物发生的首次遭遇。</p>",
+      "description": "<p>人人都认识你，而你能够利用他们对你的期待。</p><p><strong>技能提升</strong> 你的表演或该学识技能的熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.sf2e.feats.467qQoiy6bjWU1G8]{传奇艺者}或@UUID[Compendium.sf2e.feats.GZba7ped7ZxYHchf]{传奇业者}</p><p><strong>狡黠伏击触发</strong> 你在一个因你的@UUID[Compendium.sf2e.actions.QyzlsLrqM0EEwd7j]{赚取收入}活动而认识你的生物30尺内结束回合时。通过此触发条件使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}后，除非你再次赚取收入，否则无法对同一个生物再次如此使用。</p><p><strong>愚弄伎俩</strong> 通过传奇艺者或传奇业者认出你的生物陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗1}。对抗因你的赚取收入活动而认识你的受骗生物的打击时，你的防御等级获得环境加值。此效果仅适用于你使用赚取收入后与该生物的第一次遭遇。</p>",
       "prerequisites": [
         {
           "value": "表演或一项学识技能大师"
@@ -4019,7 +4023,7 @@
     },
     "faCogVSy8AG1zwMH": {
       "name": "我意已决！ I Have Spoken!",
-      "description": "<p>言既出口，便当成真。</p><p><strong>技能提升</strong> 你的宗教达到大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.YgbcLfAEdi4xxvX5]{传道}（任意神祇）</p><p><strong>狡黠伏击触发</strong> 当你使一个受骗的生物陷入@UUID[Compendium.sf2e.conditions.e1XGnhKNSQIm5IXg]{呆滞}时。</p><p><strong>愚弄伎俩</strong> 当你使一个生物陷入受骗状态时，可以选择代表任意神祇。</p>",
+      "description": "<p>言既出口，便当成真。</p><p><strong>技能提升</strong> 你的宗教达到大师</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.YgbcLfAEdi4xxvX5]{传道}（任意神祇）</p><p><strong>狡黠伏击触发</strong> 当你使一个受骗的生物陷入@UUID[Compendium.sf2e.conditions.e1XGnhKNSQIm5IXg]{呆滞}时。</p><p><strong>愚弄伎俩</strong> 当你使一个生物陷入受骗状态时，可以选择代表任意神祇。</p>",
       "prerequisites": [
         {
           "value": "宗教达到专家"
@@ -4109,11 +4113,15 @@
         "sources": [
           {
             "source": "<p>You are a scholar, a student of obscure science and complex lore. You might have gained your monster during an experiment gone wrong or while recreating ancient formulae… or perhaps, you created it yourself. Whatever the case, you use science to study and try to control the monster within.</p><p><strong>Attribute</strong> Intelligence</p><p><strong>Blessing of the Vessel</strong> If you @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.7mb6j31vBk3ZqUA1]{Unleash the Monster} while under the effects of a mutagen with the polymorph trait, your monster form does not attempt to counteract the effects of your mutagen and instead you gain effects of the mutagen while in your monster form.</p><p><strong>Initial Facet (1st)</strong> You become trained in Crafting and gain the @UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{Alchemical Crafting} skill feat. Any items you choose with Alchemical Crafting must be elixirs. You become trained in alchemical bombs. You gain the @UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{Quick Alchemy} action, but can use it only to create consumables, and the consumables must be elixirs. You create up to 4 versatile vials during your daily preparations. You can only use these versatile vials as bombs or for Quick Alchemy to create elixirs, even if you gain versatile vials from another source. You gain the advanced alchemy benefits. You can use advanced alchemy to create 4 alchemical consumables with the elixir trait.</p><p><strong>Second Facet (5th)</strong> You increase the number of versatile vials per day to 5. You regain 1 versatile vial every 10 minutes.</p><p><strong>Third Facet (9th)</strong> You become an expert in simple weapons, unarmed attacks, and alchemical bombs. You deal additional damage on your alchemical bombs and unarmed attacks you gained from mutagens equal to your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{frustrated condition} value while in mortal form.</p><p><strong>Fourth Facet (13th)</strong> You increase the number of versatile vials per day to 6. You increase the number of alchemical consumables with the elixir trait you create using advanced alchemy from 4 to 8.</p><p><strong>Final Facet (17th)</strong> You become a master in simple weapons, unarmed attacks, and alchemical bombs.</p><p><strong>Vessel’s Frustration</strong> You gain the @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{Frustrated Solution} action.</p>",
-            "translation": "<p>你是一名学者，钻研晦涩的科学与复杂的学识。你的怪物可能来自一次失控的实验，或重现古老配方的尝试……也可能是你亲手创造的。无论如何，你运用科学研究并尝试控制体内的怪物。</p><p><strong>属性</strong> 智力</p><p><strong>凡人祝福</strong> 若你在受到具有变形特征的突变药剂影响时@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.7mb6j31vBk3ZqUA1]{释放怪物}，你的怪物形态不会尝试对抗突变药剂的效果，而是让你在怪物形态中继续获得该突变药剂的效果。</p><p><strong>初始侧面（1级）</strong> 你的手艺熟练度提升至受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。通过炼金手艺选择的所有物品都必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制作消耗品，且这些消耗品必须是灵药。每日准备期间，你制作至多4份万用制剂。你只能将这些万用制剂用作炸弹，或通过高速炼金制作灵药，即使你也从其他来源获得了万用制剂。你获得高阶炼金术增益。你可以使用高阶炼金术制作4件具有灵药特征的炼金消耗品。</p><p><strong>第二侧面（5级）</strong> 你每日的万用制剂数量增加至5。你每10分钟恢复1份万用制剂。</p><p><strong>第三侧面（9级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至专家。处于凡人形态时，你的炼金炸弹以及通过突变药剂获得的无武装攻击造成额外伤害，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>第四侧面（13级）</strong> 你每日的万用制剂数量增加至6。你使用高阶炼金术制作的具有灵药特征的炼金消耗品数量由4增加至8。</p><p><strong>最终侧面（17级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至大师。</p><p><strong>宿主躁郁</strong> 你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{躁郁溶液}动作。</p>"
+            "translation": "<p>你是一名学者，钻研晦涩的科学与复杂的学识。你的怪物可能来自一次失控的实验，或重现古老配方的尝试……也可能是你亲手创造的。无论如何，你运用科学研究并尝试控制体内的怪物。</p><p><strong>属性</strong> 智力</p><p><strong>宿主祝福</strong> 若你在受到具有变形特征的突变药剂影响时@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.7mb6j31vBk3ZqUA1]{释放怪物}，你的怪物形态不会尝试对抗突变药剂的效果，而是让你在怪物形态中继续获得该突变药剂的效果。</p><p><strong>初始侧面（1级）</strong> 你的手艺熟练度提升至受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。通过炼金手艺选择的所有物品都必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制作消耗品，且这些消耗品必须是灵药。每日准备期间，你制作至多4份万用制剂。你只能将这些万用制剂用作炸弹，或通过高速炼金制作灵药，即使你也从其他来源获得了万用制剂。你获得高阶炼金术增益。你可以使用高阶炼金术制作4件具有灵药特征的炼金消耗品。</p><p><strong>第二侧面（5级）</strong> 你每日的万用制剂数量增加至5。你每10分钟恢复1份万用制剂。</p><p><strong>第三侧面（9级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至专家。处于凡人形态时，你的炼金炸弹以及通过突变药剂获得的无武装攻击造成额外伤害，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>第四侧面（13级）</strong> 你每日的万用制剂数量增加至6。你使用高阶炼金术制作的具有灵药特征的炼金消耗品数量由4增加至8。</p><p><strong>最终侧面（17级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至大师。</p><p><strong>宿主躁郁</strong> 你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{躁郁溶液}动作。</p>"
           },
           {
             "source": "<p>You are a scholar, a student of obscure science and complex lore. You might have gained your monster during an experiment gone wrong or while recreating ancient formulae… or perhaps, you created it yourself. Whatever the case, you use science to study and try to control the monster within.</p><p><strong>Attribute</strong> Intelligence</p><p><strong>Blessing of the Vessel</strong> While under the effects of a mutagen with the polymorph trait, your monster form does not attempt to counteract the effects of your mutagen and instead you gain effects of the mutagen while in your monster form.</p><p><strong>Initial Facet (1st)</strong> You become trained in Crafting and gain the @UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{Alchemical Crafting} skill feat. Any items you choose with Alchemical Crafting must be elixirs. You become trained in alchemical bombs. You gain the @UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{Quick Alchemy} action, but can use it only to create consumables, and the consumables must be elixirs. You create up to 4 versatile vials during your daily preparations. You can only use these versatile vials as bombs or for Quick Alchemy to create elixirs, even if you gain versatile vials from another source. You gain the advanced alchemy benefits. You can use advanced alchemy to create 4 alchemical consumables with the elixir trait.</p><p><strong>Second Facet (5th)</strong> You increase the number of versatile vials per day to 5. You regain 1 versatile vial every 10 minutes.</p><p><strong>Third Facet (9th)</strong> You become an expert in simple weapons, unarmed attacks, and alchemical bombs. You deal additional damage on your alchemical bombs and unarmed attacks you gained from mutagens equal to your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{frustrated condition} value while in mortal form.</p><p><strong>Fourth Facet (13th)</strong> You increase the number of versatile vials per day to 6. You increase the number of alchemical consumables with the elixir trait you create using advanced alchemy from 4 to 8.</p><p><strong>Final Facet (17th)</strong> You become a master in simple weapons, unarmed attacks, and alchemical bombs.</p><p><strong>Vessel’s Frustration</strong> You gain the @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{Frustrated Solution} action.</p>",
-            "translation": "<p>你是一名学者，钻研晦涩的科学与复杂的学识。你的怪物可能来自一次失控的实验，或重现古老配方的尝试……也可能是你亲手创造的。无论如何，你运用科学研究并尝试控制体内的怪物。</p><p><strong>属性</strong> 智力</p><p><strong>凡人祝福</strong> 当你受到具有变形特征的突变药剂影响时，你的怪物形态不会尝试对抗突变药剂的效果，而是让你在怪物形态中继续获得该突变药剂的效果。</p><p><strong>初始侧面（1级）</strong> 你的手艺熟练度提升至受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。通过炼金手艺选择的所有物品都必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制作消耗品，且这些消耗品必须是灵药。每日准备期间，你制作至多4份万用制剂。你只能将这些万用制剂用作炸弹，或通过高速炼金制作灵药，即使你也从其他来源获得了万用制剂。你获得高阶炼金术增益。你可以使用高阶炼金术制作4件具有灵药特征的炼金消耗品。</p><p><strong>第二侧面（5级）</strong> 你每日的万用制剂数量增加至5。你每10分钟恢复1份万用制剂。</p><p><strong>第三侧面（9级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至专家。处于凡人形态时，你的炼金炸弹以及通过突变药剂获得的无武装攻击造成额外伤害，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>第四侧面（13级）</strong> 你每日的万用制剂数量增加至6。你使用高阶炼金术制作的具有灵药特征的炼金消耗品数量由4增加至8。</p><p><strong>最终侧面（17级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至大师。</p><p><strong>宿主躁郁</strong> 你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{躁郁溶液}动作。</p>"
+            "translation": "<p>你是一名学者，钻研晦涩的科学与复杂的学识。你的怪物可能来自一次失控的实验，或重现古老配方的尝试……也可能是你亲手创造的。无论如何，你运用科学研究并尝试控制体内的怪物。</p><p><strong>属性</strong> 智力</p><p><strong>宿主祝福</strong> 当你受到具有变形特征的突变药剂影响时，你的怪物形态不会尝试对抗突变药剂的效果，而是让你在怪物形态中继续获得该突变药剂的效果。</p><p><strong>初始侧面（1级）</strong> 你的手艺熟练度提升至受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。通过炼金手艺选择的所有物品都必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制作消耗品，且这些消耗品必须是灵药。每日准备期间，你制作至多4份万用制剂。你只能将这些万用制剂用作炸弹，或通过高速炼金制作灵药，即使你也从其他来源获得了万用制剂。你获得高阶炼金术增益。你可以使用高阶炼金术制作4件具有灵药特征的炼金消耗品。</p><p><strong>第二侧面（5级）</strong> 你每日的万用制剂数量增加至5。你每10分钟恢复1份万用制剂。</p><p><strong>第三侧面（9级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至专家。处于凡人形态时，你的炼金炸弹以及通过突变药剂获得的无武装攻击造成额外伤害，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>第四侧面（13级）</strong> 你每日的万用制剂数量增加至6。你使用高阶炼金术制作的具有灵药特征的炼金消耗品数量由4增加至8。</p><p><strong>最终侧面（17级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至大师。</p><p><strong>宿主躁郁</strong> 你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{躁郁溶液}动作。</p>"
+          },
+          {
+            "source": "<p>You are a scholar, a student of obscure science and complex lore. You might have gained your monster during an experiment gone wrong or while recreating ancient formulae… or perhaps, you created it yourself. Whatever the case, you use science to study and try to control the monster within.</p><p><strong>Attribute</strong> Intelligence</p><p><strong>Blessing of the Mortal</strong> If you use an action to enter monster form while under the effects of a mutagen with the polymorph trait, your monster form does not attempt to counteract the effects of your mutagen and you instead gain effects of the mutagen while in your monster form.</p><p><strong>Initial Facet (1st)</strong> You become trained in Crafting and gain the @UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{Alchemical Crafting} skill feat. Any items you choose with Alchemical Crafting must be elixirs. You become trained in alchemical bombs. You gain the @UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{Quick Alchemy} action, but can use it only to create consumables, and the consumables must be elixirs. You create up to 4 versatile vials during your daily preparations. You can only use these versatile vials as bombs or for Quick Alchemy to create elixirs, even if you gain versatile vials from another source. You gain the advanced alchemy benefits. You can use advanced alchemy to create 4 alchemical consumables with the elixir trait.</p><p><strong>Second Facet (5th)</strong> You increase the number of versatile vials per day to 5. You regain 1 versatile vial every 10 minutes.</p><p><strong>Third Facet (9th)</strong> You become an expert in simple weapons, unarmed attacks, and alchemical bombs. You deal additional damage on your alchemical bombs and unarmed attacks you gained from mutagens equal to your @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{frustrated condition} value while in mortal form.</p><p><strong>Fourth Facet (13th)</strong> You increase the number of versatile vials per day to 6. You increase the number of alchemical consumables with the elixir trait you create using advanced alchemy from 4 to 8.</p><p><strong>Final Facet (17th)</strong> You become a master in simple weapons, unarmed attacks, and alchemical bombs.</p><p><strong>Vessel’s Frustration</strong> You gain the @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{Frustrated Solution} action.</p>",
+            "translation": "<p>你是一名学者，钻研晦涩的科学与复杂的学识。你的怪物可能来自一次失控的实验，或重现古老配方的尝试……也可能是你亲手创造的。无论如何，你运用科学研究并尝试控制体内的怪物。</p><p><strong>属性</strong> 智力</p><p><strong>凡人祝福</strong> 若你在受到具有变形特征的突变药剂影响时使用动作进入怪物形态，你的怪物形态不会尝试对抗突变药剂的效果，而是让你在怪物形态中继续获得该突变药剂的效果。</p><p><strong>初始侧面（1级）</strong> 你的手艺熟练度提升至受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。通过炼金手艺选择的所有物品都必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制作消耗品，且这些消耗品必须是灵药。每日准备期间，你制作至多4份万用制剂。你只能将这些万用制剂用作炸弹，或通过高速炼金制作灵药，即使你也从其他来源获得了万用制剂。你获得高阶炼金术增益。你可以使用高阶炼金术制作4件具有灵药特征的炼金消耗品。</p><p><strong>第二侧面（5级）</strong> 你每日的万用制剂数量增加至5。你每10分钟恢复1份万用制剂。</p><p><strong>第三侧面（9级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至专家。处于凡人形态时，你的炼金炸弹以及通过突变药剂获得的无武装攻击造成额外伤害，数值等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p><p><strong>第四侧面（13级）</strong> 你每日的万用制剂数量增加至6。你使用高阶炼金术制作的具有灵药特征的炼金消耗品数量由4增加至8。</p><p><strong>最终侧面（17级）</strong> 你的简易武器、无武装攻击与炼金炸弹熟练度提升至大师。</p><p><strong>宿主躁郁</strong> 你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.P1RYOpU4IMNcjty1]{躁郁溶液}动作。</p>"
           }
         ]
       }
@@ -4290,7 +4298,7 @@
     },
     "iyYMxN5mK3MhCJIP": {
       "name": "我们认识吗？ Do I Know You?",
-      "description": "<p>更换伪装是避免麻烦的好办法，所以你化身为另一个人。</p><p><strong>技能提升</strong> 你的欺骗熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.7F3sTNRoNsQgD8tX]{急用伪装}</p><p><strong>狡黠伏击触发条件</strong> 你向未能识破伪装的生物揭露自己正在伪装。 </p><p><strong>愚弄伎俩</strong> 如果你换上伪装或遮掩身形，@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物便无法认出你，除非其成功进行@Check[Perception|against:deception]检定来辨认你，不过它们仍可能将你认作敌人（由主持人裁定）。</p>",
+      "description": "<p>更换伪装是避免麻烦的好办法，所以你化身为另一个人。</p><p><strong>技能提升</strong> 你的欺骗熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.7F3sTNRoNsQgD8tX]{急用伪装}</p><p><strong>狡黠伏击触发条件</strong> 你向未能识破伪装的生物揭露自己正在伪装。 </p><p><strong>愚弄伎俩</strong> 如果你换上伪装或遮掩身形，@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物便无法认出你，除非其成功进行@Check[Perception|against:deception]检定来辨认你，不过它们仍可能将你认作敌人（由主持人裁定）。</p>",
       "prerequisites": [
         {
           "value": "欺骗受训"
@@ -4299,7 +4307,7 @@
     },
     "j2hjQNr4foZpjX5k": {
       "name": "元素宿主 Elemental Vessel",
-      "description": "<p>你的怪物与某种能量具有强烈的亲和力，这种亲和力已经渗透到凡人形态。选择一种元素：气、土、火、金、水或木。</p><p><strong>凡人——能量调谐</strong> 怪物的力量已经渗入你的体内。你获得所列的凡人形态益处，该益处具有凡人特征。</p><p><strong>怪物——苦痛能量</strong> 怪物的身体不断渗出能量。当你使用原本会采用苦痛躁郁伤害类型的潜能能力时，可以改为选择所选元素的一种伤害类型。处于怪物形态时，你也可以选择将无武装攻击从@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态获得的额外伤害改为此伤害类型。你在怪物形态下还获得所列感官。</p><table class=\"pf2e\"><thead><tr><th>元素</th><th>凡人形态益处</th><th>怪物感官</th><th>苦痛躁郁伤害</th></tr></thead><tbody><tr><td>气</td><td>你的@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}、@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}和@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}距离翻倍。如果你具有飞行速度，则飞行速度增加5尺。</td><td>你忽略天气造成的隐蔽。</td><td>钝击或电击</td></tr><tr><td>土</td><td>你对抗试图@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{推撞}或@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}你的行为时，强韧或反射DC获得+2环境加值。此加值也适用于你对抗试图使你@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}的法术或效果时进行的豁免检定。</td><td>震颤感知（模糊，15尺）</td><td>钝击或穿刺</td></tr><tr><td>火</td><td>你具有等于自身等级一半加上躁郁状态值的火焰抗力（至少为1）。</td><td>你忽略烟雾造成的隐蔽。</td><td>火焰</td></tr><tr><td>金</td><td>你具有等于自身等级一半加上躁郁状态值的电击抗力（至少为1）。</td><td>震颤感知（模糊，15尺）</td><td>穿刺或挥砍</td></tr><tr><td>水</td><td>你具有等于自身等级一半加上躁郁状态值的寒冷抗力（至少为1）。</td><td>水波感知（模糊，30尺）</td><td>钝击或寒冷</td></tr><tr><td>木</td><td>你对抗毒素的豁免获得+2状态加值。</td><td>震颤感知（模糊，15尺）</td><td>钝击或毒素</td></tr></tbody></table>",
+      "description": "<p>你的怪物与某种能量具有强烈的亲和力，这种亲和力已经渗透到凡人形态。选择一种元素：气、土、火、金、水或木。</p><p><strong>凡人——能量调谐</strong> 怪物的力量已经渗入你的体内。你获得所列的凡人形态益处，该益处具有凡人特征。</p><p><strong>怪物——苦痛能量</strong> 怪物的身体不断渗出能量。当你使用原本会采用苦痛躁郁伤害类型的潜能能力时，可以改为选择所选元素的一种伤害类型。处于怪物形态时，你在进行打击时也可以选择将无武装攻击从@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态获得的额外伤害改为此伤害类型。你在怪物形态下还获得所列感官。</p><table class=\"pf2e\"><thead><tr><th>元素</th><th>凡人形态益处</th><th>怪物感官</th><th>苦痛躁郁伤害</th></tr></thead><tbody><tr><td>气</td><td>你的@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}、@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}和@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}距离翻倍。如果你具有飞行速度，则飞行速度增加5尺。</td><td>你忽略天气造成的隐蔽。</td><td>钝击或电击</td></tr><tr><td>土</td><td>你对抗试图@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{推撞}或@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}你的行为时，强韧或反射DC获得+2环境加值。此加值也适用于你对抗试图使你@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}的法术或效果时进行的豁免检定。</td><td>震颤感知（模糊，15尺）</td><td>钝击或穿刺</td></tr><tr><td>火</td><td>你具有等于自身等级一半加上躁郁状态值的火焰抗力（至少为1）。</td><td>你忽略烟雾造成的隐蔽。</td><td>火焰</td></tr><tr><td>金</td><td>你具有等于自身等级一半加上躁郁状态值的电击抗力（至少为1）。</td><td>震颤感知（模糊，15尺）</td><td>穿刺或挥砍</td></tr><tr><td>水</td><td>你具有等于自身等级一半加上躁郁状态值的寒冷抗力（至少为1）。</td><td>水波感知（模糊，30尺）</td><td>钝击或寒冷</td></tr><tr><td>木</td><td>你对抗毒素的豁免获得+2状态加值。</td><td>震颤感知（模糊，15尺）</td><td>钝击或毒素</td></tr></tbody></table>",
       "adventuresText": [
         {
           "path": [
@@ -4412,7 +4420,7 @@
     },
     "k0i8DPAXEZ6qmmA3": {
       "name": "神出鬼没的窃贼 Impossible Burglar",
-      "description": "<p>没有门能阻止你闯入。你可以每小时施放一次@UUID[Compendium.sf2e.spells.6Ot4N22t5tPD51BO]{敲击术}作为天生法术，敲击术对你而言始终是招牌法术，且你@UUID[Compendium.sf2e.actions.2EE4aF4SZpYf0R6H]{开锁}时无须@UUID[Compendium.pf2e.equipment-srd.zvLyCVD8g2PdHJAc]{盗贼工具包}。</p>"
+      "description": "<p>没有门能阻止你闯入。你可以每小时施放一次@UUID[Compendium.sf2e.spells.6Ot4N22t5tPD51BO]{敲击术}作为天生法术，敲击术对你而言始终是招牌法术，且你@UUID[Compendium.sf2e.actions.2EE4aF4SZpYf0R6H]{开锁}时无须@UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{盗贼工具包}。</p>"
     },
     "kFbvubBEL4boLXo6": {
       "name": "斡旋者 Consul",
@@ -4591,7 +4599,7 @@
     },
     "mSNCJYWZkqSBka26": {
       "name": "摆脱影响 Shrug It Off",
-      "description": "<p><span class=\"action-glyph\">F</span> 或 <span class=\"action-glyph\">1</span></p><p>首领否决一个妨碍自身的效果。首领选择移除一个持续伤害效果，或将一个影响自身的状态或负面效果的持续时间缩短1轮，包括移除那些会在首领或其他生物的回合开始或结束时终止的效果。若选择移除持续伤害效果，首领会在移除之前立即承受该伤害。</p><p>或者，首领可以在自己的回合开始时以自由动作使用摆脱影响，移除一个持续时间至多为1分钟的效果，但这样做会使其失去当前回合的所有动作，且在下个回合之前无法使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.pmgRLJt9xrCJNwrY]{预告}。</p>"
+      "description": "<p><span class=\"action-glyph\">F</span> 或 <span class=\"action-glyph\">1</span></p><p>首领否决一个妨碍自身的效果。首领选择移除一个持续伤害效果，或将一个影响自身的状态或负面效果的持续时间缩短1轮，包括移除那些会在首领或其他生物的回合开始或结束时终止的效果。若选择移除持续伤害效果，首领会在移除之前立即承受该伤害。</p><p>或者，首领可以在自己的回合开始时以自由动作使用摆脱影响，移除一个持续时间至多为1分钟的效果，但这样做会使其失去当前回合的所有动作，且在下个回合之前无法使用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.pmgRLJt9xrCJNwrY]{预告}。以自由动作使用时，摆脱影响失去专注和操作特征。</p>"
     },
     "me5bnuBmESOiyJ7o": {
       "name": "疏忽失误 Careless Mistake",
@@ -4631,7 +4639,7 @@
     },
     "n8JxByS3eiKH0slH": {
       "name": "机巧脱逃师 Crafty Escapologist",
-      "description": "<p>无论手铐、藤蔓还是肢体，任何束缚都困不住你。</p><p><strong>技能提升</strong> 你的先决条件技能熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.5YlHrBCZJmb6Q4Lz]{狡猾猎物}</p><p><strong>狡黠伏击触发条件</strong> 你成功从使你@UUID[Compendium.sf2e.conditions.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.sf2e.conditions.VcDeM8A5oI6VqhbM]{束缚}或@UUID[Compendium.sf2e.conditions.eIcWbB5o3pP6OIMe]{禁足}的生物那里@UUID[Compendium.sf2e.actions.SkZAQRkLLkmBQNB9]{逃脱}。</p><p><strong>愚弄伎俩</strong> 受骗生物造成的、需要生物以逃脱摆脱的效果，其难度等级承受状态减值。</p>",
+      "description": "<p>无论手铐、藤蔓还是肢体，任何束缚都困不住你。</p><p><strong>技能提升</strong> 你的先决条件技能熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.5YlHrBCZJmb6Q4Lz]{狡猾猎物}</p><p><strong>狡黠伏击触发条件</strong> 你成功从使你@UUID[Compendium.sf2e.conditions.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.sf2e.conditions.VcDeM8A5oI6VqhbM]{束缚}或@UUID[Compendium.sf2e.conditions.eIcWbB5o3pP6OIMe]{禁足}的生物那里@UUID[Compendium.sf2e.actions.SkZAQRkLLkmBQNB9]{逃脱}。</p><p><strong>愚弄伎俩</strong> 受骗生物造成的、需要生物以逃脱摆脱的效果，其难度等级承受状态减值。</p>",
       "prerequisites": [
         {
           "value": "运动或特技受训"
@@ -4667,7 +4675,7 @@
     },
     "of46ZbIQ47FtCBTr": {
       "name": "远程伏击 Ranged Waylay",
-      "description": "<p>有时，施展诡计的最佳位置就在远处。你可以通过@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}反应进行远程打击；若触发生物位于你的武器或无武装攻击的第一个射程增量内，则判断是否满足狡黠伏击的需求时，远程武器和远程无武装攻击视为近战。</p>",
+      "description": "<p>有时，施展诡计的最佳位置就在远处。你可以通过@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}反应进行远程打击来代替近战打击；若触发生物位于你的武器或无武装攻击的第一个射程增量内，则判断是否满足狡黠伏击的需求时，远程武器和远程无武装攻击视为近战。</p>",
       "prerequisites": [
         {
           "value": "狡黠伏击"
@@ -4682,8 +4690,8 @@
             0,
             "text"
           ],
-          "source": "You can make ranged Strikes with Cunning Waylay, and ranged weapons and unarmed attacks meet its requirements if the triggering creature is within their first range increment.",
-          "translation": "你可以通过狡黠伏击进行远程打击；若触发生物位于远程武器或远程无武装攻击的第一个射程增量内，它们便满足狡黠伏击的需求。"
+          "source": "You can make ranged Strikes instead of melee Strikes with Cunning Waylay, and ranged weapons and unarmed attacks meet its requirements if the triggering creature is within their first range increment.",
+          "translation": "你可以通过狡黠伏击进行远程打击来代替近战打击；若触发生物位于远程武器或远程无武装攻击的第一个射程增量内，它们便满足狡黠伏击的需求。"
         }
       ]
     },
@@ -4693,7 +4701,7 @@
     },
     "p28EeE2pVRPUgOQm": {
       "name": "篡位者 Usurper",
-      "description": "<p>世界是一场精心构筑的游戏，你立志赢下它，必要时也不惜作弊。无论是王国、组织还是神系，你都认为自己应当居于你想征服的体制顶端。有人或许会说你的自信是自负，但你知道，自己所渴求的一切都是天赋的权利。</p><p><strong>法术体系</strong> 神术</p><p><strong>诡计技能</strong> 宗教</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.5gophZ4AOKW4VW27]{相位矢}；1 环：@UUID[Compendium.pf2e.spells-srd.8Uzc9WKqRr755S5d]{天际雷球}；2 环：@UUID[Compendium.pf2e.spells-srd.qCmihBL0G0G5ExPF]{长驻仆役}；3 环：@UUID[Compendium.pf2e.spells-srd.1INVZLR5tMzSPZVZ]{驱退术}；4 环：@UUID[Compendium.pf2e.spells-srd.CVvkveEH7lonSTZd]{傲气凌人}；5 环：@UUID[Compendium.pf2e.spells-srd.Hp2wmnRS6TUGZlZ2]{号召旗帜}；6 环：@UUID[Compendium.pf2e.spells-srd.IN46qySRdMdpcd0y]{虚像部署}；7 环：@UUID[Compendium.pf2e.spells-srd.3ZNuJm5LDA8GkFsH]{忤逆神力}；8 环：@UUID[Compendium.pf2e.spells-srd.vm9O7ne48NM72yrJ]{坠天术}；9 环：@UUID[Compendium.pf2e.spells-srd.fkDeKktdmbeplYRY]{神威如岳}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.ejlCt2APqYcpBAot]{向我跪拜}</p><p><strong>惯用手法</strong> 他们终将在你面前跪下。对抗被击倒而@UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}，或被强制移动的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物时，你的防御等级获得环境加值。该防御等级环境加值等于该生物的受骗状态值，持续至其被击倒或被强制移动效果移动后的 1 轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5O4L1LwxksEUNTaZ]{效果：篡位者惯用手法}</p>",
+      "description": "<p>世界是一场精心构筑的游戏，你立志赢下它，必要时也不惜作弊。无论是王国、组织还是神系，你都认为自己应当居于你想征服的体制顶端。有人或许会说你的自信是自负，但你知道，自己所渴求的一切都是天赋的权利。</p><p><strong>法术体系</strong> 神术</p><p><strong>诡计技能</strong> 宗教</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.pf2e.spells-srd.Item.5gophZ4AOKW4VW27]{相位矢}；1 环：@UUID[Compendium.pf2e.spells-srd.Item.8Uzc9WKqRr755S5d]{天际雷球}；2 环：@UUID[Compendium.pf2e.spells-srd.Item.qCmihBL0G0G5ExPF]{长驻仆役}；3 环：@UUID[Compendium.pf2e.spells-srd.Item.1INVZLR5tMzSPZVZ]{驱退术}；4 环：@UUID[Compendium.pf2e.spells-srd.Item.CVvkveEH7lonSTZd]{傲气凌人}；5 环：@UUID[Compendium.pf2e.spells-srd.Item.Hp2wmnRS6TUGZlZ2]{号召旗帜}；6 环：@UUID[Compendium.pf2e.spells-srd.Item.IN46qySRdMdpcd0y]{虚像部署}；7 环：@UUID[Compendium.pf2e.spells-srd.Item.3ZNuJm5LDA8GkFsH]{忤逆神力}；8 环：@UUID[Compendium.pf2e.spells-srd.Item.vm9O7ne48NM72yrJ]{坠天术}；9 环：@UUID[Compendium.pf2e.spells-srd.Item.fkDeKktdmbeplYRY]{神威如岳}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.ejlCt2APqYcpBAot]{向我跪拜}</p><p><strong>惯用手法</strong> 他们终将在你面前跪下。对抗被击倒而@UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}，或被强制移动的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}生物时，你的防御等级获得环境加值。该防御等级环境加值等于该生物的受骗状态值，持续至其被击倒或被强制移动效果移动后的 1 轮。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.5O4L1LwxksEUNTaZ]{效果：篡位者惯用手法}</p>",
       "adventuresText": [
         {
           "path": [
@@ -4895,7 +4903,7 @@
     },
     "sgD8pvQR8SR4QTpp": {
       "name": "欢乐爆破手 Jolly Bomber",
-      "description": "<p>你使用爆炸混合物对抗敌人，用炸弹令整个战场陷入混乱。借助魔法和诡术师的道具，你无需炼金术师工具包就能@UUID[Compendium.sf2e.actions.rmwa3OyhTZ2i2AHl]{制作}炼金炸弹。</p><p>你可以用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}反应进行炼金炸弹打击；只要触发生物位于第一个射程增量内，炼金炸弹便满足狡黠伏击的条件。你的炸弹对受骗生物造成的溅射伤害增加等于其受骗状态值的数值。</p><p>你获得@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Jkl5KOZih7MoMqAJ#quick-alchemy-benefits]{高速炼金}的益处，但只能用它创造消耗品，且这些消耗品必须是炼金炸弹。你通过@UUID[Compendium.pf2e.feats-srd.is3Oz9wt11lNq62K]{炼金手艺}选择的所有物品都必须是炼金炸弹。</p><p>你在每日准备期间创造至多4个万用制剂。诡术师的万用制剂通常呈现适合其诡计的形态，例如伪信者的宗教圣徽，或表演家的纸牌。</p><hr><p><strong>特殊</strong> 如果你还拥有@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.of46ZbIQ47FtCBTr]{远程伏击}诡术师专长，则你投掷炼金炸弹时，其射程增量为30尺，取代通常的20尺。</p>",
+      "description": "<p>你使用爆炸混合物对抗敌人，用炸弹令整个战场陷入混乱。借助魔法和诡术师的道具，你无需炼金术师工具包就能@UUID[Compendium.sf2e.actions.rmwa3OyhTZ2i2AHl]{制作}炼金炸弹。</p><p>你可以用@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.CpuM8d830w129JDa]{狡黠伏击}反应进行炼金炸弹打击；只要触发生物位于第一个射程增量内，炼金炸弹便满足狡黠伏击的条件。你的炸弹对受骗生物造成的溅射伤害增加等于其受骗状态值的数值。</p><p>你获得@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Jkl5KOZih7MoMqAJ#quick-alchemy-benefits]{高速炼金}的益处，但只能用它创造消耗品，且这些消耗品必须是炼金炸弹。你通过@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}选择的所有物品都必须是炼金炸弹。</p><p>你在每日准备期间创造至多4个万用制剂。诡术师的万用制剂通常呈现适合其诡计的形态，例如伪信者的宗教圣徽，或表演家的纸牌。</p><hr><p><strong>特殊</strong> 如果你还拥有@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.of46ZbIQ47FtCBTr]{远程伏击}诡术师专长，则你投掷炼金炸弹时，其射程增量为30尺，取代通常的20尺。</p>",
       "prerequisites": [
         {
           "value": "手艺达到受训"
@@ -4999,6 +5007,10 @@
       "name": "恐惧值 Dread",
       "description": "<p>当一个生物进入恐惧区域时，立即获得1恐惧值，且在恐惧区域内无法将其降至1以下。具有恐惧值的生物，其d20检定使成功程度降低一级的骰面值上限提高。此外，当该生物成为需要d20检定的敌对效果的目标时，其恐惧值会降低该d20检定使成功程度提升一级所需的骰面值。当一个生物的恐惧值为1时，使用通常的结果（仅自然1和自然20）；恐惧值为2时，大失败的骰面范围扩大为自然1和2，敌对效果大成功的骰面范围扩大为自然19和20，以此类推。</p><p>如果一个生物的恐惧值将要增加至超过5，则改为承受一次@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.0Xzg4xhLvy2d55c9]{惊吓}的效果，而不会增加恐惧值；该惊吓效果只影响该生物。如果惊吓效果通常作用于一片区域，则改为仅作用于该生物当前所在的空间；如果效果作用于区域内的特定目标（例如光源或门），则改为作用于距离该生物最近的适当空间。</p><p>@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.i9WMtcz1oOMNxeai]{恐怖模式}</p>"
     },
+    "tpbAfjZ2zCwiUMt3": {
+      "name": "受骗温顺 Duped and Docile",
+      "description": "<p>受骗者算不上威胁，他们温顺得很。当你使一个生物获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.XNyElp6jUnKvXkf5]{受骗}状态，或提高其受骗状态值时，该生物在1轮内无法与其盟友形成夹击。</p>"
+    },
     "txkpjDUWsEPXdXtj": {
       "name": "延伸挥击 Vaulting Swing",
       "description": "<p><strong>要求</strong> 你正用 2 只手持用一件近战武器。</p><hr><p>你将武器伸至极远处，攻击附近的一个蠢货。对一个具有受骗状态的生物进行一次打击；仅就此次打击而言，其触及增加目标受骗状态值 × 5 尺。</p>",
@@ -5055,7 +5067,7 @@
     },
     "v3ZmYfhjs3ywnAN6": {
       "name": "当当！ Ta-dah!",
-      "description": "<p>一次翻滚着陆，也许正是吸引所有人注意的最佳方式。</p><p><strong>技能提升</strong> 你的特技熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.bJ4tF95Byy7wCS65]{翻滚着陆}</p><p><strong>狡黠伏击触发</strong> 你在一个生物相邻处结束翻滚着陆带来的移动。</p><p><strong>愚弄伎俩</strong> 你在一个受骗生物相邻处结束翻滚着陆时，可以用自由动作使用狡黠伏击。</p>",
+      "description": "<p>一次翻滚着陆，也许正是吸引所有人注意的最佳方式。</p><p><strong>技能提升</strong> 你的特技熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.bJ4tF95Byy7wCS65]{翻滚着陆}</p><p><strong>狡黠伏击触发</strong> 你在一个生物相邻处结束翻滚着陆带来的移动。</p><p><strong>愚弄伎俩</strong> 你在一个受骗生物相邻处结束翻滚着陆时，可以用自由动作使用狡黠伏击。</p>",
       "prerequisites": [
         {
           "value": "特技受训"
@@ -5106,8 +5118,8 @@
             0,
             "text"
           ],
-          "source": "You end your movement from a @UUID[Compendium.pf2e.feats-srd.bJ4tF95Byy7wCS65]{Rolling Landing} adjacent to a creature.",
-          "translation": "你在一个生物相邻处结束@UUID[Compendium.pf2e.feats-srd.bJ4tF95Byy7wCS65]{翻滚着陆}带来的移动。"
+          "source": "You end your movement from a @UUID[Compendium.pf2e.feats-srd.Item.bJ4tF95Byy7wCS65]{Rolling Landing} adjacent to a creature.",
+          "translation": "你在一个生物相邻处结束@UUID[Compendium.pf2e.feats-srd.Item.bJ4tF95Byy7wCS65]{翻滚着陆}带来的移动。"
         }
       ]
     },
@@ -5150,7 +5162,7 @@
     },
     "wKnqAN8kuw1fDMNA": {
       "name": "伪信者 Charlatan",
-      "description": "<p>假装虔诚信仰能带来许多好处。有些人如此行事是为了颠覆教会，在被自己毁灭之人的余烬上起舞。另一些人潜入信仰团体并无敌意，只是夸大资历以推进自己的目标。无论动机为何，伪信者最好藏好自己的意图……而他们也早已学会轻松做到这一点。</p><p><strong>传承 </strong>神术</p><p><strong>诡计技能</strong> 宗教</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.vLzFcIaSXs7YTIqJ]{传讯术}；1环：@UUID[Compendium.sf2e.spells.PRrZ7anETWPm90YY]{伪装灵光}；2环：@UUID[Compendium.pf2e.spells-srd.q5qmNn144ZJGxnvJ]{宽严得体}；3环：@UUID[Compendium.sf2e.spells.3x6eUCm17n6ROzUa]{信念崩塌}；4环：@UUID[Compendium.pf2e.spells-srd.5z1700cfG8Ybm0e6]{伪夺天工}；5环：@UUID[Compendium.sf2e.spells.GP3wewkQXEPrLxYj]{深层暗示}；6环：@UUID[Compendium.sf2e.spells.WPXzPl7YbMEIGWfi]{假像术}；7环：@UUID[Compendium.pf2e.spells-srd.ggtZTxeyEnDYbt6f]{片刻复位}；8环：@UUID[Compendium.pf2e.spells-srd.MS60WhVifb45qORJ]{灵魂灾疫}；9环：@UUID[Compendium.pf2e.spells-srd.T5Mt4jXFuh14uREv]{神术吸取}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.dwE6GGvbkpfvgKUt]{伪装信徒}</p><p><strong>惯用手法</strong> 你善于欺骗信徒。对于@UUID[Compendium.pf2e.spells-srd.7tR29sQt35NfIWqN]{破戒处罚}或@UUID[Compendium.pf2e.spells-srd.hiVL8qsnTJtpouw0]{神圣化身}等法术，你可以选用任意神祇，只要在施放法术时持用该神祇的宗教象征物即可。当你持用一位神祇的宗教象征物时，对抗该神祇信徒的防御等级获得等于该信徒受骗状态值的环境加值。此效果也适用于会畏惧该神祇信徒的敌人，例如面对法莱斯玛仆从的不死生物（由主持人裁定）。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.I5v0LZ24edDWTHG2]{效果：伪信者愚弄}</p>"
+      "description": "<p>假装虔诚信仰能带来许多好处。有些人如此行事是为了颠覆教会，在被自己毁灭之人的余烬上起舞。另一些人潜入信仰团体并无敌意，只是夸大资历以推进自己的目标。无论动机为何，伪信者最好藏好自己的意图……而他们也早已学会轻松做到这一点。</p><p><strong>传承 </strong>神术</p><p><strong>诡计技能</strong> 宗教</p><p><strong>把戏锦囊</strong> 戏法：@UUID[Compendium.sf2e.spells.vLzFcIaSXs7YTIqJ]{传讯术}；1环：@UUID[Compendium.sf2e.spells.PRrZ7anETWPm90YY]{伪装灵光}；2环：@UUID[Compendium.pf2e.spells-srd.Item.q5qmNn144ZJGxnvJ]{宽严得体}；3环：@UUID[Compendium.sf2e.spells.3x6eUCm17n6ROzUa]{信念崩塌}；4环：@UUID[Compendium.pf2e.spells-srd.Item.5z1700cfG8Ybm0e6]{伪夺天工}；5环：@UUID[Compendium.sf2e.spells.GP3wewkQXEPrLxYj]{深层暗示}；6环：@UUID[Compendium.sf2e.spells.WPXzPl7YbMEIGWfi]{假像术}；7环：@UUID[Compendium.pf2e.spells-srd.Item.ggtZTxeyEnDYbt6f]{片刻复位}；8环：@UUID[Compendium.pf2e.spells-srd.Item.MS60WhVifb45qORJ]{灵魂灾疫}；9环：@UUID[Compendium.pf2e.spells-srd.Item.T5Mt4jXFuh14uREv]{神术吸取}</p><p><strong>嘲弄法术</strong> @UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.dwE6GGvbkpfvgKUt]{伪装信徒}</p><p><strong>惯用手法</strong> 你善于欺骗信徒。对于@UUID[Compendium.pf2e.spells-srd.Item.7tR29sQt35NfIWqN]{破戒处罚}或@UUID[Compendium.pf2e.spells-srd.Item.hiVL8qsnTJtpouw0]{神圣化身}等法术，你可以选用任意神祇，只要在施放法术时持用该神祇的宗教象征物即可。当你持用一位神祇的宗教象征物时，对抗该神祇信徒的防御等级获得等于该信徒受骗状态值的环境加值。此效果也适用于会畏惧该神祇信徒的敌人，例如面对法莱斯玛仆从的不死生物（由主持人裁定）。@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.I5v0LZ24edDWTHG2]{效果：伪信者愚弄}</p>"
     },
     "wqmaaglbFHCEOvGW": {
       "name": "危险喷吐 Hazardous Spew",
@@ -5184,7 +5196,7 @@
     },
     "xiAApK83w7Z28WIC": {
       "name": "铭记恐惧 Remember the Fear",
-      "description": "<p>让曾被你吓坏的人再次想起你能带来的恐惧，才是真正的力量。</p><p><strong>技能提升</strong> 你的威吓熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.iDimfGmQHacwxeh2]{恐吓御敌}</p><p><strong>狡黠伏击触发</strong> 你对抗一个生物施放的法术进行豁免，且此次豁免享有恐吓御敌提供的环境加值并取得成功时。</p><p><strong>愚弄伎俩</strong> 对抗受骗生物的法术时，恐吓御敌为你的豁免提供的环境加值增加，增加值等于该生物的受骗状态值。</p>",
+      "description": "<p>让曾被你吓坏的人再次想起你能带来的恐惧，才是真正的力量。</p><p><strong>技能提升</strong> 你的威吓熟练度提升至专家</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.Item.iDimfGmQHacwxeh2]{恐吓御敌}</p><p><strong>狡黠伏击触发</strong> 你对抗一个生物施放的法术进行豁免，且此次豁免享有恐吓御敌提供的环境加值并取得成功时。</p><p><strong>愚弄伎俩</strong> 对抗受骗生物的法术时，恐吓御敌为你的豁免提供的环境加值增加，增加值等于该生物的受骗状态值。</p>",
       "prerequisites": [
         {
           "value": "威吓受训"
@@ -5197,8 +5209,8 @@
             2,
             "text"
           ],
-          "source": "When you succeed at a save against a spell cast by a creature and you have a circumstance bonus to the save from @UUID[Compendium.pf2e.feats-srd.iDimfGmQHacwxeh2]{Terrifying Resistance}.",
-          "translation": "你对抗一个生物施放的法术进行豁免，且此次豁免享有@UUID[Compendium.pf2e.feats-srd.iDimfGmQHacwxeh2]{恐吓御敌}提供的环境加值并取得成功时。"
+          "source": "When you succeed at a save against a spell cast by a creature and you have a circumstance bonus to the save from @UUID[Compendium.pf2e.feats-srd.Item.iDimfGmQHacwxeh2]{Terrifying Resistance}.",
+          "translation": "你对抗一个生物施放的法术进行豁免，且此次豁免享有@UUID[Compendium.pf2e.feats-srd.Item.iDimfGmQHacwxeh2]{恐吓御敌}提供的环境加值并取得成功时。"
         },
         {
           "path": [
@@ -5219,8 +5231,8 @@
             0,
             "text"
           ],
-          "source": "When you succeed at a save against a spell cast by a creature and you have a circumstance bonus to the save from @UUID[Compendium.pf2e.feats-srd.iDimfGmQHacwxeh2]{Terrifying Resistance}.",
-          "translation": "你对抗一个生物施放的法术进行豁免，且此次豁免享有@UUID[Compendium.pf2e.feats-srd.iDimfGmQHacwxeh2]{恐吓御敌}提供的环境加值并取得成功时。"
+          "source": "When you succeed at a save against a spell cast by a creature and you have a circumstance bonus to the save from @UUID[Compendium.pf2e.feats-srd.Item.iDimfGmQHacwxeh2]{Terrifying Resistance}.",
+          "translation": "你对抗一个生物施放的法术进行豁免，且此次豁免享有@UUID[Compendium.pf2e.feats-srd.Item.iDimfGmQHacwxeh2]{恐吓御敌}提供的环境加值并取得成功时。"
         },
         {
           "path": [
