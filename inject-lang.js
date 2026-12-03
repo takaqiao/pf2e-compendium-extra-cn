@@ -1,6 +1,7 @@
 import './scripts/stealthy-i18n.mjs';
 import './scripts/stylish-shop-i18n.mjs';
 import './scripts/module-language-files.mjs';
+import './scripts/trigger-animations-display.mjs';
 import './scripts/animal-companions-strike.mjs';
 
 /**
@@ -55,6 +56,7 @@ const EXTERNAL_LANG_SOURCES = [
   'pf2e-team-plus-oracles-remastered',
   'pf2e-team-plus-magic',
   'pf2e-team-plus-adventures',
+  'pf2e-team-plus-alchemists',
   // Battlezoo checkpoint: only the six modules included in this release.
   'battlezoo-ancestries-demigods',
   'battlezoo-ancestries-year-of-mysteries-pf2e',
@@ -78,7 +80,10 @@ const EXTERNAL_LANG_SOURCES = [
 ];
 // Sources whose file under lang/external/ is not named after the module.
 const EXTERNAL_LANG_FILES = {'stylish-shop': 'stylish-shop-overrides'};
-const PF2_CHINESE_SOURCES = new Set(['pf2e-team-plus-adventures', 'stylish-shop']);
+const PF2_CHINESE_SOURCES = new Set([
+  'pf2e-team-plus-adventures', 'pf2e-team-plus-alchemists', 'pf2e-team-plus-magic',
+  'battlezoo-ancestries-year-of-mysteries-pf2e', 'stylish-shop',
+]);
 
 Hooks.once('i18nInit', async () => {
   let totalKeys = 0;

@@ -6,7 +6,11 @@ import test from 'node:test';
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
 // Each module's file and the namespace its keys live under.
 const NAMESPACES = {sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC'};
-const MODULES = Object.keys(NAMESPACES);
+const MODULES = [
+  ...Object.keys(NAMESPACES),
+  'bbmm', 'pf2e-dailies', 'pf2e-runesmith-assistant', 'pf2e-summons-assistant',
+  'pf2e-trigger-animations-trove', 'trigger-animations',
+];
 const languagePath = module => new URL(`../lang/external/${module}.json`, import.meta.url).href;
 const hooks = new Map();
 globalThis.Hooks = {once(name, callback) {
@@ -40,6 +44,17 @@ test('Chinese language files are registered on Extra before localization loads',
       {lang: 'zh-CN', path: languagePath(id), system: 'pf2e'},
       {lang: 'zh-Hans', path: languagePath(id), system: 'pf2e'},
     ], id);
+  }
+});
+
+test('the registered language files also resolve for SF2e', async () => {
+  const runtime = environment({system: 'sf2e'});
+  runtime.init();
+  for (const id of MODULES) {
+    const [entry] = entriesFor(runtime.module, id);
+    assert.equal(entry.system, 'sf2e', id);
+    const data = JSON.parse(await readFile(new URL(entry.path), 'utf8'));
+    assert.ok(Object.keys(data).length, id);
   }
 });
 

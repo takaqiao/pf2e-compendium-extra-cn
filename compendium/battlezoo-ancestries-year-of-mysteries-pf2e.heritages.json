@@ -232,6 +232,66 @@
     "Moralizing Fable": {
       "name": "劝诫寓言裔 Moralizing Fable",
       "description": "<p>你的故事关乎社会规范与公共道德：有德者获赏，作恶者受罚。当然，这需要能分辨两者。你靠故事赋予的本能来判断，而非依赖凡人用以区分的感官线索。选择宗教（若侧重美德与道德）或社群（若侧重礼仪与“得体”举止），你在该技能上的熟练度变为受训。此外，若有人试图对你说谎，而所选技能DC高于你的察觉DC，则用该技能DC代替察觉DC来判断其是否成功。</p>"
+    },
+    "Impossible Enigmite": {
+      "name": "违理谜灵 Impossible Enigmite",
+      "description": "<p>你的身体能弯折到不可思议的角度。也许是因为你天生没有关节，也许是因为你的身体本就由彼此分离的部件组成，各自悬列，拼出一副人形。因此，几乎没有什么东西能长时间抓住你。每当你的逃脱检定成功，或你对抗会使你陷入@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}的效果时豁免成功，结果都改为大成功。每当生物试图[[/act grapple]]你而检定失败时，结果改为大失败。</p>",
+      "ancestryName": "谜灵 Enigmite"
+    },
+    "Panoptic Enigmite": {
+      "name": "全视谜灵 Panoptic Enigmite",
+      "description": "<p>你浑身上下都长着眼睛，可以同时望向四面八方。你可以花费一个具有专注特征的单动作，获得全域视野，直到你的下个回合开始。在此期间，你能看清四面八方，因此不会被夹击。</p>",
+      "ancestryName": "谜灵 Enigmite"
+    },
+    "Hierophant Xulgath": {
+      "name": "祭司地蜥人 Hierophant Xulgath",
+      "description": "<p>有位神祇决定将自身神力的一星火种赐予你。这位神祇可能是地蜥人战斗祭司的古老庇护者之一，其中有许多邪魔或其他亵渎之物。也可能是有意对抗腐化势力的神祇。你决定接受这份恩赐，至少眼下如此。选择一个常见神术戏法。你可以随意将其作为神术天生法术施放。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Sanguine Enigmite": {
+      "name": "涌血谜灵 Sanguine Enigmite",
+      "description": "<p>你浑身渗出大量鲜血，还能操控血液增强自身。当你受到持续流血伤害时，你可以选择将相应的纯骰检定DC降低或提高5，通常是从15降至10，或从15升至20。这可以与特别有效的协助叠加，但不能与其他降低该纯骰检定DC的效果叠加。此外，每当你在自己回合结束时受到持续流血伤害，你的武器和无武装攻击伤害掷骰获得环境加值，每颗武器伤害骰提供+1加值，直到你的下个回合结束。</p><p>@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.effects.Item.k7UZgpIvtONPl8Ym]{效果：涌血谜灵}</p>",
+      "ancestryName": "谜灵 Enigmite"
+    },
+    "Toothy Xulgath": {
+      "name": "锯齿地蜥人 Toothy Xulgath",
+      "description": "<p>你坚固的牙齿是对敌的利器。牙尖不是寻常的尖锥形，而是长着一道橙色锯齿脊，天生含有铁和微量的其他金属，因而格外坚韧。你获得噬咬无武装攻击，造成1d6挥砍伤害，具有灵巧和娴熟特征，属于搏击武器组。你的噬咬与搏击组的大多数无武装攻击具有不同的重击专精效果：目标受到1d6流血伤害。此流血伤害获得物品加值，等于该武器对攻击检定的物品加值。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Sniffer Xulgath": {
+      "name": "灵嗅地蜥人 Sniffer Xulgath",
+      "description": "<p>你的嗅觉格外敏锐，能品味世间千百种芬芳。你获得一种特殊感官：范围为30尺的模糊灵敏嗅觉。这意味着你能靠嗅觉判定生物的确切位置。如果你位于该生物的下风处，GM通常会将此范围加倍。若位于其上风处，则会将范围减半。此外，当你试图确定灵敏嗅觉范围内一个无踪生物的位置时，你的察觉检定获得+2环境加值。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Cavecrawler Xulgath": {
+      "name": "穿洞地蜥人 Cavecrawler Xulgath",
+      "description": "<p>你继承了先祖在幽深洞穴中自如行动的本领，能攀上岩壁，也能侧身挤过狭缝。你选择特技或运动，在所选技能上受训。如果两项都已受训，则改为在另一项技能上受训。攀爬岩壁、钟乳石或其他天然岩石时，成功便可按一半速度移动，大成功时可按全速移动（如果你有迅速攀爬，成功即可按全速移动）。使用攀爬速度时，此能力不影响你的移动。如果你在用于挤入的特技检定中成功，则改为大成功。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Brightcrested Xulgath": {
+      "name": "艳冠地蜥人 Brightcrested Xulgath",
+      "description": "<p>鲜艳的冠饰或棘刺点缀着你的身体，昭示着你的健康、自信与力量。你的威吓达到受训。若已在威吓上受训，则改为在另一项技能上受训。你还获得金刚怒目和迅速胁迫两个技能专长。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Tentaculiferous Enigmite": {
+      "name": "多触谜灵 Tentaculiferous Enigmite",
+      "description": "<p>你身上长满各式各样的触手，或是类似的蠕动肢体。把它们聚在一起，就能伸得更远。你获得@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.actions.Item.hsSd0fpilCsHALsF]{聚拢触手}动作。</p>",
+      "ancestryName": "谜灵 Enigmite"
+    },
+    "Verrucose Enigmite": {
+      "name": "疣生谜灵 Verrucose Enigmite",
+      "description": "<p>你身上满是肿块、赘生物和其他突起，不断有奇异的液体从中渗出。你获得@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.actions.Item.acDmblfx1xgDPZdA]{渗出异液}反应。</p>",
+      "ancestryName": "谜灵 Enigmite"
+    },
+    "Apostate Xulgath": {
+      "name": "弃信地蜥人 Apostate Xulgath",
+      "description": "<p>你天生带着一道印记，将你与某股恶意的超自然力量联系在一起。它可能是一位大邪魔、一位邪秽神祇，或是一位谜团。身边的地蜥人大概都曾以为你会成为侍奉那位神祇的战斗祭司，你却选择拒绝这与生俱来的命运。你获得@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.actions.Item.LYxaGB2aDuZvfCYm]{拒斥神恩}反应。无论你如何抗拒，那位神祇仍想将你置于自己的影响之下。你可能会目睹异象、做噩梦，或经历其他与其力量有关的事情。此外，这位你不愿侍奉的庇护者的信徒和仆从本能地憎恨你，自然会对你抱有敌意。他们对你造成伤害时，伤害掷骰还获得+2状态加值。</p>",
+      "ancestryName": "地蜥人 Xulgath"
+    },
+    "Dentate Enigmite": {
+      "name": "遍齿谜灵 Dentate Enigmite",
+      "description": "<p>你身上长满牙齿、尖刺或类似的突起，甚至可能还有许多张小嘴。你获得短刃武器组的牙齿无武装攻击，造成1d6穿刺伤害，具有娴熟和多用（钝击）特征。</p>",
+      "ancestryName": "谜灵 Enigmite"
     }
   },
   "folders": {
@@ -243,6 +303,11 @@
     "Fable": "寓言裔 Fable",
     "Serpentfolk": "蛇人 Serpentfolk",
     "Will-o'-Wisp": "鬼火 Will-o'-Wisp",
-    "Kushtaka": "陆獭人 Kushtaka"
+    "Kushtaka": "陆獭人 Kushtaka",
+    "Enigmite": "谜灵 Enigmite",
+    "Xulgath": "地蜥人 Xulgath"
+  },
+  "mapping": {
+    "ancestryName": "system.ancestry.name"
   }
 }

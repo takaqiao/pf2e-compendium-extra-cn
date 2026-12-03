@@ -13,7 +13,7 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  const unit=n=>ui.get(`ui-${String(n).padStart(3,'0')}`);
  // Upstream is recognised by module id and by each row's exact source text, never by version or file hash.
  const allowed=mid=>{
-  try {const m=game.modules.get(mid);return game.system?.id===data.system
+  try {const m=game.modules.get(mid);return (game.system?.id===data.system||mid===MAGIC&&game.system?.id==='sf2e')
    && game.i18n?.lang==='cn'
    && game.modules.get(EXTRA)?.active===true&&['full','ondemand'].includes(game.settings.get('babele','loadingMode'))
    && Object.hasOwn(data.profiles,mid)&&m?.active===true;
@@ -22,9 +22,20 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  const optional=mid=>Object.hasOwn(data.optional,mid)&&game.modules.get(mid)?.active===true;
  // An upstream release may drop a setting; a missing one must not skip later replacements.
  const setting=(mid,key)=>{try{return game.settings.get(mid,key);}catch{return undefined;}};
+ // The SF2e mirror keeps the Magic+ item IDs. Core spells have their own identities.
+ function masteryUuid(item){
+  const uuid=sourceUuid(item),prefix=`Compendium.${MAGIC}.sf2e-items.Item.`;
+  return game.system?.id==='sf2e'&&uuid?.startsWith(prefix)
+   ?`Compendium.${MAGIC}.items.Item.${uuid.slice(prefix.length)}`:uuid;
+ }
+ function knownMastery(item){
+  const uuid=masteryUuid(item);
+  return data.dynamic.some(row=>row.uuid===uuid);
+ }
+ const mastered=item=>dynamicCandidate(item,data.dynamic,masteryUuid(item));
  function presentationFor(item){
   if(!allowed(MAGIC))return null;
-  const row=dynamicCandidate(item,data.dynamic),p=row?.presentation;if(!p)return null;
+  const row=mastered(item),p=row?.presentation;if(!p)return null;
   const id=item.variantId??item.appliedOverlays?.get?.('override')??null;
   if(id&&!Object.hasOwn(p.overlays,id))return null;
   return {row,id,fields:{...p.base,...(id?p.overlays[id].fields:{})}};
@@ -61,10 +72,12 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
    if(!module?.active||!profile)return;
    const sources=new Map();
    const checks=await Promise.allSettled([profile,...Object.values(profile.additionalVersions??{})].map(async p=>{
-    const matches=await Promise.all(Object.entries(p.files).map(async([path,hash])=>{
+    // Split builds list the loader first. An older loader never refers to the newer chunks.
+    for(const [path,hash] of Object.entries(p.files)){
      if(!sources.has(path))sources.set(path,Promise.resolve(fetchSource(`modules/${mid}/${path}`)).then(sha256));
-     return await sources.get(path)===hash;
-    }));return matches.every(Boolean);
+     if(await sources.get(path)!==hash)return false;
+    }
+    return true;
    }));
    const reviewed=checks.some(r=>r.status==='fulfilled'&&r.value===true);
    diagnostics.sourceChecks.push({module:mid,version:module.version,reviewed});
@@ -87,8 +100,8 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  function displayedName(item){
   if(!item)return null;
   if(allowed(MAGIC)){
-   if(item.name===unit(4).source&&uuidTail(sourceUuid(item))==='4ryvly84IUf6HZaO')return unit(4).after;
-   const row=dynamicCandidate(item,data.dynamic);
+   if(item.name===unit(4).source&&masteryUuid(item)===`Compendium.${MAGIC}.items.Item.4ryvly84IUf6HZaO`)return unit(4).after;
+   const row=mastered(item);
    if(row){
     const context=presentationFor(item),variant=context?.id?row.presentation.overlays[context.id]?.name:null;
     if(variant&&item.name===variant.source)return variant.after;
@@ -103,16 +116,16 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  function nameIn(root,item){const name=displayedName(item);if(name)replaceText(root,item.name,name);return name;}
  async function dynamicIn(root,item){
   if(!root||!allowed(MAGIC))return false;
-  const row=dynamicCandidate(item,data.dynamic);if(!row)return false;
+  const row=mastered(item);if(!row)return false;
   if(root.matches('[contenteditable="true"],.ProseMirror')||root.closest('.prosemirror'))return false;
   const before=item.system.description.value,opts={secrets:item.isOwner,rollData:item.getRollData?.()??{},relativeTo:item};
   const enrich=game.pf2e?.TextEditor?.enrichHTML;if(typeof enrich!=='function')return false;
   const [en,cn]=await Promise.all([enrich.call(game.pf2e.TextEditor,before,opts),enrich.call(game.pf2e.TextEditor,row.after,opts)]);
-  if(!allowed(MAGIC)||dynamicCandidate(item,data.dynamic)!==row)return false;
+  if(!allowed(MAGIC)||mastered(item)!==row)return false;
   if(patchFragment(root,en,cn)){diagnostics.dynamicApplied++;return true;}return false;
  }
  function headerButtons(sheet,buttons){
-  if(!allowed(MAGIC)||!data.dynamic.some(r=>r.uuid===sourceUuid(sheet.item)))return;
+  if(!allowed(MAGIC)||!knownMastery(sheet.item))return;
   for(const b of buttons)if(b.class==='dynamic-mastery'&&b.label===unit(1).source)b.label=unit(1).after;
  }
  function watch(root,run){
@@ -140,7 +153,7 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
    }
   }
   const dynamicButton=root.querySelector('.dynamic-mastery');
-  if(dynamicButton&&allowed(MAGIC)&&data.dynamic.some(r=>r.uuid===sourceUuid(item))&&!dynamicButton.dataset.extraTeamPlusCapture){
+  if(dynamicButton&&allowed(MAGIC)&&knownMastery(item)&&!dynamicButton.dataset.extraTeamPlusCapture){
    // Observe notifications generated synchronously by this owned click; never invoke its callback.
    dynamicButton.dataset.extraTeamPlusCapture='true';dynamicButton.addEventListener('click',event=>capturePermission(item,root,event),{capture:true});
   }
@@ -221,8 +234,11 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
   if(allowed(MAGIC)&&message.flags?.[MAGIC]?.diff!==undefined)for(const box of root.querySelectorAll(`[data-module="${MAGIC}"]`)){
    const walker=document.createTreeWalker(box,NodeFilter.SHOW_TEXT);
    for(let n=walker.nextNode();n;n=walker.nextNode()){
-    const m=n.data.match(/Life essence depleted! You have healed (\d+) hit points while at (-?\d+) life essence\./);
-    if(m)n.data=n.data.replace(m[0],literals(unit(10).after,{'${Math.abs(appliedHealing)}':m[1],'${resource.value}':m[2]}));
+    const m=n.data.trim().match(/^Life essence depleted! You have healed (\d+) hit points while at (-?\d+) life essence\.(\s+Abort!)?$/);
+    if(!m)continue;
+    const message=literals(unit(10).after,{'${Math.abs(appliedHealing)}':m[1],'${resource.value}':m[2]});
+    const suffix=m[3]?.replace(unit(12).source,unit(12).after)??'';
+    n.data=n.data.replace(m[0],message+suffix);
    }
    for(const em of box.querySelectorAll('em')){
     const amount=em.querySelector('b')?.textContent.match(/^-(\d+)$/)?.[1];if(!amount)continue;
@@ -255,7 +271,7 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
   if(allowed(BARB))replaceText(root,`Barbarians+ | ${unit(65).source}`,`Barbarians+ | ${unit(65).after}`);
  }
  function capturePermission(item,root,event){
-  const list=document.querySelector('#notifications');if(!list||!allowed(MAGIC)||!data.dynamic.some(r=>r.uuid===sourceUuid(item)))return;
+  const list=document.querySelector('#notifications');if(!list||!allowed(MAGIC)||!knownMastery(item))return;
   if(item.canUserModify?.(game.user,'update')!==false)return;
   let matched=false,timer;
   const consume=records=>{for(const r of records)for(const n of r.addedNodes){

@@ -82,6 +82,14 @@
     },
     "Stegosaurus Plates": {
       "name": "剑龙骨板 Stegosaurus Plates"
+    },
+    "Endless Mystery": {
+      "name": "无尽谜团 Endless Mystery",
+      "description": "<p>即便在谜灵之中，你也是独一无二、难以捉摸的。你获得一个1级谜灵族裔专长。</p>"
+    },
+    "Malodorous": {
+      "name": "体臭 Malodorous",
+      "description": "<p>除了地蜥人，大多数生物都受不了你的体味。凡是能闻到气味的生物，即使不具备模糊灵敏嗅觉，也能靠你的气味察觉你的存在，视同具有范围为30尺的模糊灵敏嗅觉。天生具有灵敏嗅觉的活物，能在通常嗅觉范围四倍的距离内嗅到你，但用嘴对你进行的攻击检定受到–1环境减值。你对抗活吞等涉及吞食你身体的效果时，豁免和DC获得+1环境加值。地蜥人免疫体臭及所有以体臭为先决条件的能力的效果。</p>"
     }
   },
   "folders": {
@@ -93,6 +101,8 @@
     "Serpentfolk": "蛇人 Serpentfolk",
     "Saurus": "蜥族 Saurus",
     "Sea Serpent": "大海蛇 Sea Serpent",
-    "House Spirit": "家宅精灵 House Spirit"
+    "House Spirit": "家宅精灵 House Spirit",
+    "Enigmite": "谜灵 Enigmite",
+    "Xulgath": "地蜥人 Xulgath"
   }
 }

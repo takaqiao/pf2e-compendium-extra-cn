@@ -43,7 +43,9 @@ export function translateAdventuresItemText(system, translations) {
     const key = JSON.stringify(row.path);
     if (seen.has(key)) throw new TypeError(`adventures-item-text: duplicate path ${key}`);
     seen.add(key);
-    if (at(system, row.path) !== row.source || row.source === row.translation) continue;
+    const original = at(system, row.path);
+    if (typeof original !== 'string' || (original !== row.source && original !== row.previousSource)) continue;
+    if (original === row.translation) continue;
     result = replaceAt(result, row.path, row.translation);
   }
   return result;

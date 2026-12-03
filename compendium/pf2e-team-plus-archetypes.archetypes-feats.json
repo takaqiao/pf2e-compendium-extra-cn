@@ -1,0 +1,9 @@
+{
+  "label": "变体+ 专长（PF2e） Archetypes+ Feats",
+  "entries": {
+    "Pyrotechnic Spells": {
+      "name": "烟火法术 Pyrotechnic Spells",
+      "description": "<p>你把烟火技艺用于魔法研究。将 @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{引火术}、@Compendium[pf2e.spells-srd.gKKqvLohtrSJj3BM]{魔法飞弹}、@Compendium[pf2e.spells-srd.3GXU3ugrwLv0P7AH]{烟火齐放}、@Compendium[pf2e.spells-srd.TUbXnR4RAuYzRx1u]{烟火术}、@Compendium[pf2e.spells-srd.Hb8GdAhP0zBCv3zU]{七彩射线}、@Compendium[pf2e.spells-srd.6AqH5SGchbdhOJxA]{爆燃毒气}、@Compendium[pf2e.spells-srd.RQjSQVZRG497cJhX]{震荡图纹}、@Compendium[pf2e.spells-srd.a3aQxCpoj1q1NQxC]{阳炎爆}、@Compendium[pf2e.spells-srd.uEyfLoFQsRKBRIcB]{闪光图纹}和 @Compendium[pf2e.equipment-srd.xu3azdMCIa53Oe1f]{流星锤}加入你的法术列表。</p>"
+    }
+  }
+}

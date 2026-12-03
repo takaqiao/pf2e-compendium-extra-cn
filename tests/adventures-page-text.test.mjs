@@ -5,6 +5,17 @@ import {translateAdventuresPageText, adventuresPageTextPatch} from '../scripts/a
 const type = 'pf2e-team-plus-adventures.';
 const row = (path, source, translation) => ({path, source, translation});
 
+test('both reviewed page spellings match and custom wording survives', () => {
+  const source = "the path's level", previousSource = 'the path’s level';
+  const rows = [{path: ['lead'], source, previousSource, translation: '路线等级'}];
+  const page = {_id: 'guide', type: type + 'approach'};
+  for (const lead of [source, previousSource, 'the new path’s level']) {
+    const result = adventuresPageTextPatch({lead}, rows, page);
+    if (lead === source || lead === previousSource) assert.deepEqual(result, {lead: '路线等级'});
+    else assert.equal(result, undefined);
+  }
+});
+
 test('special pages translate by stable page id and exact source without changing mechanics', () => {
   const pages = [{_id: 'other', type: 'text', system: {}}, {
     _id: 'event', type: `${type}event`, name: 'Custom name',

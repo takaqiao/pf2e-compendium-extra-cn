@@ -223,6 +223,7 @@ test('the set-out warning is recognised in its literal and its system-dependent 
 const adventuresBuilds = [
   {version: '1.1.3', env: 'ADVENTURES_113_DIST', sha256: '38d933137a11e3a7ffd30ca8ea58b6ed987d27e7d1464d2a45bdebc858b6cf78'},
   {version: '1.2.1', env: 'ADVENTURES_121_DIST', sha256: '060e19ca69e22f3e45b2e16c21b4daa1995e3f0690456c2f7c78b78714cee1a4'},
+  {version: '1.2.2', env: 'ADVENTURES_122_DIST', sha256: '7d96d395db602f030d4f4406d4fad4d123aa8310449b574cb8e435c93d0614e1'},
 ];
 for (const {version, env, sha256} of adventuresBuilds) {
   const path = process.env[env];

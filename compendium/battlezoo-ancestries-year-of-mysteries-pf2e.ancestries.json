@@ -36,6 +36,35 @@
     "House Spirit": {
       "name": "家宅精灵 House Spirit",
       "description": "<p><em>家宅精灵是一类栖居人家的精类，其起源隐没于有文字记载之前的迷雾之中。他们或许与永久家庭住所的概念同样古老，既是仆从，也是守护者。与家宅精灵和睦相处，能使一家兴旺；而家宅精灵的怒火则是不幸的先兆。</em></p><p>@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.journals.JournalEntry.BBtu459Atc07bWzn.JournalEntryPage.G5u05yFcdbzWk2Nu]{家宅精灵族裔}</p>"
+    },
+    "Xulgath": {
+      "name": "地蜥人 Xulgath",
+      "description": "<p class=\"subhead\"><em>世界深处藏着种种奥秘，有的宏伟，有的可怖。那里有机遇，也有险境，岩石中还深埋着远古的往事。这里的生命享受不到光明，依然找到了生路。最早的地蜥人便诞生于此。他们崛起，建立帝国，历经难以言说的浩劫，又在高深莫测的诸神相助下重建家园，形成了一个个自给自足的社会。</em></p><p>@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.journals.JournalEntry.BBtu459Atc07bWzn.JournalEntryPage.A9XvyLzeQxocVXI5]{地蜥人族裔}</p>",
+      "grantedFeatures": {
+        "dXIJB": {
+          "name": "体臭 Malodorous"
+        }
+      }
+    },
+    "Enigmite": {
+      "name": "谜灵 Enigmite",
+      "description": "<p><em>迷失的人，扭曲的人，被遗忘的人。有些谜灵亲手舍弃了昔日的自己，有些则被生生剥去了身份与自我。换来的是充盈全身的力量，其源头远非身处这个现实的我们所能理解……</em></p><p>@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.journals.JournalEntry.BBtu459Atc07bWzn.JournalEntryPage.D0LEuIieZVtX2nws]{谜灵族裔}</p><p></p>",
+      "grantedFeatures": {
+        "BxPI7": {
+          "name": "无尽谜团 Endless Mystery"
+        }
+      }
+    }
+  },
+  "mapping": {
+    "grantedFeatures": {
+      "path": "system.items",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "mapping": {
+        "name": "name"
+      }
     }
   }
 }

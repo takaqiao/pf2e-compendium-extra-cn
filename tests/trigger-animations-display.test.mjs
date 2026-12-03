@@ -1,0 +1,77 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {test} from 'node:test';
+import {runInNewContext} from 'node:vm';
+
+const script = readFileSync(new URL('../scripts/trigger-animations-display.mjs', import.meta.url), 'utf8');
+const old = 'Tokens, tiles or regions the effect is masked to. Each entry adds a mask.';
+const current = 'Tokens, tiles, regions or PIXI Shapes the effect is masked to. Each entry adds a mask.';
+
+function fixture({system='pf2e', lang='cn', active=true, mask=current, motion=true} = {}) {
+  const hooks = new Map();
+  const Hooks = {on:(event, fn)=>hooks.set(event, fn), once:(event, fn)=>hooks.set(event, fn)};
+  const set = new Map();
+  const choices = [{label:'Until Ended',value:'persist'}, {label:'New choice',value:'future'}];
+  const definition = Object.freeze([{key:'persist',field:{options:choices}}]);
+  class Motion {static get defineInputs() {return definition;}}
+  class Move {get nodeName() {return '移动';} async apply(error) {throw error;}}
+  class Menu {
+    get application() {return {applicationKey:'trigger-animations:anim-trigger',nodes:new Map(motion ? [['motion', Motion],['motion-move',Move]] : [])};}
+    async _prepareContext() {return {tags:{list:[]},variables:[]};}
+  }
+  const original = Menu.prototype._prepareContext;
+  const game = {system:{id:system}, modules:new Map([['trigger-animations',{active, version:'2.0.0'}]]),
+    settings:{menus:new Map([['trigger-animations.anim-trigger-menu',{type:Menu}]])}, i18n:{lang,localize:()=>mask,translations:set}};
+  runInNewContext(script, {game,Hooks,foundry:{utils:{setProperty:(obj,key,value)=>obj.set(key,value)}}});
+  hooks.get('setup')();
+  return {set,Menu,original,Motion,Move,definition,hooks};
+}
+
+test('mask tooltip follows the English source and preserves other translations', () => {
+  const key = 'trigger-animations.anim-trigger.node.effect.visibility.io.masks.tooltip';
+  assert.match(fixture().set.get(key), /或 PIXI 形状/);
+  assert.equal(fixture({mask:old,motion:false}).set.get(key),'将效果限制在指定的指示物、图块或区域内。每项各添加一个遮罩。');
+  assert.equal(fixture({mask:'上游的新译文'}).set.size, 0);
+  assert.equal(fixture({mask:'An updated rule'}).set.size, 0);
+});
+
+test('newer manifests retain matching labels and unchanged option values', () => {
+  const {Motion,definition} = fixture();
+  assert.deepEqual(Motion.defineInputs[0].field.options.map(o=>[o.value,o.label]), [['persist','持续到结束'],['future','New choice']]);
+  assert.equal(definition[0].field.options[0].label,'Until Ended');
+});
+
+test('other systems, languages, disabled sources and the older menu keep their native methods', () => {
+  for (const opts of [{active:false},{system:'crucible'},{lang:'en'},{motion:false,mask:old}]) {
+    const {Menu,original,hooks} = fixture(opts);
+    assert.equal(Menu.prototype._prepareContext,original);
+    assert.equal(hooks.has('renderSettingBlueprintApplication'),false);
+  }
+});
+
+test('a world graph with the published ID and a renamed module graph retain their source labels', async () => {
+  const {Menu} = fixture();
+  const menu = new Menu();
+  const graphs = [{locked:false,id:'6SW915z6VBxcBUUF',name:'Damaged Shake',label:'Damaged Shake'},
+    {locked:true,id:'6SW915z6VBxcBUUF',name:'Custom animation',label:'Custom animation'}];
+  const before = structuredClone(graphs);
+  menu.blueprint = {triggers:graphs};
+  await menu._prepareContext();
+  assert.deepEqual(graphs,before);
+  delete menu.blueprint;
+  assert.deepEqual((await menu._prepareContext()).variables, []);
+});
+
+test('motion errors retain their native identity and only known messages change', async () => {
+  class MotionInputError extends Error {}
+  const {Move} = fixture();
+  const move = new Move();
+  for (const [error, expected] of [
+    [new MotionInputError('移动 Return Waypoints is not valid JSON.'),'移动的返回路径点不是有效的 JSON。'],
+    [new MotionInputError('移动 has no Destination.'),'移动缺少目的地。'],
+    [new MotionInputError('changed upstream'),'changed upstream'],
+    [new Error('移动 has no Destination.'),'移动 has no Destination.'],
+  ]) {
+    await assert.rejects(move.apply(error), caught=>caught===error && caught.message===expected);
+  }
+});

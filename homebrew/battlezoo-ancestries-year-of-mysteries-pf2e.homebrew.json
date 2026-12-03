@@ -10,7 +10,9 @@
       "saurus": "YOMY.Trait.Saurus",
       "sea-serpent": "YOMY.Trait.SeaSerpent",
       "serpentfolk": "PF2E.TraitSerpentfolk",
-      "will-o-wisp": "YOMY.Trait.WillOWisp"
+      "will-o-wisp": "YOMY.Trait.WillOWisp",
+      "enigmite": "YOMY.Trait.Enigmite",
+      "xulgath": "PF2E.TraitXulgath"
     },
     "featTraits": {
       "fable": "YOMY.Trait.Fable",
@@ -21,7 +23,9 @@
       "saurus": "YOMY.Trait.Saurus",
       "sea-serpent": "YOMY.Trait.SeaSerpent",
       "serpentfolk": "PF2E.TraitSerpentfolk",
-      "will-o-wisp": "YOMY.Trait.WillOWisp"
+      "will-o-wisp": "YOMY.Trait.WillOWisp",
+      "enigmite": "YOMY.Trait.Enigmite",
+      "xulgath": "PF2E.TraitXulgath"
     },
     "languages": {
       "saurid": "YOMY.Language.Saurid"

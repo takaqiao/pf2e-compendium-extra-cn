@@ -1,0 +1,15 @@
+{
+  "pf2e-dailies": {
+    "builtin": {
+      "dailies": {
+        "viper-firmware": "Viper 固件"
+      }
+    },
+    "message": {
+      "groups": {
+        "gems": "制作了临时法术宝石",
+        "routine": "专注于一项晨间仪式"
+      }
+    }
+  }
+}

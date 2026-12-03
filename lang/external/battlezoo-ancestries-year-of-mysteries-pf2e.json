@@ -76,6 +76,32 @@
             "DazzlingStrikes": {
                 "Note": "当你以触须或鬼火焰打击重击时，目标陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}，持续1轮。"
             }
+        },
+        "Enigmite": {
+            "BizarreBarrage": {
+                "PanopticNote": "重击命中时，目标陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞 1}，持续至你的下个回合开始。",
+                "TentaculiferousNote": "<p>重击命中时，纠缠的触手使目标的各项速度受到 –15 尺环境减值，持续 [[/r 1d4 #rounds]]{1d4 轮}，或直至目标用一个交互动作扯下触手，以先发生者为准。即使目标的速度先前没有受到环境减值，它也会受到飞掷触手的额外伤害。</p><p>@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.effects.Item.GOIrUkmN8G66AQil]</p>",
+                "TentaculiferousNoteHit": "<p>命中时，目标的各项速度受到 –5 尺环境减值，持续 1 轮。如果目标的速度已受到环境减值，则改为受到等同于你武器伤害骰数量的额外伤害。</p><p>@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.effects.Item.uZXOcveDCXDZWADm]</p>",
+                "VerrucoseNote": "重击命中时，目标须对抗你的职业 DC 进行一次@Check[fortitude|against:class]豁免，失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}。"
+            },
+            "Sanguine": {
+                "DecreaseDC": "降低恢复检定 DC",
+                "IncreaseDC": "提高恢复检定 DC",
+                "NoChange": "保持原值",
+                "Note": "<p>每当你在自己回合结束时受到持续流血伤害，你的武器和无武装攻击的伤害掷骰便获得环境加值，每颗武器伤害骰提供 +1 加值，持续至你的下个回合结束。</p><p>@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.effects.Item.k7UZgpIvtONPl8Ym]{效果：涌血谜灵}</p>"
+            },
+            "Strike": {
+                "AcidicBlood": "酸血",
+                "EyeWave": "眼波",
+                "FluidSquirt": "喷液",
+                "ProjectileLimb": "飞肢",
+                "ProjectileTentacle": "飞掷触手",
+                "ProjectileTooth": "飞牙",
+                "Tooth": "牙齿"
+            },
+            "UnnaturalResilience": {
+                "SanguineLabel": "忽略超常韧性对流血恢复 DC 的调整"
+            }
         }
     }
 }

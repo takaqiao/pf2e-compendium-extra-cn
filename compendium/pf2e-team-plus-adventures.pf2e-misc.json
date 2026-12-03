@@ -147,8 +147,9 @@
             0,
             "text"
           ],
-          "source": "Your mind games boggle enemies. When a duped creature is under the effects of a mental effect you created, you gain a circumstance bonus to AC against that creature equal to the creature’s duped condition value. If the mental effect does not have a duration or has a duration less than 1 round, this circumstance bonus to AC lasts for 1 round.",
-          "translation": "你的心理游戏令敌人困惑不已。当一个受骗生物受到你产生的心灵效果影响时，你对抗该生物的AC获得环境加值，数值等于该生物的受骗状态值。若心灵效果没有持续时间，或持续时间不足1轮，则此AC环境加值持续1轮。"
+          "source": "Your mind games boggle enemies. When a duped creature is under the effects of a mental effect you created, you gain a circumstance bonus to AC against that creature equal to the creature's duped condition value. If the mental effect does not have a duration or has a duration less than 1 round, this circumstance bonus to AC lasts for 1 round.",
+          "translation": "你的心理游戏令敌人困惑不已。当一个受骗生物受到你产生的心灵效果影响时，你对抗该生物的AC获得环境加值，数值等于该生物的受骗状态值。若心灵效果没有持续时间，或持续时间不足1轮，则此AC环境加值持续1轮。",
+          "previousSource": "Your mind games boggle enemies. When a duped creature is under the effects of a mental effect you created, you gain a circumstance bonus to AC against that creature equal to the creature’s duped condition value. If the mental effect does not have a duration or has a duration less than 1 round, this circumstance bonus to AC lasts for 1 round."
         },
         {
           "path": [
@@ -185,7 +186,7 @@
       "description": "<p>你的手艺技能受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.is3Oz9wt11lNq62K]{炼金手艺}技能专长。你通过炼金手艺选择的物品必须是灵药。你的炼金炸弹熟练度提升至受训。你获得@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}动作，但只能用它制造消耗品，且这些消耗品必须是灵药。你在日常准备期间制造至多4份万用制剂。这些万用制剂只能作为炸弹，或用于高速炼金制造灵药，即使你还从其他来源获得万用制剂也如此。你获得高阶炼金术的好处。你可以使用高阶炼金术制造4件具有灵药特征的炼金消耗品。</p>"
     },
     "6ofnO7Lo4y9deO2F": {
-      "name": "怪物凶暴 Monster’s Brutality",
+      "name": "怪物凶暴 Monster's Brutality",
       "description": "<p>你的怪物最初便拥有无与伦比的凶暴无武装攻击，具体取决于怪物的本质及其与宿主的联系。无武装攻击的确切形式取决于宿主，可以表现为多种不同的无武装攻击。初次成为宿主时，选择下列一种无武装攻击。</p>",
       "adventuresText": [
         {
@@ -638,8 +639,9 @@
             0,
             "text"
           ],
-          "source": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Trip} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them. </p>",
-          "translation": "<p>如果你的@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}重击，你可以用一个自由动作尝试@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}目标。两次攻击都计入你的多次攻击减值，但直到两次攻击均完成后才增加减值。 </p>"
+          "source": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Trip} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both of them. </p>",
+          "translation": "<p>如果你的@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}重击，你可以用一个自由动作尝试@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}目标。两次攻击都计入你的多次攻击减值，但直到两次攻击均完成后才增加减值。 </p>",
+          "previousSource": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Trip} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them. </p>"
         }
       ]
     },
@@ -686,7 +688,7 @@
       "description": "<p><strong>需求</strong> 一名敌人在10尺内，或在你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内。</p><hr><p>你以压力激发创造力。你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值增加1。你使用@UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金}，随后立即启动所制造的物品。</p>"
     },
     "PmjkE73v9nDkFWSr": {
-      "name": "违令代价 Violator’s Toll",
+      "name": "违令代价 Violator's Toll",
       "description": "<p><strong>触发</strong> 一个处于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}内的生物违背了你的命令。</p><hr><p>你让违令者为其无礼付出代价。你立即朝触发的生物@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}，距离至多等于你的速度，然后@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}它。若打击大成功，你还会打断触发的动作。无论结果如何，你在1分钟内都无法再以触发此反应的生物为违令代价的目标。</p>"
     },
     "QY2MMx6FSJAzjsml": {
@@ -803,7 +805,7 @@
       ]
     },
     "Rw6xKlwv6rVFl5oa": {
-      "name": "宿主防护 Vessel’s Protection",
+      "name": "宿主防护 Vessel's Protection",
       "description": "<p>你的宿主受到怪物保护，在凡人形态和怪物形态下都获得防御。具体形式取决于怪物，可能表现为护甲、岩石般的皮肤、灵巧身手或鳞片。这取决于怪物的本质及其与宿主的联系。</p><p>当你未着甲时，你获得所选宿主防御的好处。此防护提供的AC物品加值可以与你的@UUID[Compendium.pf2e.equipment-srd.Item.dDIPA1WE9ESF67EB]{探险者服装}上的护甲潜能符文、@UUID[Compendium.pf2e.spells-srd.Item.aAbfKn8maGjJjk2W]{法术护甲}法术或@UUID[Compendium.pf2e.equipment-srd.Item.02q8s6sSicMkhs1l]{力场手环}叠加。你还会根据所选防护，将强韧或反射豁免熟练度提升至专家。</p>",
       "adventuresText": [
         {
@@ -902,8 +904,9 @@
             0,
             "text"
           ],
-          "source": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them.</p>",
-          "translation": "<p>如果你的@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}重击，你可以用一个自由动作尝试@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}目标。两次攻击都计入你的多次攻击减值，但直到两次攻击均完成后才增加减值。</p>"
+          "source": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both of them.</p>",
+          "translation": "<p>如果你的@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}重击，你可以用一个自由动作尝试@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}目标。两次攻击都计入你的多次攻击减值，但直到两次攻击均完成后才增加减值。</p>",
+          "previousSource": "<p>If you critically hit with a @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Strike}, you can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple} the target as a free action. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them.</p>"
         }
       ]
     },
@@ -1447,7 +1450,7 @@
       "description": "<p>你的宿主防护给予你AC的+4物品加值，敏捷上限为+1。如果你的力量调整值低于+3，你承受–2检定减值和–5尺速度减值。你的强韧豁免熟练度提升至专家。</p>"
     },
     "g9pQ4i0Wlmew9Fsp": {
-      "name": "宿主次级防护 Vessel’s Secondary Protections",
+      "name": "宿主次级防护 Vessel's Secondary Protections",
       "description": "<p>你的凡人与怪物已经成长，能够共同守护宿主整体。如果你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.Rw6xKlwv6rVFl5oa]{宿主防护}提升了强韧豁免，你的反射豁免熟练度提升至专家。如果你的宿主防护提升了反射豁免，你的强韧豁免熟练度提升至专家。</p>"
     },
     "gDwi7XtSqEW0HWO9": {
@@ -1636,7 +1639,7 @@
       "description": "<p>你用不死的攻击重创敌人。对一个活物进行一次无武装近战@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}。若打击成功，目标必须尝试一次@Check[fortitude|against:class]{强韧豁免}。若你造成重击，目标的强韧豁免成功程度降低一级。</p><p><strong>成功</strong> 该生物不受影响。</p><p><strong>失败</strong> 该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失1}。你恢复等于该生物因流失状态损失的生命值的生命值。</p><p><strong>大失败</strong> 同失败，但目标改为流失2。</p>"
     },
     "q8BZZZnIjw8oGbQA": {
-      "name": "你已经死了 You’re Already Dead",
+      "name": "你已经死了 You're Already Dead",
       "description": "<p><strong>需求</strong> 自你的上个回合开始以来，你曾以打击对一个@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.XNyElp6jUnKvXkf5]{受骗}生物造成伤害。</p><hr><p>你造成的伤势或许看起来还能活命，但指出致命伤通常就足以让目标倒下。此法术获得听觉或操作特征，在施放法术时选择。符合需求的生物必须尝试意志豁免。无论结果如何，目标随后暂时免疫1天。</p><hr><p><strong>大成功</strong> 目标不受影响。</p><p><strong>成功</strong> 你向目标揭示，它的伤势比想象中更重。目标受到@Damage[(ceil(@item.level / 2))d4]额外伤害，类型与满足需求的那次打击相同。如果该打击造成了多种类型的伤害，你可以选择其中一种伤害类型。</p><p><strong>失败</strong> 如同成功，但目标受到@Damage[(2*(ceil(@item.level / 2)))d4]额外伤害。</p><p><strong>大失败</strong> 你向目标揭示，它虽仍站立，却已是死人。该生物死亡。这是失能效果。</p><hr><p><strong>升环（+1）</strong> 失败时的伤害增加2d4，成功时的伤害增加1d4。</p>",
       "adventuresText": [
         {
@@ -1864,7 +1867,7 @@
       "description": "<p>你释放出狂舞的肢体、内脏或更骇人的东西，撕裂敌人。你对@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}区域内的所有生物造成@Damage[(4+floor((@actor.level-7)/2))d10[bludgeoning]|options:area-damage]{4d10钝击}、@Damage[(4+floor((@actor.level-7)/2))d10[piercing]|options:area-damage]{穿刺}或@Damage[(4+floor((@actor.level-7)/2))d10[slashing]|options:area-damage]{挥砍}伤害，目标可进行@Check[reflex|against:class|basic]{对抗你职业DC的基础反射豁免}。豁免大失败的生物还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。然后你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态值增加1。</p><p>到9级及其后的每2级，伤害增加1d10。</p>"
     },
     "xBN0xuc8K2PjOQIE": {
-      "name": "效果：我还没完 Effect: I’m Not Finished",
+      "name": "效果：我还没完 Effect: I'm Not Finished",
       "description": "<p>你对抗@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.GaYZxy0Y17L6DMgI]{我还没完}的意志DC获得+4环境加值。</p>"
     },
     "xGhERavQBB2evNYb": {
@@ -1915,7 +1918,7 @@
       "description": "<p>你的简易武器、无武装攻击和炼金炸弹熟练度提升至专家。在凡人形态下，你的炼金炸弹，以及从突变药剂获得的无武装攻击，造成等于你的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值的额外伤害。</p>"
     },
     "yBnujXyZJvNP3fAc": {
-      "name": "绝不放手 Don’t Let Go",
+      "name": "绝不放手 Don't Let Go",
       "description": "<p><strong>触发</strong> 一名相邻盟友移动。</p><hr><p>你紧抓盟友，随其移动。你可以在盟友移动时随其@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}，距离至多等于你的速度。</p>"
     },
     "yDyjw4WN8PEXEeci": {

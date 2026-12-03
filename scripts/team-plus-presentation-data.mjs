@@ -85,7 +85,15 @@ export default {
         },
         "1.4.3": {
           "files": {
-            "dist/pf2e-team-plus-magic.js": "51b5bff0bd8b5cdd81838e73d03fea54b69b795d1406dc91ee4bd057abc572b7"
+            "dist/pf2e-team-plus-magic.js": "51b5bff0bd8b5cdd81838e73d03fea54b69b795d1406dc91ee4bd057abc572b7",
+            "dist/legacy-Iw1BEXLN.js": "72703c1b998bb114d7b612699f406d86962bd07671fa274b8641c159a814e789"
+          }
+        },
+        "1.4.4": {
+          "files": {
+            "dist/pf2e-team-plus-magic.js": "6a900480989398a70d00760a4906db8592e61df43d57a39baed671de02cdec8a",
+            "dist/index-jKSVbK61.js": "b246e75b79161b771bd38fea92595a3578febb39c0c4eebcf06efa2d4fcc23a9",
+            "dist/legacy-CyetLFbX.js": "2f4baa8eb4d2ba4fad4d9646ca52170f504c47d2a42229ea2dfd121023ea38eb"
           }
         }
       }

@@ -7,7 +7,29 @@
     },
     "Essence Spellcasting": {
       "name": "精质施法 Essence Spellcasting",
-      "description": "<p>你不使用法术位施法，而以精质施法——通过咒诵或在战斗中累积精质来施放你的法术。</p><p>使用精质施法时，你如常拥有数道已准备法术或一份法术库。但你不消耗法术位施法。取而代之，仅当你的精质等于或大于法术之环级时，你才能从已准备法术或法术库中施放该法术，或通过咒诵施法。聚能法术与戏法之施放方式如常，且不需要精质。某些戏法被称作「抽取戏法」，可帮助你获得精质。在此施法体系中，通常需要法术位之法术被称为「精质法术」。</p>"
+      "description": "<p>你不使用法术位施法，而以精质施法——通过咒诵或在战斗中累积精质来施放你的法术。</p><p>使用精质施法时，你如常拥有数道已准备法术或一份法术库。但你不消耗法术位施法。取而代之，仅当你的精质等于或大于法术之环级时，你才能从已准备法术或法术库中施放该法术，或通过咒诵施法。聚能法术与戏法之施放方式如常，且不需要精质。某些戏法被称作「抽取戏法」，可帮助你获得精质。在此施法体系中，通常需要法术位之法术被称为「精质法术」。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            15,
+            "value",
+            1,
+            "text"
+          ],
+          "source": "While time is frozen, your essence draw and essence pool are 1 lower than normal, and you can't use essence rebirth; if you would complete an essence cycle, you experience an essence leak instead, and at the end of the frozen time, you immediately experience an essence leak and return to 0 essence. After each set of actions, 1 round passes, but for only you, effects specifically targeting or affecting you, and effects that you create during the stoppage. All other creatures and objects are invulnerable to your attacks, and you can't target or affect them with anything.",
+          "translation": "时间冻结期间，你的精质抽取和精质池均比平时低1，且你无法使用精质重生。若你本会完成一次精质循环，则改为发生精质泄露。时间冻结结束时，你立即发生一次精质泄露，精质归零。每组动作结束后，仅对你、专门以你为目标或影响你的效果，以及你在时间冻结期间创造的效果而言，经过了1轮。其他所有生物和物体均不受你攻击的伤害，你也无法以任何方式指定它们为目标或对其施加影响。"
+        },
+        {
+          "path": [
+            16,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The wizard's arcane bond feature grants you a prepared spell or spells instead of @UUID[Compendium.pf2e.actionspf2e.Item.v82XtjAVN4ffgVVR]{Drain Bonded Item}; you gain an additional spell prepared of any rank the bonded item could have provided a spell slot (one of up to your highest rank for most wizards, or one of each rank for wizards of the school of unified magic theory).",
+          "translation": "法师的奥术连结职业能力让你获得额外准备的法术，取代@UUID[Compendium.pf2e.actionspf2e.Item.v82XtjAVN4ffgVVR]{汲取连结物品}。对于连结物原本能提供法术位的环级，你可以额外准备法术。对大多数法师而言，可准备一道不超过自身最高环级的法术；对统一法论学派的法师而言，每个环级均可准备一道。"
+        }
+      ]
     },
     "Warping (Major)": {
       "name": "扭曲（上等） Warping (Major)",
@@ -312,6 +334,18 @@
         {
           "value": "神秘搭档入门"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Your Mystic Link boosts your magic's range. When you Cast a Spell with no duration, you can choose to use your or your mystic duo's position for the purposes of determining the point of casting for the spell.",
+          "translation": "神秘链结延伸了你的法术射程。你施放没有持续时间的法术时，可以选择自己或神秘搭档的位置作为法术的施法点。"
+        }
       ]
     },
     "Fortune Dragonbreath Rapier (Greater)": {
@@ -424,6 +458,18 @@
         {
           "value": "神秘搭档入门"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "You and your mystic duo have spent time honing your combat prowess as well as your connection, allowing you to take advantage of openings they create. If your next action is to Cast a Spell with no duration that deals damage, the spell gains a status bonus to damage equal to twice the rank of the spell or equal to the rank of the spell if the spell was a cantrip. This damage is of the same type as your mystic duo's weapon would deal and applies only to the initial damage the spell deals when cast. An individual creature takes this damage only once per spell, even if the spell would damage that creature multiple times.",
+          "translation": "你和神秘搭档一起磨练战技、加深联系，让你能够利用搭档制造的破绽。若你的下一个动作是施放一道没有持续时间且能造成伤害的法术，该法术的伤害获得等于法术环级两倍的状态加值；若为戏法，加值等于法术环级。这部分伤害的类型与神秘搭档的武器造成的伤害相同，且仅计入施法时的初始伤害。即使法术能多次伤害同一生物，该生物每次施法也只会受到一次这部分伤害。"
+        }
       ]
     },
     "Ardor": {
@@ -448,6 +494,18 @@
       "prerequisites": [
         {
           "value": "精质编织者入门、极限终焉"
+        }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "**Cycle 2** Instead of returning your essence to 0 as normal for an essence cycle, your essence increases from 9 to 10. This means that starting the next turn, you can cast a 10th-rank spell. When you do, your essence is reduced to 0, but you don't complete an additional essence cycle.",
+          "translation": "**循环2** 你的精质从9点增加至10点，取代精质循环通常会使其归零的效果。因此，从下个回合开始，你可以施放一道10环法术。施放后，你的精质降至0，但这不会让你再完成一次精质循环。"
         }
       ]
     },
@@ -653,6 +711,18 @@
         {
           "value": "获得至少一个具有虚能特征的法术的许可"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When a creature within the area of your wicket's dominion below half Hit Points is targeted by one of your death or void spells, it becomes @UUID[Compendium.pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 2}. This is an emotion, fear, and mental effect. The creature is then immune to this effect for 1 minute. @UUID[Compendium.pf2e-team-plus-magic.misc.Item.48vlYdnIcd9RwCqW]",
+          "translation": "当你以死亡或虚能法术指定秘门领域内一名生命值低于半数的生物为目标时，该生物陷入@UUID[Compendium.pf2e.conditionitems.TBSHQspnbcqxsmjL]{惊惧2}。这是情绪、恐惧和心灵效果。随后，该生物在1分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.misc.Item.48vlYdnIcd9RwCqW]"
+        }
       ]
     },
     "Horned Dragonbreath Longspear (Greater)": {
@@ -698,6 +768,18 @@
         },
         {
           "value": "获得至少一个具有金特征的法术的许可"
+        }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Choose 2 creatures within the area of your wicket's dominion. Both creatures must attempt a @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] save against your spell DC. Creatures that fail their save are pushed 10 feet towards the other creature you selected. A creature can choose to get a failure on their save against this effect. This is forced movement.",
+          "translation": "选择秘门领域内的2个生物。两者均须尝试对抗你法术DC的@Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)]{强韧豁免}。豁免失败的生物被推向你选择的另一生物10尺。生物可以选择令自己对抗此效果的豁免失败。这是强制移动。"
         }
       ]
     },
@@ -792,7 +874,19 @@
     },
     "Scepter of Purifying": {
       "name": "净化权杖 Scepter of Purifying",
-      "description": "<p>该权杖以其握柄之沸腾气味令人识别。</p><div class=\"team-plus-statblock\"><p><strong>启动——净化法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><p><strong>频率</strong> 每小时一次</p><hr /><p>若你的下一动作是施放一道会为单一生物恢复生命值之法术，你可于该法术常规效果之外尝试反制目标的恶心状态——以你所施法术之环级作为反制调整值。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——净化波</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 4环法术位</p><hr /><p>你为 @Template[type:cone|distance:30] 内的所有生物每环级恢复 @Damage[1d8[healing]] 生命值。你可尝试反制该区域内所有生物的恶心状态，或区域内单一目标受到的疾病或毒素——以你所消耗法术位的环级作为确定反制调整值时的法术环级。</p></div>"
+      "description": "<p>该权杖以其握柄之沸腾气味令人识别。</p><div class=\"team-plus-statblock\"><p><strong>启动——净化法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><p><strong>频率</strong> 每小时一次</p><hr /><p>若你的下一动作是施放一道会为单一生物恢复生命值之法术，你可于该法术常规效果之外尝试反制目标的恶心状态——以你所施法术之环级作为反制调整值。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——净化波</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 4环法术位</p><hr /><p>你为 @Template[type:cone|distance:30] 内的所有生物每环级恢复 @Damage[1d8[healing]] 生命值。你可尝试反制该区域内所有生物的恶心状态，或区域内单一目标受到的疾病或毒素——以你所消耗法术位的环级作为确定反制调整值时的法术环级。</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that would restore Hit Points to a single creature, you can attempt to counteract the target's sickened condition in addition to the normal effects using the rank of the spell you cast for your counteract modifier.",
+          "translation": "若你的下一个动作是施放一道为单个生物恢复生命值的法术，除了法术的正常效果外，你还可以尝试反制目标的恶心状态。以该法术的环级作为你的反制调整值。"
+        }
+      ]
     },
     "Sticky Wicket": {
       "name": "黏滞秘门 Sticky Wicket",
@@ -902,6 +996,18 @@
         },
         {
           "value": "获得至少一个具有水特征的法术的许可"
+        }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you successfully make a spell attack roll or a creature fails its save against a spell with the water trait, you push the target 5 feet in a direction of your choice (or 10 feet if your spell attack roll was a critical success or the creature's save was a critical failure). This is forced movement. When you cast a force spell, you can remove the prone condition from a creature within the area of your wicket's dominion, as if they had used the @UUID[Compendium.pf2e.actionspf2e.OdIUybJ3ddfL7wzj]{Stand} action. This Stand action does not provoke reactions.",
+          "translation": "当你施放具有水特征的法术时，若你的法术攻击检定成功，或生物的豁免失败，则将目标向你选择的方向推动5尺；若法术攻击检定大成功或该生物豁免大失败，则推动10尺。这是强制移动。你施放力场法术时，可以移除秘门领域内一个生物的倒地状态，如同它使用了@UUID[Compendium.pf2e.actionspf2e.OdIUybJ3ddfL7wzj]{站立}动作。此次站立不会触发反应。"
         }
       ]
     },
@@ -1067,6 +1173,18 @@
         {
           "value": "获得至少一个具有黑暗特征的法术的许可"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            2,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you Cast a Spell with the cold trait that deals damage, you can choose to deal spirit damage instead of cold damage. Creatures in areas of darkness within your wicket's dominion gain a weakness to spirit damage equal to half your level.",
+          "translation": "当你施放具有寒冷特征且能造成伤害的法术时，可以选择将寒冷伤害改为精魂伤害。位于秘门领域内黑暗区域的生物获得等于你等级一半的精魂伤害弱点。"
+        }
       ]
     },
     "Summon Construct Aspect": {
@@ -1116,20 +1234,23 @@
         {
           "value": "获得至少一个具有视觉特征的法术的许可"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you create an illusion within your wicket's dominion, choose a specific creature within the area of your wicket's dominion. The creature takes a –2 circumstance bonus to disbelieve your illusion spells or a +2 status bonus to sight-based Perception checks while within the area. @UUID[Compendium.pf2e-team-plus-magic.misc.BXSnbI2cDxkCQY5h]{Effect: Fabricator's Precautions}",
+          "translation": "当你在秘门领域内制造幻象时，选择领域内的一个生物。在领域内，该生物在识破你的幻术时获得–2环境加值，或在基于视觉的察觉检定上获得+2状态加值。@UUID[Compendium.pf2e-team-plus-magic.misc.BXSnbI2cDxkCQY5h]{效果：造物者警备}"
+        }
       ]
     },
     "Umbral Sculptor Dedication": {
       "name": "暗影雕塑师入门 Umbral Sculptor Dedication",
       "description": "<p>你灌注暗影精质之能力让你能在你的环境中找到暗影精质。你不能再使用具备「光亮」特征之能力；若某能力（例如职业特性或族裔专长）会自动赐予你光亮能力（例如「光亮术」），你便不会获得该能力。你获得昏暗视觉，若你已具备昏暗视觉则获得黑暗视觉。若你已具备黑暗视觉，则改为在完全黑暗中察觉检定获得 +1 状态加值。</p><p>你可持用你的影子作为武器。你可如同正常武器那般交互拔出你的暗影武器，并可如对武器般以同等代价与限制将武器符文蚀刻于你的影子。当你拔出暗影武器作为武器时，你选择一种你至少受训之简易或军用近战武器作为其形态。任何不能应用于该武器形态之性能符文，将于该影子尚未变成可应用形态前保持压制。你可随时解消你的暗影武器，让其精质回归并需你交互再次拔出。若除你以外的生物试图持用你的暗影武器，或你不再持用它达1轮，则其会自动消散。</p><p>@UUID[Compendium.pf2e-team-plus-magic.journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.wUnjDaQE7xplUb8Q]{暗影雕塑师}</p>"
-    },
-    "The Master’s Veil": {
-      "name": "大师之纱 The Master’s Veil",
-      "description": "<p>你与秘门之联系保护你免受类似性质之魔法。你对具有你秘门特征之效果的豁免获得 +1 状态加值。</p>",
-      "prerequisites": [
-        {
-          "value": "秘门术师入门"
-        }
-      ]
     },
     "Dynamic Caustic Blast": {
       "name": "动态酸液喷溅 Dynamic Caustic Blast",
@@ -1259,7 +1380,19 @@
     },
     "Effect: Terminus of Life": {
       "name": "效果：生命终焉 Effect: Terminus of Life",
-      "description": "<p><strong>周期 1</strong> 你于精质法术之治疗上每环获得 +2 环境加值。此仅适用于法术施放时之初始治疗。每次施放该法术，每名生物只从此治疗中获益一次（即便该法术多次治疗同一生物）。</p><p>此外，若你施放一道会增加你精质且不会治疗生物之法术，则由你选择你自身或该法术的一名目标每环获得 2 点临时生命值（精质法术为每环 4 点）。当使用治疗法术时，你可选择赐予临时生命值（替代额外治疗）以保留你的生命储池。</p><p>@UUID[Compendium.pf2e-team-plus-magic.items.iMDOgGa3KbVm7oOh]{效果：生命终焉-临时生命}</p><p><strong>周期 2</strong> 同周期 1，但环境加值为 +3，临时生命值提升至每环 3 点（精质法术为每环 6 点）。</p><p><strong>周期 3</strong> 同周期 2，但环境加值为 +4，临时生命值提升至每环 4 点（精质法术为每环 8 点）。</p>"
+      "description": "<p><strong>周期 1</strong> 你于精质法术之治疗上每环获得 +2 环境加值。此仅适用于法术施放时之初始治疗。每次施放该法术，每名生物只从此治疗中获益一次（即便该法术多次治疗同一生物）。</p><p>此外，若你施放一道会增加你精质且不会治疗生物之法术，则由你选择你自身或该法术的一名目标每环获得 2 点临时生命值（精质法术为每环 4 点）。当使用治疗法术时，你可选择赐予临时生命值（替代额外治疗）以保留你的生命储池。</p><p>@UUID[Compendium.pf2e-team-plus-magic.items.iMDOgGa3KbVm7oOh]{效果：生命终焉-临时生命}</p><p><strong>周期 2</strong> 同周期 1，但环境加值为 +3，临时生命值提升至每环 3 点（精质法术为每环 6 点）。</p><p><strong>周期 3</strong> 同周期 2，但环境加值为 +4，临时生命值提升至每环 4 点（精质法术为每环 8 点）。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If you Cast a Spell that would increase your essence and doesn't heal a creature, you or one of the spell's targets of your choice gains 2 temporary Hit Points per spell rank or 4 temporary Hit Points per spell rank for an essence spell. You can choose to grant the temporary Hit Points instead of additional healing when using a healing spell if you wish to conserve your life reservoir.",
+          "translation": "若你施放增加自身精质且不治疗生物的法术，你或你所选的一名法术目标每法术环级获得2点临时生命值。若为精质法术，则每环获得4点。施放治疗法术时，若想留存生命精质储池，你也可以选择给予临时生命值，以取代额外治疗。"
+        }
+      ]
     },
     "Erosior": {
       "name": "侵蚀者 Erosior",
@@ -1270,6 +1403,18 @@
         },
         {
           "value": "获得至少一个具有土特征的法术的许可"
+        }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you successfully make a spell attack roll or a creature fails its save against a spell with the earth trait, you create difficult terrain in squares adjacent to the target. When you successfully make a spell attack roll or a creature fails its save against a spell with the acid trait, you create hazardous terrain in all squares adjacent to the target. The hazardous terrain deals @Damage[@item.rank[acid]]{acid damage equal to the rank of the spell} that created it each time a creature passes through the area. The difficult terrain and hazardous terrain remain in the same area for as long as your wicket's dominion is in effect.",
+          "translation": "当你施放具有土特征的法术时，若你的法术攻击检定成功或生物的豁免失败，你在目标相邻的方格创造困难地形。若具有酸蚀特征的法术满足上述任一条件，你在目标相邻的所有方格创造危险地形。每当生物穿过这片危险地形，它便受到@Damage[@item.rank[acid]]{等于创造地形的法术环级的酸蚀伤害}。只要你的秘门领域仍在生效，困难地形和危险地形便留在原处。"
         }
       ]
     },
@@ -1404,6 +1549,18 @@
         {
           "value": "获得至少一个具有命能特征的法术的许可"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When a creature within the area of your wicket's dominion is restored to full Hit Points from one of your spells, it gains a +1 status bonus to attack rolls and a +2 status bonus to damage rolls for 1 round. This is an emotion and mental effect. The creature is then immune to this effect for 1 minute. @UUID[Compendium.pf2e-team-plus-magic.misc.Item.h9V3P2bxgAdhMqGA]{Effect: Savior's Grace} @UUID[Compendium.pf2e-team-plus-magic.misc.Item.ZpRDuMJLaverCMMM]{Effect: Savior's Grace Immunity}",
+          "translation": "当你的法术使秘门领域内的生物恢复至满生命值时，该生物在攻击检定上获得+1状态加值，伤害掷骰上获得+2状态加值，持续1轮。这是情绪和心灵效果。随后，该生物在1分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.misc.Item.h9V3P2bxgAdhMqGA]{效果：救主恩典} @UUID[Compendium.pf2e-team-plus-magic.misc.Item.ZpRDuMJLaverCMMM]{效果：救主恩典免疫}"
+        }
       ]
     },
     "Duplicitous Forms": {
@@ -1453,6 +1610,18 @@
         },
         {
           "value": "获得至少一个具有木特征的法术的许可"
+        }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Choose 4 contiguous @Template[distance:5|type:square]{squares} within 30 feet. You create a small growth of plants and wood that provide lesser cover that lasts for as long as your wicket's dominion remains in effect. If you choose the same square more than once with this effect, they provide standard cover instead of lesser cover.",
+          "translation": "在30尺内选择4个相连的@Template[distance:5|type:square]{方格}。你使少量草木长出并提供次等掩蔽，持续至秘门领域结束。若你以此效果多次选择同一方格，其中的草木改为提供标准掩蔽。"
         }
       ]
     },
@@ -1792,6 +1961,18 @@
         {
           "value": "神秘搭档入门"
         }
+      ],
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Your ability to work together with your mystic duo is honed and perfected, allowing you to seamlessly combine your magic with their attacks. If your next action is to Cast a Spell that requires a spell attack roll, you instead imbue your mystic duo's weapon or unarmed attack with the spell instead of the normal effects. The next Strike your mystic duo makes determines the effects of both the Strike and the spell, combining all damage for the purposes of calculating resistances. The Strike gains all the traits of the spell. Your mystic link must still be active when the Strike is made and the Strike must be made before the beginning of your next turn or the spell fizzles with no effect.",
+          "translation": "你与神秘搭档配合娴熟，能将你的魔法融入搭档的攻击。若你的下一个动作是施放需要法术攻击检定的法术，你将该法术灌注到神秘搭档的武器或徒手攻击中，取代法术的正常效果。神秘搭档的下一次打击同时决定该打击与法术的效果，计算抗力时将所有伤害合并。该打击获得法术的所有特征。打击发生时，你的神秘链结必须仍在生效，且该打击必须在你的下个回合开始前发生，否则法术消散，毫无效果。"
+        }
       ]
     },
     "Mystic Duo Dedication": {
@@ -1809,7 +1990,19 @@
     },
     "Scepter of Energy Ablation": {
       "name": "能量消蚀权杖 Scepter of Energy Ablation",
-      "description": "<p>此类权杖通常以重铁制成，并具备类似某些剑之大型护手。</p><div class=\"team-plus-statblock\"><p><strong>启动——能量消融</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道造成至少一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）之法术，你于自己的下一回合结束前对该法术可造成的某种能量类型获得等同该法术环级的抗力。@UUID[Compendium.pf2e-team-plus-magic.misc.m8c2qvWRzj1FDY6c]{效果：能量消融}</p></div><div class=\"team-plus-statblock\"><p><strong>启动——能量摒弃</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予对你所选某种能量伤害类型的抗力，等同你所消耗法术位之环级两倍，持续轮数等同于所消耗法术位之环级。@UUID[Compendium.pf2e-team-plus-magic.misc.oo9MDcLeNtHCccRq]{效果：能量摒弃}</p></div>"
+      "description": "<p>此类权杖通常以重铁制成，并具备类似某些剑之大型护手。</p><div class=\"team-plus-statblock\"><p><strong>启动——能量消融</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道造成至少一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）之法术，你于自己的下一回合结束前对该法术可造成的某种能量类型获得等同该法术环级的抗力。@UUID[Compendium.pf2e-team-plus-magic.misc.m8c2qvWRzj1FDY6c]{效果：能量消融}</p></div><div class=\"team-plus-statblock\"><p><strong>启动——能量摒弃</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予对你所选某种能量伤害类型的抗力，等同你所消耗法术位之环级两倍，持续轮数等同于所消耗法术位之环级。@UUID[Compendium.pf2e-team-plus-magic.misc.oo9MDcLeNtHCccRq]{效果：能量摒弃}</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If your next action is to Cast a Spell that deals at least one type of energy damage (acid, cold, electricity, fire, force, sonic, vitality, or void), you gain resistance to one energy type the spell could deal equal to the spell's rank until the end of your next turn. @UUID[Compendium.pf2e-team-plus-magic.misc.m8c2qvWRzj1FDY6c]{Effect: Energy Ablation}",
+          "translation": "若你的下一个动作是施放至少能造成一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）的法术，你选择一种该法术能造成的能量伤害类型，并获得等于法术环级的相应抗力，持续至你的下个回合结束。@UUID[Compendium.pf2e-team-plus-magic.misc.m8c2qvWRzj1FDY6c]{效果：能量消融}"
+        }
+      ]
     },
     "Animal Shift": {
       "name": "动物变形 Animal Shift",
@@ -2076,7 +2269,19 @@
     },
     "Incantation Mastery": {
       "name": "咒诵精通 Incantation Mastery",
-      "description": "<p>从 7 级起，当你以咒诵施放一道环级低于你当前精质抽取的法术时，你可将施法时间增加至 1 分钟；如此做且该法术无持续时间时，你不会减少你的精质抽取或精质池。</p><p>此外，你获得 @UUID[Compendium.pf2e-team-plus-magic.items.LpUkBQ44fun0a4it]{更新终焉}，让你能在精质循环之后清除你咒诵之效果。请注意，若你的精质抽取被减至 0，你便无法施放精质法术，亦不能完成循环以使用「更新终焉」。</p>"
+      "description": "<p>从 7 级起，当你以咒诵施放一道环级低于你当前精质抽取的法术时，你可将施法时间增加至 1 分钟；如此做且该法术无持续时间时，你不会减少你的精质抽取或精质池。</p><p>此外，你获得 @UUID[Compendium.pf2e-team-plus-magic.items.LpUkBQ44fun0a4it]{更新终焉}，让你能在精质循环之后清除你咒诵之效果。请注意，若你的精质抽取被减至 0，你便无法施放精质法术，亦不能完成循环以使用「更新终焉」。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Starting at 7th level, when you use an incantation for a spell of lower rank than your current essence draw, you can increase the casting time to 1 minute; if you do, and the spell doesn't have a duration, you don't reduce your essence draw or essence pool.",
+          "translation": "从7级起，当你用咒诵施放环级低于当前精质抽取的法术时，可以将施法时间延长至1分钟。若如此做，且该法术没有持续时间，你的精质抽取与精质池便不会降低。"
+        }
+      ]
     },
     "Diabolic Dragonbreath Greataxe": {
       "name": "地狱龙息巨斧 Diabolic Dragonbreath Greataxe",
@@ -2096,7 +2301,29 @@
     },
     "Scepter of Greater Distances": {
       "name": "更远距离权杖 Scepter of Greater Distances",
-      "description": "<p>这种权杖有时被误认为小型法杖，由竹子或其他生长迅速之植物制成。</p><div class=\"team-plus-statblock\"><p><strong>启动——及远法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道有射程之法术，将该法术之射程增加 30 尺。如延长法术射程之标准做法所示，若该法术常规射程为接触，则将其射程延长至 30 尺。若你具有 @UUID[Compendium.pf2e.feats-srd.BWomK7EVY0WXxWgh]{及远法术} 专长，则将该法术射程改为增加 45 尺（替代 30 尺）。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——动起距离</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予 +10 尺速度状态加值，以及对会施加禁足、受擒或束缚状态之效果的 DC 与检定 +1 状态加值，持续轮数等同于你所消耗法术位之环级。</p></div>"
+      "description": "<p>这种权杖有时被误认为小型法杖，由竹子或其他生长迅速之植物制成。</p><div class=\"team-plus-statblock\"><p><strong>启动——及远法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道有射程之法术，将该法术之射程增加 30 尺。如延长法术射程之标准做法所示，若该法术常规射程为接触，则将其射程延长至 30 尺。若你具有 @UUID[Compendium.pf2e.feats-srd.BWomK7EVY0WXxWgh]{及远法术} 专长，则将该法术射程改为增加 45 尺（替代 30 尺）。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——动起距离</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予 +10 尺速度状态加值，以及对会施加禁足、受擒或束缚状态之效果的 DC 与检定 +1 状态加值，持续轮数等同于你所消耗法术位之环级。</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that has a range, increase that spell's range by 30 feet. As is standard for increasing spell ranges, if the spell normally has a range of touch, you extend its range to 30 feet.",
+          "translation": "若你的下一个动作是施放一个有射程的法术，其射程增加30尺。按照延长法术射程的一般规则，若该法术原本的射程为接触，则改为30尺。"
+        },
+        {
+          "path": [
+            0,
+            "value",
+            1,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that has a range, increase that spell's range by 45 feet. As is standard for increasing spell ranges, if the spell normally has a range of touch, you extend its range to 45 feet.",
+          "translation": "若你的下一个动作是施放一个有射程的法术，其射程增加45尺。按照延长法术射程的一般规则，若该法术原本的射程为接触，则改为45尺。"
+        }
+      ]
     },
     "Precision": {
       "name": "精准 Precision",
@@ -2537,6 +2764,15 @@
     "rgKVFyjIvvCSzr43": {
       "name": "动态燃烧之息 Dynamic Breathe Fire",
       "description": "<p>一道火焰自你口中喷出。你对区域内的生物造成火焰伤害，允许基础反射豁免。</p><p><span class=\"action-glyph\">1</span> 你对 15 尺内单个 @Template[type:square|distance:5] 内的生物造成 1d6 火焰伤害。</p><p><span class=\"action-glyph\">2</span> 你在一道 @Template[distance:15|type:line] 内造成 2d6 火焰伤害。</p><p><span class=\"action-glyph\">3</span> 你在一道 @Template[distance:30|type:cone] 内造成 2d6 火焰伤害。</p><hr /><p><strong>升阶（+1）</strong> 1 动作版本之伤害增加 1d6，2 动作与 3 动作版本之伤害增加 2d6。</p>"
+    },
+    "UPR7vykGAVRshnrl": {
+      "name": "大师之纱 The Master's Veil",
+      "description": "<p>你与秘门之联系保护你免受类似性质之魔法。你对具有你秘门特征之效果的豁免获得 +1 状态加值。</p>",
+      "prerequisites": [
+        {
+          "value": "秘门术师入门"
+        }
+      ]
     }
   },
   "folders": {

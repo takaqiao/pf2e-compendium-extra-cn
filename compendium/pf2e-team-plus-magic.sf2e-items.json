@@ -3,7 +3,7 @@
   "entries": {
     "Entertainer": {
       "name": "艺人 Entertainer",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.92lgSEPFIDLvKOCF]{伴奏者}、@UUID[Compendium.pf2e.familiar-abilities.cT5octWchU4gjrhP]{心灵手巧} 或 @UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（演出）</p><hr><p>你的魔宠是一名艺人，深谙如何呈现表演。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.tg93Tw6KBAolQQsz]{进阶艺人}</strong> 你可命令你的魔宠花费 2 个动作进行演出，将其结果与一名观察者的意志 DC 比较。若你的魔宠成功，目标对其迷魂 1 轮。若该观察者处于需要立即关注的情境（例如战斗），你的魔宠必须大成功才能令其迷魂，且此演出动作获得「失能」特征。在掷检定前你必须先选择你魔宠试图迷魂的生物；该目标随后于 1 小时内对此暂时免疫。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.92lgSEPFIDLvKOCF]{伴奏者}、@UUID[Compendium.pf2e.familiar-abilities.Item.cT5octWchU4gjrhP]{心灵手巧} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（演出）</p><hr><p>你的魔宠是一名艺人，深谙如何呈现表演。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.tg93Tw6KBAolQQsz]{进阶艺人}</strong> 你可命令你的魔宠花费 2 个动作进行演出，将其结果与一名观察者的意志 DC 比较。若你的魔宠成功，目标对其迷魂 1 轮。若该观察者处于需要立即关注的情境（例如战斗），你的魔宠必须大成功才能令其迷魂，且此演出动作获得「失能」特征。在掷检定前你必须先选择你魔宠试图迷魂的生物；该目标随后于 1 小时内对此暂时免疫。</p>"
     },
     "Warped Reflection": {
       "name": "扭曲镜像 Warped Reflection",
@@ -11,7 +11,7 @@
     },
     "Acolyte": {
       "name": "侍祭 Acolyte",
-      "description": "<p><strong>先决条件</strong> 你必须具备「施法」职业特性。</p><p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.rs4Awf4k1e0Mj797]{戏法联结}、@UUID[Compendium.pf2e.familiar-abilities.wOgvBymJOVQDSm1Q]{法术传递}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（你施法根源对应之技能）</p><hr><p>你的魔宠与你的施法天生相连。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.pKLhza4H14Qfnm5X]{进阶侍祭}</strong> 当你的魔宠使用法术传递时，可在传递法术之前移动两次。</p>"
+      "description": "<p><strong>先决条件</strong> 你必须具备「施法」职业特性。</p><p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.rs4Awf4k1e0Mj797]{戏法联结}、@UUID[Compendium.pf2e.familiar-abilities.Item.wOgvBymJOVQDSm1Q]{法术传递}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（你施法根源对应之技能）</p><hr><p>你的魔宠与你的施法天生相连。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.pKLhza4H14Qfnm5X]{进阶侍祭}</strong> 当你的魔宠使用法术传递时，可在传递法术之前移动两次。</p>"
     },
     "Instant Manifestation": {
       "name": "即刻显现 Instant Manifestation",
@@ -27,7 +27,7 @@
     },
     "Wordsmith": {
       "name": "巧语者 Wordsmith",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.7ZxPS0UU7pf7wjp0]{使节}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（交涉）、@UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话}</p><hr /><p>你的魔宠口才极佳。</p><p><strong>进阶巧语者</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.7ZxPS0UU7pf7wjp0]{使节}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（交涉）、@UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话}</p><hr /><p>你的魔宠口才极佳。</p><p><strong>进阶巧语者</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
     },
     "Dynamic Ignition": {
       "name": "动态引火术 Dynamic Ignition",
@@ -35,7 +35,29 @@
     },
     "Essence Spellcasting": {
       "name": "精质施法 Essence Spellcasting",
-      "description": "<p>你不使用法术位施法，而以精质施法——通过咒诵或在战斗中累积精质来施放你的法术。</p><p>使用精质施法时，你如常拥有数道已准备法术或一份法术库。但你不消耗法术位施法。取而代之，仅当你的精质等于或大于法术之环级时，你才能从已准备法术或法术库中施放该法术，或通过咒诵施法。聚能法术与戏法之施放方式如常，且不需要精质。某些戏法被称作「抽取戏法」，可帮助你获得精质。在此施法体系中，通常需要法术位之法术被称为「精质法术」。</p>"
+      "description": "<p>你不使用法术位施法，而以精质施法——通过咒诵或在战斗中累积精质来施放你的法术。</p><p>使用精质施法时，你如常拥有数道已准备法术或一份法术库。但你不消耗法术位施法。取而代之，仅当你的精质等于或大于法术之环级时，你才能从已准备法术或法术库中施放该法术，或通过咒诵施法。聚能法术与戏法之施放方式如常，且不需要精质。某些戏法被称作「抽取戏法」，可帮助你获得精质。在此施法体系中，通常需要法术位之法术被称为「精质法术」。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            15,
+            "value",
+            1,
+            "text"
+          ],
+          "source": "While time is frozen, your essence draw and essence pool are 1 lower than normal, and you can't use essence rebirth; if you would complete an essence cycle, you experience an essence leak instead, and at the end of the frozen time, you immediately experience an essence leak and return to 0 essence. After each set of actions, 1 round passes, but for only you, effects specifically targeting or affecting you, and effects that you create during the stoppage. All other creatures and objects are invulnerable to your attacks, and you can't target or affect them with anything.",
+          "translation": "时间冻结期间，你的精质抽取和精质池均比平时低1，且你无法使用精质重生。若你本会完成一次精质循环，则改为发生精质泄露。时间冻结结束时，你立即发生一次精质泄露，精质归零。每组动作结束后，仅对你、专门以你为目标或影响你的效果，以及你在时间冻结期间创造的效果而言，经过了1轮。其他所有生物和物体均不受你攻击的伤害，你也无法以任何方式指定它们为目标或对其施加影响。"
+        },
+        {
+          "path": [
+            16,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The wizard's arcane bond feature grants you a prepared spell or spells instead of @UUID[Compendium.pf2e.actionspf2e.Item.v82XtjAVN4ffgVVR]{Drain Bonded Item}; you gain an additional spell prepared of any rank the bonded item could have provided a spell slot (one of up to your highest rank for most wizards, or one of each rank for wizards of the school of unified magic theory).",
+          "translation": "法师的奥术连结职业能力让你获得额外准备的法术，取代@UUID[Compendium.pf2e.actionspf2e.Item.v82XtjAVN4ffgVVR]{汲取连结物品}。对于连结物原本能提供法术位的环级，你可以额外准备法术。对大多数法师而言，可准备一道不超过自身最高环级的法术；对统一法论学派的法师而言，每个环级均可准备一道。"
+        }
+      ]
     },
     "Warping (Major)": {
       "name": "扭曲（上等） Warping (Major)",
@@ -211,7 +233,7 @@
     },
     "Advanced Scientific": {
       "name": "进阶科研者 Advanced Scientific",
-      "description": "<p>你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（手艺）以及自选的 @UUID[Compendium.pf2e.familiar-abilities.ModT5b0jvnaitzJH]{额外炼金} 或 @UUID[Compendium.pf2e.familiar-abilities.ZtKb89o1PPhwJ3Lx]{额外万用制剂} 之一；不过若你魔宠的范式选择为「炼金肠道」，则你必须选择炼金炸弹；若选择为「毒素容器」，则你必须为这些能力选择炼金毒素。</p>"
+      "description": "<p>你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（手艺）以及自选的 @UUID[Compendium.pf2e.familiar-abilities.Item.ModT5b0jvnaitzJH]{额外炼金} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.ZtKb89o1PPhwJ3Lx]{额外万用制剂} 之一；不过若你魔宠的范式选择为「炼金肠道」，则你必须选择炼金炸弹；若选择为「毒素容器」，则你必须为这些能力选择炼金毒素。</p>"
     },
     "Magic Bell (9th-Rank Essence Spell)": {
       "name": "魔法之钟（9阶精质法术） Magic Bell (9th-Rank Essence Spell)",
@@ -239,7 +261,19 @@
     },
     "Ranged Resonance": {
       "name": "远程共鸣 Ranged Resonance",
-      "description": "<p><strong>需求</strong> 你的神秘链结生效。</p><hr /><p>你的神秘链结提升你的魔法射程。当你施放一道无持续时间之法术时，你可以选择以你或你神秘搭档的位置作为该法术之施法点。</p>"
+      "description": "<p><strong>需求</strong> 你的神秘链结生效。</p><hr /><p>你的神秘链结提升你的魔法射程。当你施放一道无持续时间之法术时，你可以选择以你或你神秘搭档的位置作为该法术之施法点。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Your Mystic Link boosts your magic's range. When you Cast a Spell with no duration, you can choose to use your or your mystic duo's position for the purposes of determining the point of casting for the spell.",
+          "translation": "神秘链结延伸了你的法术射程。你施放没有持续时间的法术时，可以选择自己或神秘搭档的位置作为法术的施法点。"
+        }
+      ]
     },
     "Fortune Dragonbreath Rapier (Greater)": {
       "name": "福宝龙息细剑（高等） Fortune Dragonbreath Rapier (Greater)",
@@ -283,7 +317,7 @@
     },
     "Spellshaping Paragon": {
       "name": "塑法典范 Spellshaping Paragon",
-      "description": "<p>你于操控魔法能量上具有独特技艺，能为应对任何情境准备魔法捷径与调整。每日当你准备或恢复法术时，从下列你尚未具备之塑法专长中选择一项：@UUID[Compendium.pf2e.feats-srd.bVng7Mkrj4UnQzLo]{燃烧法术}、@UUID[Compendium.pf2e.feats-srd.sIeuPW0j39fTZm08]{匿藏法术}、@UUID[Compendium.pf2e.feats-srd.nroOy0PBeEUGdUXD]{浸水法术}、@UUID[Compendium.pf2e.feats-srd.riQ8sn3Gpbr3LdtR]{飞驰法术}、@UUID[Compendium.pf2e.feats-srd.BWomK7EVY0WXxWgh]{及远法术}、@UUID[Compendium.pf2e.feats-srd.U9SrWgLJ8JoAKIy0]{崩岩法术} 或 @UUID[Compendium.pf2e.feats-srd.FoWO4RnHRwfEIC7Q]{扩展法术}。你于至下次每日准备前获得该专长。</p><hr /><p><strong>特殊</strong> 你可花费一神话点作为交互动作以重写自己的魔法，将所选专长替换为上述列表中之另一项。</p>"
+      "description": "<p>你于操控魔法能量上具有独特技艺，能为应对任何情境准备魔法捷径与调整。每日当你准备或恢复法术时，从下列你尚未具备之塑法专长中选择一项：@UUID[Compendium.pf2e.feats-srd.Item.bVng7Mkrj4UnQzLo]{燃烧法术}、@UUID[Compendium.pf2e.feats-srd.Item.sIeuPW0j39fTZm08]{匿藏法术}、@UUID[Compendium.pf2e.feats-srd.Item.nroOy0PBeEUGdUXD]{浸水法术}、@UUID[Compendium.pf2e.feats-srd.Item.riQ8sn3Gpbr3LdtR]{飞驰法术}、@UUID[Compendium.pf2e.feats-srd.Item.BWomK7EVY0WXxWgh]{及远法术}、@UUID[Compendium.pf2e.feats-srd.Item.U9SrWgLJ8JoAKIy0]{崩岩法术} 或 @UUID[Compendium.pf2e.feats-srd.Item.FoWO4RnHRwfEIC7Q]{扩展法术}。你于至下次每日准备前获得该专长。</p><hr /><p><strong>特殊</strong> 你可花费一神话点作为交互动作以重写自己的魔法，将所选专长替换为上述列表中之另一项。</p>"
     },
     "Archmemory": {
       "name": "大记忆 Archmemory",
@@ -311,7 +345,19 @@
     },
     "Spell and Steel": {
       "name": "法术与钢铁 Spell and Steel",
-      "description": "<p><strong>需求</strong> 你的神秘链结生效，且你的神秘搭档自你上一回合起进行过一次成功打击。</p><hr /><p>你与你的神秘搭档已花时间磨练彼此的战斗技艺与连结，让你能利用他们所创造之破绽。若你的下一动作是施放一道无持续时间且造成伤害之法术，则该法术对伤害获得状态加值，等同该法术环级两倍（戏法则为环级数）。该伤害类型与你搭档之武器伤害类型相同，仅适用于法术施放时之初始伤害。即便该法术多次伤害同一生物，每次施放该法术只对该生物造成此加值伤害一次。</p>"
+      "description": "<p><strong>需求</strong> 你的神秘链结生效，且你的神秘搭档自你上一回合起进行过一次成功打击。</p><hr /><p>你与你的神秘搭档已花时间磨练彼此的战斗技艺与连结，让你能利用他们所创造之破绽。若你的下一动作是施放一道无持续时间且造成伤害之法术，则该法术对伤害获得状态加值，等同该法术环级两倍（戏法则为环级数）。该伤害类型与你搭档之武器伤害类型相同，仅适用于法术施放时之初始伤害。即便该法术多次伤害同一生物，每次施放该法术只对该生物造成此加值伤害一次。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "You and your mystic duo have spent time honing your combat prowess as well as your connection, allowing you to take advantage of openings they create. If your next action is to Cast a Spell with no duration that deals damage, the spell gains a status bonus to damage equal to twice the rank of the spell or equal to the rank of the spell if the spell was a cantrip. This damage is of the same type as your mystic duo's weapon would deal and applies only to the initial damage the spell deals when cast. An individual creature takes this damage only once per spell, even if the spell would damage that creature multiple times.",
+          "translation": "你和神秘搭档一起磨练战技、加深联系，让你能够利用搭档制造的破绽。若你的下一个动作是施放一道没有持续时间且能造成伤害的法术，该法术的伤害获得等于法术环级两倍的状态加值；若为戏法，加值等于法术环级。这部分伤害的类型与神秘搭档的武器造成的伤害相同，且仅计入施法时的初始伤害。即使法术能多次伤害同一生物，该生物每次施法也只会受到一次这部分伤害。"
+        }
+      ]
     },
     "Ardor": {
       "name": "热忱 Ardor",
@@ -323,7 +369,19 @@
     },
     "Ultima Ad Infinitum": {
       "name": "极限至无穷 Ultima Ad Infinitum",
-      "description": "<p>你可更频繁地施放你的极限法术而不致危及自身。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.QPAQqTXsHbrLHKhp]{极限终焉} 获得周期 2，效果与周期 1 相同。</p>"
+      "description": "<p>你可更频繁地施放你的极限法术而不致危及自身。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.QPAQqTXsHbrLHKhp]{极限终焉} 获得周期 2，效果与周期 1 相同。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "**Cycle 2** Instead of returning your essence to 0 as normal for an essence cycle, your essence increases from 9 to 10. This means that starting the next turn, you can cast a 10th-rank spell. When you do, your essence is reduced to 0, but you don't complete an additional essence cycle.",
+          "translation": "**循环2** 你的精质从9点增加至10点，取代精质循环通常会使其归零的效果。因此，从下个回合开始，你可以施放一道10环法术。施放后，你的精质降至0，但这不会让你再完成一次精质循环。"
+        }
+      ]
     },
     "Omen Dragonbreath Scythe (Greater)": {
       "name": "兆命龙息巨镰（高等） Omen Dragonbreath Scythe (Greater)",
@@ -355,7 +413,7 @@
     },
     "Scientific": {
       "name": "科研者 Scientific",
-      "description": "<p><strong>先决条件</strong> 你必须具备 @UUID[Compendium.pf2e.actionspf2e.yzNJgwzV9XqEhKc6]{高速炼金} 才能选取此范式。</p><p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Rv1KTRioaZOWyQI6]{炼金肠道} 或 @UUID[Compendium.pf2e.familiar-abilities.8Z1UkLEWkFWIjOF8]{毒素容器}、@UUID[Compendium.pf2e.familiar-abilities.7QosmRHlyLLhU1hX]{实验助手}、@UUID[Compendium.pf2e.familiar-abilities.cT5octWchU4gjrhP]{心灵手巧}</p><hr><p>你的魔宠于炼金领域出类拔萃。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.6bH6g4uCWjqM81AQ]{进阶科研者}</strong> 你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（手艺）以及自选的 @UUID[Compendium.pf2e.familiar-abilities.ModT5b0jvnaitzJH]{额外炼金} 或 @UUID[Compendium.pf2e.familiar-abilities.ZtKb89o1PPhwJ3Lx]{额外万用制剂} 之一；不过若你魔宠的范式选择为「炼金肠道」，则你必须选择炼金炸弹；若选择为「毒素容器」，则你必须为这些能力选择炼金毒素。</p>"
+      "description": "<p><strong>先决条件</strong> 你必须具备 @UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{高速炼金} 才能选取此范式。</p><p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.Rv1KTRioaZOWyQI6]{炼金肠道} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.8Z1UkLEWkFWIjOF8]{毒素容器}、@UUID[Compendium.pf2e.familiar-abilities.Item.7QosmRHlyLLhU1hX]{实验助手}、@UUID[Compendium.pf2e.familiar-abilities.Item.cT5octWchU4gjrhP]{心灵手巧}</p><hr><p>你的魔宠于炼金领域出类拔萃。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.6bH6g4uCWjqM81AQ]{进阶科研者}</strong> 你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（手艺）以及自选的 @UUID[Compendium.pf2e.familiar-abilities.Item.ModT5b0jvnaitzJH]{额外炼金} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.ZtKb89o1PPhwJ3Lx]{额外万用制剂} 之一；不过若你魔宠的范式选择为「炼金肠道」，则你必须选择炼金炸弹；若选择为「毒素容器」，则你必须为这些能力选择炼金毒素。</p>"
     },
     "Summon Fiend Aspect": {
       "name": "召唤魔族层面 Summon Fiend Aspect",
@@ -435,7 +493,7 @@
     },
     "Culprit": {
       "name": "肇事者 Culprit",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.v7zE3tKQb9G6PaYU]{犯罪同伙}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（欺骗或贼活），以及由你「技能训练」选择决定的另一项魔宠能力</p><hr><p>你的魔宠口才出众且容易交流。若你选择「技能训练」（贼活），你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.cT5octWchU4gjrhP]{心灵手巧}；若选择「技能训练」（欺骗），则获得 @UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话}。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.VsqOHgyx52lQPRgV]{进阶肇事者}</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.v7zE3tKQb9G6PaYU]{犯罪同伙}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（欺骗或贼活），以及由你「技能训练」选择决定的另一项魔宠能力</p><hr><p>你的魔宠口才出众且容易交流。若你选择「技能训练」（贼活），你的魔宠获得 @UUID[Compendium.pf2e.familiar-abilities.Item.cT5octWchU4gjrhP]{心灵手巧}；若选择「技能训练」（欺骗），则获得 @UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话}。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.VsqOHgyx52lQPRgV]{进阶肇事者}</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
     },
     "Dynamic Guidance": {
       "name": "动态神导术 Dynamic Guidance",
@@ -443,11 +501,11 @@
     },
     "Tethered Magic Spells": {
       "name": "系链魔法法术 Tethered Magic Spells",
-      "description": "<p>你已习得通常你魔法根源所没有之魔法。将所有所列法术加入你的法术列表。若你为准备式施法者，你立即从下列法术中习得一道；若你为自发式施法者，你可立即将你法术库中的一道法术替换为下列法术之一，并以适当环级加入你的法术库。</p><ul><li><p><strong>热忱</strong> @UUID[Compendium.pf2e.spells-srd.yafsV0ni7rFgqJBj]{轻薄恶言}、@UUID[Compendium.sf2e.spells.b515AZlB0sridKSq]{安定心神}、@UUID[Compendium.pf2e.spells-srd.jsWthW1Qy6tg3SwD]{吸引怒火}</p></li><li><p><strong>御风者</strong> @UUID[Compendium.pf2e.spells-srd.TSyFZNAbqfkRrcq0]{协音合唱}、@UUID[Compendium.sf2e.spells.g8QqHpv2CWDwmIm1]{造风术}、@UUID[Compendium.sf2e.spells.wzLkNU3AAqOSKFPR]{噪鸣爆}</p></li><li><p><strong>毁灭者</strong> @UUID[Compendium.pf2e.spells-srd.8TQiFzGf4feoHeH0]{寒冷喷射}、@UUID[Compendium.sf2e.spells.4GE2ZdODgIQtg51c]{黑暗术}、@UUID[Compendium.pf2e.spells-srd.zdb8cjOIDVKYMWdr]{半影裹布}</p></li><li><p><strong>侵蚀者</strong> @UUID[Compendium.pf2e.spells-srd.rnNGALRtsjspFTws]{强酸爆}、@UUID[Compendium.pf2e.spells-srd.mS3p6BR3LcG1WmHs]{铺设路面}、@UUID[Compendium.pf2e.spells-srd.dgCH2E0gMLMUgyFl]{冲击术}</p></li><li><p><strong>造物者</strong> @UUID[Compendium.sf2e.spells.UKsIOWmMx4hSpafl]{眩彩喷射}、@UUID[Compendium.sf2e.spells.f8SBoXiXQjlCKqly]{幻象生物}、@UUID[Compendium.pf2e.spells-srd.iohRnd4gUCmJlh54]{迷失方向}</p></li><li><p><strong>辉光者</strong> @UUID[Compendium.sf2e.spells.ZxHC7V7HtjUsB8zH]{灼热火矢}、@UUID[Compendium.sf2e.spells.y6rAdMK6EFlV6U0t]{燃烧之息}、@UUID[Compendium.pf2e.spells-srd.v3vFzGazNSFEDdRB]{耀辐场}</p></li><li><p><strong>磁力者</strong> @UUID[Compendium.pf2e.spells-srd.2tHYKoVc5YhSewDO]{灌铅步伐}、@UUID[Compendium.pf2e.spells-srd.24U1b9K4Lj94cgaj]{磁力排斥}、@UUID[Compendium.sf2e.spells.zDJS8E66UI0himqV]{雷击术}</p></li><li><p><strong>亡灭者</strong> @UUID[Compendium.sf2e.spells.k34hDOfIIMAxNL4a]{邪影触须}、@UUID[Compendium.pf2e.spells-srd.dxOF7d5kAWusLKWF]{死神提灯}、@UUID[Compendium.pf2e.spells-srd.XFtO4BBI22Uox2QP]{瞬间枯萎}</p></li><li><p><strong>推进器</strong> @UUID[Compendium.sf2e.spells.gKKqvLohtrSJj3BM]{力场飞弹}、@UUID[Compendium.sf2e.spells.jfVCuOpzC6mUrf6f]{水流冲击}、@UUID[Compendium.sf2e.spells.mrDi3v933gsmnw25]{念动战技}</p></li><li><p><strong>救主</strong> @UUID[Compendium.sf2e.spells.SUKaxVZW2TlM8lu0]{净化苦难}、@UUID[Compendium.sf2e.spells.2iQKhCQBijhj5Rf3]{灌注命能}、@UUID[Compendium.sf2e.spells.yHujiDQPdtXW797e]{灵魂链接}</p></li><li><p><strong>苍翠者</strong> @UUID[Compendium.sf2e.spells.J6vNvrUT3b1hx2iA]{纠缠植被}、@UUID[Compendium.pf2e.spells-srd.K9gI08enGtmih5X1]{守护灵树}、@UUID[Compendium.pf2e.spells-srd.MMIPT6jfwHfLPkm5]{灌木墙}</p></li></ul>"
+      "description": "<p>你已习得通常你魔法根源所没有之魔法。将所有所列法术加入你的法术列表。若你为准备式施法者，你立即从下列法术中习得一道；若你为自发式施法者，你可立即将你法术库中的一道法术替换为下列法术之一，并以适当环级加入你的法术库。</p><ul><li><p><strong>热忱</strong> @UUID[Compendium.pf2e.spells-srd.Item.yafsV0ni7rFgqJBj]{轻薄恶言}、@UUID[Compendium.sf2e.spells.b515AZlB0sridKSq]{安定心神}、@UUID[Compendium.pf2e.spells-srd.Item.jsWthW1Qy6tg3SwD]{吸引怒火}</p></li><li><p><strong>御风者</strong> @UUID[Compendium.pf2e.spells-srd.Item.TSyFZNAbqfkRrcq0]{协音合唱}、@UUID[Compendium.sf2e.spells.g8QqHpv2CWDwmIm1]{造风术}、@UUID[Compendium.sf2e.spells.wzLkNU3AAqOSKFPR]{噪鸣爆}</p></li><li><p><strong>毁灭者</strong> @UUID[Compendium.pf2e.spells-srd.Item.8TQiFzGf4feoHeH0]{寒冷喷射}、@UUID[Compendium.sf2e.spells.4GE2ZdODgIQtg51c]{黑暗术}、@UUID[Compendium.pf2e.spells-srd.Item.zdb8cjOIDVKYMWdr]{半影裹布}</p></li><li><p><strong>侵蚀者</strong> @UUID[Compendium.pf2e.spells-srd.Item.rnNGALRtsjspFTws]{强酸爆}、@UUID[Compendium.pf2e.spells-srd.Item.mS3p6BR3LcG1WmHs]{铺设路面}、@UUID[Compendium.pf2e.spells-srd.Item.dgCH2E0gMLMUgyFl]{冲击术}</p></li><li><p><strong>造物者</strong> @UUID[Compendium.sf2e.spells.UKsIOWmMx4hSpafl]{眩彩喷射}、@UUID[Compendium.sf2e.spells.f8SBoXiXQjlCKqly]{幻象生物}、@UUID[Compendium.pf2e.spells-srd.Item.iohRnd4gUCmJlh54]{迷失方向}</p></li><li><p><strong>辉光者</strong> @UUID[Compendium.sf2e.spells.ZxHC7V7HtjUsB8zH]{灼热火矢}、@UUID[Compendium.sf2e.spells.y6rAdMK6EFlV6U0t]{燃烧之息}、@UUID[Compendium.pf2e.spells-srd.Item.v3vFzGazNSFEDdRB]{耀辐场}</p></li><li><p><strong>磁力者</strong> @UUID[Compendium.pf2e.spells-srd.Item.2tHYKoVc5YhSewDO]{灌铅步伐}、@UUID[Compendium.pf2e.spells-srd.Item.24U1b9K4Lj94cgaj]{磁力排斥}、@UUID[Compendium.sf2e.spells.zDJS8E66UI0himqV]{雷击术}</p></li><li><p><strong>亡灭者</strong> @UUID[Compendium.sf2e.spells.k34hDOfIIMAxNL4a]{邪影触须}、@UUID[Compendium.pf2e.spells-srd.Item.dxOF7d5kAWusLKWF]{死神提灯}、@UUID[Compendium.pf2e.spells-srd.Item.XFtO4BBI22Uox2QP]{瞬间枯萎}</p></li><li><p><strong>推进器</strong> @UUID[Compendium.sf2e.spells.gKKqvLohtrSJj3BM]{力场飞弹}、@UUID[Compendium.sf2e.spells.jfVCuOpzC6mUrf6f]{水流冲击}、@UUID[Compendium.sf2e.spells.mrDi3v933gsmnw25]{念动战技}</p></li><li><p><strong>救主</strong> @UUID[Compendium.sf2e.spells.SUKaxVZW2TlM8lu0]{净化苦难}、@UUID[Compendium.sf2e.spells.2iQKhCQBijhj5Rf3]{灌注命能}、@UUID[Compendium.sf2e.spells.yHujiDQPdtXW797e]{灵魂链接}</p></li><li><p><strong>苍翠者</strong> @UUID[Compendium.sf2e.spells.J6vNvrUT3b1hx2iA]{纠缠植被}、@UUID[Compendium.pf2e.spells-srd.Item.K9gI08enGtmih5X1]{守护灵树}、@UUID[Compendium.pf2e.spells-srd.Item.MMIPT6jfwHfLPkm5]{灌木墙}</p></li></ul>"
     },
     "Factotum": {
       "name": "多面手 Factotum",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.j9vOSbF9kLibhSIf]{不同见解}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（奥法、自然、神秘或宗教）、@UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话} 或 @UUID[Compendium.pf2e.familiar-abilities.XCqYnlVbLGqEGPeX]{接触传心}</p><hr><p>你的魔宠于某特定知识领域见解颇深。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.jGx9fPmZD11nlDQt]{进阶多面手}</strong> 你的魔宠可以将「不同见解」用于任何回忆知识检定，即便其于回忆知识所用之技能上不具备「技能训练」魔宠能力。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.j9vOSbF9kLibhSIf]{不同见解}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（奥法、自然、神秘或宗教）、@UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.XCqYnlVbLGqEGPeX]{接触传心}</p><hr><p>你的魔宠于某特定知识领域见解颇深。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.jGx9fPmZD11nlDQt]{进阶多面手}</strong> 你的魔宠可以将「不同见解」用于任何回忆知识检定，即便其于回忆知识所用之技能上不具备「技能训练」魔宠能力。</p>"
     },
     "Expanded Mastery": {
       "name": "扩展精通 Expanded Mastery",
@@ -467,7 +525,19 @@
     },
     "Mortisor": {
       "name": "亡灭者 Mortisor",
-      "description": "<p>你将魔法之线穿过腐朽与死亡之秘门。</p><p><strong>秘门特征</strong> 死亡、虚能</p><p><strong>系链魔法</strong> 当你秘门之领域区域内一名生命值低于半数的生物成为你的死亡或虚能法术的目标时，其 @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧2级}。此为情绪、恐惧与心灵效果。该生物随后 1 分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.48vlYdnIcd9RwCqW]</p><p><strong>压倒性秘门</strong> 当你以「死亡」特征之法术作用于不死生物时，其不会自动免疫该效果，并在通常会死时被毁灭。当你以「虚能」特征且会以不死生物为目标之法术施法时，若该法术造成伤害，你可选择改造为精魂伤害（替代虚能伤害），如此该法术获得「精魂」特征替代「虚能」特征。当你将一名生物减至 0 生命值时，你于 1 轮内对心灵效果获得 +2 状态加值。</p><p></p>"
+      "description": "<p>你将魔法之线穿过腐朽与死亡之秘门。</p><p><strong>秘门特征</strong> 死亡、虚能</p><p><strong>系链魔法</strong> 当你秘门之领域区域内一名生命值低于半数的生物成为你的死亡或虚能法术的目标时，其 @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧2级}。此为情绪、恐惧与心灵效果。该生物随后 1 分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.48vlYdnIcd9RwCqW]</p><p><strong>压倒性秘门</strong> 当你以「死亡」特征之法术作用于不死生物时，其不会自动免疫该效果，并在通常会死时被毁灭。当你以「虚能」特征且会以不死生物为目标之法术施法时，若该法术造成伤害，你可选择改造为精魂伤害（替代虚能伤害），如此该法术获得「精魂」特征替代「虚能」特征。当你将一名生物减至 0 生命值时，你于 1 轮内对心灵效果获得 +2 状态加值。</p><p></p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When a creature within the area of your wicket's dominion below half Hit Points is targeted by one of your death or void spells, it becomes @UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{Frightened 2}. This is an emotion, fear, and mental effect. The creature is then immune to this effect for 1 minute. @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.48vlYdnIcd9RwCqW]",
+          "translation": "当你以死亡或虚能法术指定秘门领域内一名生命值低于半数的生物为目标时，该生物陷入@UUID[Compendium.sf2e.conditions.TBSHQspnbcqxsmjL]{惊惧2}。这是情绪、恐惧和心灵效果。随后，该生物在1分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.48vlYdnIcd9RwCqW]"
+        }
+      ]
     },
     "Horned Dragonbreath Longspear (Greater)": {
       "name": "智角龙息长矛（高等） Horned Dragonbreath Longspear (Greater)",
@@ -495,7 +565,19 @@
     },
     "Magnetor": {
       "name": "磁力者 Magnetor",
-      "description": "<p>你将魔法之线穿过磁力与电流之秘门。</p><p><strong>秘门特征</strong> 电击、金</p><p><strong>系链魔法</strong> 在你秘门之领域区域内选择 2 名生物。两名生物均须以你的法术 DC 进行 @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] 豁免。豁免失败之生物被推 10 尺向你所选之另一生物。生物可选择令其对此效果之豁免直接失败。此为强迫移动。</p><p><strong>压倒性秘门</strong> 当你以「电击」特征之法术造成伤害时，你可选择改造为挥砍伤害（替代电击伤害）。当你以「金」特征之法术作用于单一生物时，该生物在你施放法术之后对电击伤害获得弱点，等于该法术的环级，至其下回合开始。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Zgv994vvXgTO4wp3]</p>"
+      "description": "<p>你将魔法之线穿过磁力与电流之秘门。</p><p><strong>秘门特征</strong> 电击、金</p><p><strong>系链魔法</strong> 在你秘门之领域区域内选择 2 名生物。两名生物均须以你的法术 DC 进行 @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] 豁免。豁免失败之生物被推 10 尺向你所选之另一生物。生物可选择令其对此效果之豁免直接失败。此为强迫移动。</p><p><strong>压倒性秘门</strong> 当你以「电击」特征之法术造成伤害时，你可选择改造为挥砍伤害（替代电击伤害）。当你以「金」特征之法术作用于单一生物时，该生物在你施放法术之后对电击伤害获得弱点，等于该法术的环级，至其下回合开始。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Zgv994vvXgTO4wp3]</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Choose 2 creatures within the area of your wicket's dominion. Both creatures must attempt a @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] save against your spell DC. Creatures that fail their save are pushed 10 feet towards the other creature you selected. A creature can choose to get a failure on their save against this effect. This is forced movement.",
+          "translation": "选择秘门领域内的2个生物。两者均须尝试对抗你法术DC的@Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)]{强韧豁免}。豁免失败的生物被推向你选择的另一生物10尺。生物可以选择令自己对抗此效果的豁免失败。这是强制移动。"
+        }
+      ]
     },
     "Magic Tome (4th-Rank Essence Spell)": {
       "name": "魔法典籍（4阶精质法术） Magic Tome (4th-Rank Essence Spell)",
@@ -531,11 +613,11 @@
     },
     "Cross-Discipline Studies": {
       "name": "跨学科研究 Cross-Discipline Studies",
-      "description": "<p>血法师术与血法之姊妹传统颇为相似——许多研习其一者亦研习其二，并掌握仅同时熟悉两者之人才能学到的诡计。你依所具先决条件之入门专长获得益处。若你具有两项先决条件专长，你获得「血法师入门」之益处。</p><p><strong>血法师入门</strong> 你获得 @UUID[Compendium.pf2e.feats-srd.HASFgAZ7spYleeaq]{血术师入门} 作为额外专长。若你已具备血术师入门，你可立即重训它。</p><p><strong>血术师入门</strong> 你获得 @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.JaoqIFWtitfe1jhr]{鲜血虹吸}。一旦你使用「鲜血虹吸」，1d4 轮内不能再次使用。此外，使用鲜血虹吸时，你可选择获得等同你等级一半的血法生命值（替代恢复生命值），持续至你下一回合结束。</p><hr><p><strong>特殊</strong> 你可多次选取此专长，每次获得一项你尚未具备的益处。</p>"
+      "description": "<p>血法师术与血法之姊妹传统颇为相似——许多研习其一者亦研习其二，并掌握仅同时熟悉两者之人才能学到的诡计。你依所具先决条件之入门专长获得益处。若你具有两项先决条件专长，你获得「血法师入门」之益处。</p><p><strong>血法师入门</strong> 你获得 @UUID[Compendium.pf2e.feats-srd.Item.HASFgAZ7spYleeaq]{血术师入门} 作为额外专长。若你已具备血术师入门，你可立即重训它。</p><p><strong>血术师入门</strong> 你获得 @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.JaoqIFWtitfe1jhr]{鲜血虹吸}。一旦你使用「鲜血虹吸」，1d4 轮内不能再次使用。此外，使用鲜血虹吸时，你可选择获得等同你等级一半的血法生命值（替代恢复生命值），持续至你下一回合结束。</p><hr><p><strong>特殊</strong> 你可多次选取此专长，每次获得一项你尚未具备的益处。</p>"
     },
     "Transitory Magic Junction": {
       "name": "瞬变魔法节点 Transitory Magic Junction",
-      "description": "<p>你不会失去访问某些魔法之能力。依施法类型所赐效果如下。</p><p><strong>准备式施法者</strong> 你可花费 10 分钟清空一道具备你秘门关联特征之已准备法术位，并准备另一道你已知、具备你秘门关联特征之法术。若你于此交换中被打断，原法术仍保持已准备状态，且仍可施放。你可稍后再次尝试交换，但必须重新开始整个过程。</p><p><strong>自发式施法者</strong> 在每日准备期间，从你法术库中选择一道具备你秘门关联特征之法术。该法术于至下次每日准备前为你的标志法术。</p><hr /><p><strong>特殊</strong> 若你为具备 @UUID[Compendium.pf2e.classfeatures.QzWXMCSGNfvvpYgF]{法术替换} 奥术论文之法师，且其中一道法术具备你秘门关联特征，你可在常规交换一道法术所需之时间内交换两道法术。</p>"
+      "description": "<p>你不会失去访问某些魔法之能力。依施法类型所赐效果如下。</p><p><strong>准备式施法者</strong> 你可花费 10 分钟清空一道具备你秘门关联特征之已准备法术位，并准备另一道你已知、具备你秘门关联特征之法术。若你于此交换中被打断，原法术仍保持已准备状态，且仍可施放。你可稍后再次尝试交换，但必须重新开始整个过程。</p><p><strong>自发式施法者</strong> 在每日准备期间，从你法术库中选择一道具备你秘门关联特征之法术。该法术于至下次每日准备前为你的标志法术。</p><hr /><p><strong>特殊</strong> 若你为具备 @UUID[Compendium.pf2e.classfeatures.Item.QzWXMCSGNfvvpYgF]{法术替换} 奥术论文之法师，且其中一道法术具备你秘门关联特征，你可在常规交换一道法术所需之时间内交换两道法术。</p>"
     },
     "Tools of Darkness": {
       "name": "黑暗之具 Tools of Darkness",
@@ -563,7 +645,19 @@
     },
     "Scepter of Purifying": {
       "name": "净化权杖 Scepter of Purifying",
-      "description": "<p>该权杖以其握柄之沸腾气味令人识别。</p><div class=\"team-plus-statblock\"><p><strong>启动——净化法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><p><strong>频率</strong> 每小时一次</p><hr /><p>若你的下一动作是施放一道会为单一生物恢复生命值之法术，你可于该法术常规效果之外尝试反制目标的恶心状态——以你所施法术之环级作为反制调整值。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——净化波</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 4环法术位</p><hr /><p>你为 @Template[type:cone|distance:30] 内的所有生物每环级恢复 @Damage[1d8[healing]] 生命值。你可尝试反制该区域内所有生物的恶心状态，或区域内单一目标受到的疾病或毒素——以你所消耗法术位的环级作为确定反制调整值时的法术环级。</p></div>"
+      "description": "<p>该权杖以其握柄之沸腾气味令人识别。</p><div class=\"team-plus-statblock\"><p><strong>启动——净化法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><p><strong>频率</strong> 每小时一次</p><hr /><p>若你的下一动作是施放一道会为单一生物恢复生命值之法术，你可于该法术常规效果之外尝试反制目标的恶心状态——以你所施法术之环级作为反制调整值。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——净化波</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 4环法术位</p><hr /><p>你为 @Template[type:cone|distance:30] 内的所有生物每环级恢复 @Damage[1d8[healing]] 生命值。你可尝试反制该区域内所有生物的恶心状态，或区域内单一目标受到的疾病或毒素——以你所消耗法术位的环级作为确定反制调整值时的法术环级。</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that would restore Hit Points to a single creature, you can attempt to counteract the target's sickened condition in addition to the normal effects using the rank of the spell you cast for your counteract modifier.",
+          "translation": "若你的下一个动作是施放一道为单个生物恢复生命值的法术，除了法术的正常效果外，你还可以尝试反制目标的恶心状态。以该法术的环级作为你的反制调整值。"
+        }
+      ]
     },
     "Sticky Wicket": {
       "name": "黏滞秘门 Sticky Wicket",
@@ -571,7 +665,7 @@
     },
     "Sleuth": {
       "name": "侦探 Sleuth",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.FlRUb8U13Crj3NaA]{灵敏嗅觉} 或 @UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（社群）、@UUID[Compendium.pf2e.familiar-abilities.fmsVItn94FeY5Q3X]{私家侦探}</p><hr><p>你的魔宠在搜寻信息与他人方面颇为出色。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.c0iMtCfd5ypLwfGs]{进阶侦探}</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.FlRUb8U13Crj3NaA]{灵敏嗅觉} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（社群）、@UUID[Compendium.pf2e.familiar-abilities.Item.fmsVItn94FeY5Q3X]{私家侦探}</p><hr><p>你的魔宠在搜寻信息与他人方面颇为出色。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.c0iMtCfd5ypLwfGs]{进阶侦探}</strong> 当你的魔宠对你的检定进行协助时，你可选择放弃其赐予之环境加值，转而以你的调整值与你魔宠对触发检定之调整值各掷一次该检定，取较高结果。此为幸运效果。</p>"
     },
     "Unified Perseverance": {
       "name": "协同坚持 Unified Perseverance",
@@ -627,7 +721,19 @@
     },
     "Propulsor": {
       "name": "推进器 Propulsor",
-      "description": "<p>你将魔法之线穿过推进与湍流之秘门。</p><p><strong>秘门特征</strong> 力场、水</p><p><strong>系链魔法</strong> 当你以「水」特征之法术攻击成功，或一名生物对此法术豁免失败时，你将目标向你所选方向推开 5 尺（若你的法术攻击大成功或该生物豁免大失败则为 10 尺）。此为强迫移动。当你施放一道力场法术时，你可移除你秘门之领域区域内某生物之倒地状态——犹如其使用了 @UUID[Compendium.sf2e.actions.OdIUybJ3ddfL7wzj]{站立} 动作。该「站立」动作不会引发反应。</p><p><strong>压倒性秘门</strong> 当你以「水」特征且造成钝击伤害之法术施法时，你可选择改造为力场伤害（替代钝击伤害）。当你以一道不需要豁免之力场法术对生物造成伤害时，他们须以你的法术 DC 进行 @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] 豁免。豁免失败的生物 @UUID[Compendium.sf2e.conditions.AJh5ex99aV6VTggg]{措手不及} 直至其下一回合结束；豁免大失败时被击 @UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}。</p>"
+      "description": "<p>你将魔法之线穿过推进与湍流之秘门。</p><p><strong>秘门特征</strong> 力场、水</p><p><strong>系链魔法</strong> 当你以「水」特征之法术攻击成功，或一名生物对此法术豁免失败时，你将目标向你所选方向推开 5 尺（若你的法术攻击大成功或该生物豁免大失败则为 10 尺）。此为强迫移动。当你施放一道力场法术时，你可移除你秘门之领域区域内某生物之倒地状态——犹如其使用了 @UUID[Compendium.sf2e.actions.OdIUybJ3ddfL7wzj]{站立} 动作。该「站立」动作不会引发反应。</p><p><strong>压倒性秘门</strong> 当你以「水」特征且造成钝击伤害之法术施法时，你可选择改造为力场伤害（替代钝击伤害）。当你以一道不需要豁免之力场法术对生物造成伤害时，他们须以你的法术 DC 进行 @Check[type:fortitude|dc:resolve(@actor.attributes.classOrSpellDC.value)] 豁免。豁免失败的生物 @UUID[Compendium.sf2e.conditions.AJh5ex99aV6VTggg]{措手不及} 直至其下一回合结束；豁免大失败时被击 @UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you successfully make a spell attack roll or a creature fails its save against a spell with the water trait, you push the target 5 feet in a direction of your choice (or 10 feet if your spell attack roll was a critical success or the creature's save was a critical failure). This is forced movement. When you cast a force spell, you can remove the prone condition from a creature within the area of your wicket's dominion, as if they had used the @UUID[Compendium.sf2e.actions.OdIUybJ3ddfL7wzj]{Stand} action. This Stand action does not provoke reactions.",
+          "translation": "当你施放具有水特征的法术时，若你的法术攻击检定成功，或生物的豁免失败，则将目标向你选择的方向推动5尺；若法术攻击检定大成功或该生物豁免大失败，则推动10尺。这是强制移动。你施放力场法术时，可以移除秘门领域内一个生物的倒地状态，如同它使用了@UUID[Compendium.sf2e.actions.OdIUybJ3ddfL7wzj]{站立}动作。此次站立不会触发反应。"
+        }
+      ]
     },
     "Magic Chalice (9th-Rank Essence Spell)": {
       "name": "魔法圣杯（9阶精质法术） Magic Chalice (9th-Rank Essence Spell)",
@@ -639,11 +745,11 @@
     },
     "Plant Shape+": {
       "name": "植物形态+ Plant Shape+",
-      "description": "<p>你能化身为植物生物。若你不具备「无羁形态」，你可每日一次施放 @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{植物形态} 或 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.qH18jW3EMywavprR]{植物变形}，升阶至与你最高环级德鲁伊法术位相同的环级。</p><p>若你具备 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.rgKYmYLZVA7KeMxL]{无羁层面变形} 或 @UUID[Compendium.pf2e.spells-srd.8RWfKConLYFZpQ9X]{无羁形态}，将 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.qH18jW3EMywavprR]{植物变形} 中所列形态加入你的 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.rgKYmYLZVA7KeMxL]{无羁层面变形} 列表，或将 @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{植物形态} 加入你的 @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{无羁形态} 列表；每当你以这两道法术中任一者变形为另一形态时，你获得对毒素之抗力 5。</p>"
+      "description": "<p>你能化身为植物生物。若你不具备「无羁形态」，你可每日一次施放 @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{植物形态} 或 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.qH18jW3EMywavprR]{植物变形}，升阶至与你最高环级德鲁伊法术位相同的环级。</p><p>若你具备 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.rgKYmYLZVA7KeMxL]{无羁层面变形} 或 @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{无羁形态}，将 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.qH18jW3EMywavprR]{植物变形} 中所列形态加入你的 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.rgKYmYLZVA7KeMxL]{无羁层面变形} 列表，或将 @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{植物形态} 加入你的 @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{无羁形态} 列表；每当你以这两道法术中任一者变形为另一形态时，你获得对毒素之抗力 5。</p>"
     },
     "Rowdy": {
       "name": "好斗者 Rowdy",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.mK3mAUWiRLZZYNdz]{回避伤害} 或 @UUID[Compendium.pf2e.familiar-abilities.FcQQLMAJMgOLjnSv]{抗力}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（运动）、@UUID[Compendium.pf2e.familiar-abilities.Le8UWr5BU8rV3iBf]{坚韧}</p><hr><p>你的魔宠就其体型而言尤为坚韧而强悍。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.fgQQr4wpjaYnVKFz]{进阶好斗者}</strong> 就你的魔宠能对其使用运动检定的生物而言，你的魔宠视为体型大一级，让其能对相应体型之生物使用运动战技。你可以多次选取此能力，每次将该生物用于运动战技之有效体型再大一级。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.mK3mAUWiRLZZYNdz]{回避伤害} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.FcQQLMAJMgOLjnSv]{抗力}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（运动）、@UUID[Compendium.pf2e.familiar-abilities.Item.Le8UWr5BU8rV3iBf]{坚韧}</p><hr><p>你的魔宠就其体型而言尤为坚韧而强悍。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.fgQQr4wpjaYnVKFz]{进阶好斗者}</strong> 就你的魔宠能对其使用运动检定的生物而言，你的魔宠视为体型大一级，让其能对相应体型之生物使用运动战技。你可以多次选取此能力，每次将该生物用于运动战技之有效体型再大一级。</p>"
     },
     "Companion Aspect": {
       "name": "伙伴层面 Companion Aspect",
@@ -675,7 +781,7 @@
     },
     "Assistant": {
       "name": "助手 Assistant",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.cT5octWchU4gjrhP]{心灵手巧}、@UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（一项需要工具的技能）、@UUID[Compendium.pf2e.familiar-abilities.uUrsZ4WvhjKjFjnt]{工具驮兽}</p><hr><p>你的魔宠擅于使用工具并协助你的工作。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.xiDjduyosXBVMhOv]{进阶助手}</strong> 你的魔宠可挥舞至多 1 负载（替代至多 L 负载）之工具。你的魔宠可以以其「技能训练」之所选技能使用本来要求受训熟练度的动作。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.cT5octWchU4gjrhP]{心灵手巧}、@UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（一项需要工具的技能）、@UUID[Compendium.pf2e.familiar-abilities.Item.uUrsZ4WvhjKjFjnt]{工具驮兽}</p><hr><p>你的魔宠擅于使用工具并协助你的工作。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.xiDjduyosXBVMhOv]{进阶助手}</strong> 你的魔宠可挥舞至多 1 负载（替代至多 L 负载）之工具。你的魔宠可以以其「技能训练」之所选技能使用本来要求受训熟练度的动作。</p>"
     },
     "Magic Tome (7th-Rank Essence Spell)": {
       "name": "魔法典籍（7阶精质法术） Magic Tome (7th-Rank Essence Spell)",
@@ -699,7 +805,7 @@
     },
     "Tenacious Magic": {
       "name": "顽强魔法 Tenacious Magic",
-      "description": "<p>你将额外的魔法能量汲取至自身，并以顽强之效准备增强你的下一道法术。每日一次，你可以使用 @UUID[Compendium.pf2e.feats-srd.ejOTX1ukDVNorpt2]{神话施法} 而无须消耗一点神话点。</p>"
+      "description": "<p>你将额外的魔法能量汲取至自身，并以顽强之效准备增强你的下一道法术。每日一次，你可以使用 @UUID[Compendium.pf2e.feats-srd.Item.ejOTX1ukDVNorpt2]{神话施法} 而无须消耗一点神话点。</p>"
     },
     "Aspect Sage": {
       "name": "层面贤者 Aspect Sage",
@@ -715,7 +821,19 @@
     },
     "Desolator": {
       "name": "毁灭者 Desolator",
-      "description": "<p>你将魔法之线穿过寒冷与黑暗之秘门。</p><p><strong>秘门特征</strong> 寒冷、黑暗</p><p><strong>系链魔法</strong> 当你以「寒冷」特征之法术作用于一名生物或区域时，你将该区域之光线水平降低一档（明亮光照变为昏暗光照、昏暗光照变为黑暗），直至你下一回合结束。该效果之区域与法术之区域相同；若以生物为目标，则为该目标所在的 @Template[type:burst|distance:10]。位于黑暗区域内之生物对寒冷伤害获得弱点，等同你等级一半。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.fA7lqi21ozmcX573]</p><p><strong>压倒性秘门</strong> 当你以「寒冷」特征之法术造成伤害时，你可选择改造为精魂伤害（替代寒冷伤害）。位于你秘门之领域内黑暗区域之生物对精魂伤害获得弱点，等同你等级一半。</p><p></p>"
+      "description": "<p>你将魔法之线穿过寒冷与黑暗之秘门。</p><p><strong>秘门特征</strong> 寒冷、黑暗</p><p><strong>系链魔法</strong> 当你以「寒冷」特征之法术作用于一名生物或区域时，你将该区域之光线水平降低一档（明亮光照变为昏暗光照、昏暗光照变为黑暗），直至你下一回合结束。该效果之区域与法术之区域相同；若以生物为目标，则为该目标所在的 @Template[type:burst|distance:10]。位于黑暗区域内之生物对寒冷伤害获得弱点，等同你等级一半。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.fA7lqi21ozmcX573]</p><p><strong>压倒性秘门</strong> 当你以「寒冷」特征之法术造成伤害时，你可选择改造为精魂伤害（替代寒冷伤害）。位于你秘门之领域内黑暗区域之生物对精魂伤害获得弱点，等同你等级一半。</p><p></p>",
+      "ruleTexts": [
+        {
+          "path": [
+            2,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you Cast a Spell with the cold trait that deals damage, you can choose to deal spirit damage instead of cold damage. Creatures in areas of darkness within your wicket's dominion gain a weakness to spirit damage equal to half your level.",
+          "translation": "当你施放具有寒冷特征且能造成伤害的法术时，可以选择将寒冷伤害改为精魂伤害。位于秘门领域内黑暗区域的生物获得等于你等级一半的精魂伤害弱点。"
+        }
+      ]
     },
     "Summon Construct Aspect": {
       "name": "召唤构装层面 Summon Construct Aspect",
@@ -751,15 +869,23 @@
     },
     "Fabricator": {
       "name": "造物者 Fabricator",
-      "description": "<p>你将魔法之线穿过塑造与感官神经之秘门。</p><p><strong>秘门特征</strong> 幻术、视觉</p><p><strong>系链魔法</strong> 当你于秘门之领域内创造幻象时，从你秘门之领域区域内选择一名特定生物。该生物在该区域内时，对识破你之幻术法术获得 -2 环境减值，或对基于视觉的察觉检定获得 +2 状态加值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.BXSnbI2cDxkCQY5h]{效果：造物者警备}</p><p><strong>压倒性秘门</strong> 当你以「幻术」特征之法术施法时，你可选择对本会因你之幻象承受心灵伤害的生物造成幻象适当类型之一半伤害。当你以「视觉」特征之法术作用于免疫生物时，你可将该效果转化至另一感官，绕过其对视觉的免疫。该生物必须至少有一项其他感官以绕过其免疫。</p><p></p>"
+      "description": "<p>你将魔法之线穿过塑造与感官神经之秘门。</p><p><strong>秘门特征</strong> 幻术、视觉</p><p><strong>系链魔法</strong> 当你于秘门之领域内创造幻象时，从你秘门之领域区域内选择一名特定生物。该生物在该区域内时，对识破你之幻术法术获得 -2 环境减值，或对基于视觉的察觉检定获得 +2 状态加值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.BXSnbI2cDxkCQY5h]{效果：造物者警备}</p><p><strong>压倒性秘门</strong> 当你以「幻术」特征之法术施法时，你可选择对本会因你之幻象承受心灵伤害的生物造成幻象适当类型之一半伤害。当你以「视觉」特征之法术作用于免疫生物时，你可将该效果转化至另一感官，绕过其对视觉的免疫。该生物必须至少有一项其他感官以绕过其免疫。</p><p></p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you create an illusion within your wicket's dominion, choose a specific creature within the area of your wicket's dominion. The creature takes a –2 circumstance bonus to disbelieve your illusion spells or a +2 status bonus to sight-based Perception checks while within the area. @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.BXSnbI2cDxkCQY5h]{Effect: Fabricator's Precautions}",
+          "translation": "当你在秘门领域内制造幻象时，选择领域内的一个生物。在领域内，该生物在识破你的幻术时获得–2环境加值，或在基于视觉的察觉检定上获得+2状态加值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.BXSnbI2cDxkCQY5h]{效果：造物者警备}"
+        }
+      ]
     },
     "Umbral Sculptor Dedication": {
       "name": "暗影雕塑师入门 Umbral Sculptor Dedication",
       "description": "<p>你灌注暗影精质之能力让你能在你的环境中找到暗影精质。你不能再使用具备「光亮」特征之能力；若某能力（例如职业特性或族裔专长）会自动赐予你光亮能力（例如「光亮术」），你便不会获得该能力。你获得昏暗视觉，若你已具备昏暗视觉则获得黑暗视觉。若你已具备黑暗视觉，则改为在完全黑暗中察觉检定获得 +1 状态加值。</p><p>你可持用你的影子作为武器。你可如同正常武器那般交互拔出你的暗影武器，并可如对武器般以同等代价与限制将武器符文蚀刻于你的影子。当你拔出暗影武器作为武器时，你选择一种你至少受训之简易或军用近战武器作为其形态。任何不能应用于该武器形态之性能符文，将于该影子尚未变成可应用形态前保持压制。你可随时解消你的暗影武器，让其精质回归并需你交互再次拔出。若除你以外的生物试图持用你的暗影武器，或你不再持用它达1轮，则其会自动消散。</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.wUnjDaQE7xplUb8Q]{暗影雕塑师}</p>"
-    },
-    "The Master’s Veil": {
-      "name": "大师之纱 The Master’s Veil",
-      "description": "<p>你与秘门之联系保护你免受类似性质之魔法。你对具有你秘门特征之效果的豁免获得 +1 状态加值。</p>"
     },
     "Dynamic Caustic Blast": {
       "name": "动态酸液喷溅 Dynamic Caustic Blast",
@@ -803,7 +929,7 @@
     },
     "Phoenix Tail Feather": {
       "name": "凤凰尾羽 Phoenix Tail Feather",
-      "description": "<p>这根巨大的羽毛在橙与蓝之间闪烁，触感明显温暖。在施放 @UUID[Compendium.pf2e.spells-srd.KEkPxx7Sm6Xf4W3s]{炽焰天降} 时添加此催化剂，可让盟友免去对你坠落造成伤害的豁免，转而每环获得 2 点临时生命值，持续至你下一回合结束。</p>"
+      "description": "<p>这根巨大的羽毛在橙与蓝之间闪烁，触感明显温暖。在施放 @UUID[Compendium.pf2e.spells-srd.Item.KEkPxx7Sm6Xf4W3s]{炽焰天降} 时添加此催化剂，可让盟友免去对你坠落造成伤害的豁免，转而每环获得 2 点临时生命值，持续至你下一回合结束。</p>"
     },
     "Warping": {
       "name": "扭曲 Warping",
@@ -851,11 +977,35 @@
     },
     "Effect: Terminus of Life": {
       "name": "效果：生命终焉 Effect: Terminus of Life",
-      "description": "<p><strong>周期 1</strong> 你于精质法术之治疗上每环获得 +2 环境加值。此仅适用于法术施放时之初始治疗。每次施放该法术，每名生物只从此治疗中获益一次（即便该法术多次治疗同一生物）。</p><p>此外，若你施放一道会增加你精质且不会治疗生物之法术，则由你选择你自身或该法术的一名目标每环获得 2 点临时生命值（精质法术为每环 4 点）。当使用治疗法术时，你可选择赐予临时生命值（替代额外治疗）以保留你的生命储池。</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.iMDOgGa3KbVm7oOh]{效果：生命终焉-临时生命}</p><p><strong>周期 2</strong> 同周期 1，但环境加值为 +3，临时生命值提升至每环 3 点（精质法术为每环 6 点）。</p><p><strong>周期 3</strong> 同周期 2，但环境加值为 +4，临时生命值提升至每环 4 点（精质法术为每环 8 点）。</p>"
+      "description": "<p><strong>周期 1</strong> 你于精质法术之治疗上每环获得 +2 环境加值。此仅适用于法术施放时之初始治疗。每次施放该法术，每名生物只从此治疗中获益一次（即便该法术多次治疗同一生物）。</p><p>此外，若你施放一道会增加你精质且不会治疗生物之法术，则由你选择你自身或该法术的一名目标每环获得 2 点临时生命值（精质法术为每环 4 点）。当使用治疗法术时，你可选择赐予临时生命值（替代额外治疗）以保留你的生命储池。</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.iMDOgGa3KbVm7oOh]{效果：生命终焉-临时生命}</p><p><strong>周期 2</strong> 同周期 1，但环境加值为 +3，临时生命值提升至每环 3 点（精质法术为每环 6 点）。</p><p><strong>周期 3</strong> 同周期 2，但环境加值为 +4，临时生命值提升至每环 4 点（精质法术为每环 8 点）。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If you Cast a Spell that would increase your essence and doesn't heal a creature, you or one of the spell's targets of your choice gains 2 temporary Hit Points per spell rank or 4 temporary Hit Points per spell rank for an essence spell. You can choose to grant the temporary Hit Points instead of additional healing when using a healing spell if you wish to conserve your life reservoir.",
+          "translation": "若你施放增加自身精质且不治疗生物的法术，你或你所选的一名法术目标每法术环级获得2点临时生命值。若为精质法术，则每环获得4点。施放治疗法术时，若想留存生命精质储池，你也可以选择给予临时生命值，以取代额外治疗。"
+        }
+      ]
     },
     "Erosior": {
       "name": "侵蚀者 Erosior",
-      "description": "<p>你将魔法之线穿过化学与矿物之操作之秘门。</p><p><strong>秘门特征</strong> 酸蚀、土</p><p><strong>系链魔法</strong> 当你以「土」特征之法术攻击掷骰成功，或一名生物对其豁免失败时，你于目标相邻方格创造困难地形。当你以「酸蚀」特征之法术攻击掷骰成功，或一名生物对其豁免失败时，你于目标所有相邻方格创造有害地形。该有害地形每次有生物穿过时造成 @Damage[@item.rank[acid]]{等同该法术环级之酸蚀伤害}。该困难地形与有害地形于你秘门之领域生效期间持续存在于同一区域。</p><p><strong>压倒性秘门</strong> 当你以「酸蚀」特征之法术造成伤害时，你可选择改造为钝击伤害（替代酸蚀伤害）。当你以「土」特征且需要豁免之法术施法时，目标在豁免失败时其速度承受 -5 尺状态减值 1 轮，大失败时承受 -10 尺状态减值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.54mC3SyjiHMKrioO]{效果：侵蚀者}</p>"
+      "description": "<p>你将魔法之线穿过化学与矿物之操作之秘门。</p><p><strong>秘门特征</strong> 酸蚀、土</p><p><strong>系链魔法</strong> 当你以「土」特征之法术攻击掷骰成功，或一名生物对其豁免失败时，你于目标相邻方格创造困难地形。当你以「酸蚀」特征之法术攻击掷骰成功，或一名生物对其豁免失败时，你于目标所有相邻方格创造有害地形。该有害地形每次有生物穿过时造成 @Damage[@item.rank[acid]]{等同该法术环级之酸蚀伤害}。该困难地形与有害地形于你秘门之领域生效期间持续存在于同一区域。</p><p><strong>压倒性秘门</strong> 当你以「酸蚀」特征之法术造成伤害时，你可选择改造为钝击伤害（替代酸蚀伤害）。当你以「土」特征且需要豁免之法术施法时，目标在豁免失败时其速度承受 -5 尺状态减值 1 轮，大失败时承受 -10 尺状态减值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.54mC3SyjiHMKrioO]{效果：侵蚀者}</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When you successfully make a spell attack roll or a creature fails its save against a spell with the earth trait, you create difficult terrain in squares adjacent to the target. When you successfully make a spell attack roll or a creature fails its save against a spell with the acid trait, you create hazardous terrain in all squares adjacent to the target. The hazardous terrain deals @Damage[@item.rank[acid]]{acid damage equal to the rank of the spell} that created it each time a creature passes through the area. The difficult terrain and hazardous terrain remain in the same area for as long as your wicket's dominion is in effect.",
+          "translation": "当你施放具有土特征的法术时，若你的法术攻击检定成功或生物的豁免失败，你在目标相邻的方格创造困难地形。若具有酸蚀特征的法术满足上述任一条件，你在目标相邻的所有方格创造危险地形。每当生物穿过这片危险地形，它便受到@Damage[@item.rank[acid]]{等于创造地形的法术环级的酸蚀伤害}。只要你的秘门领域仍在生效，困难地形和危险地形便留在原处。"
+        }
+      ]
     },
     "Howl of Winter (Moderate)": {
       "name": "凛冬之嚎（中等） Howl of Winter (Moderate)",
@@ -913,7 +1063,7 @@
     },
     "Blood Spells": {
       "name": "血法术 Blood Spells",
-      "description": "<p>研习鲜血者发现其力量超越魔法根源之常规概念。将 @UUID[Compendium.pf2e.spells-srd.VXUrO8TwRqBpNzdU]{流血诅咒}、@UUID[Compendium.pf2e.spells-srd.TaaMEYdZXQXF0Sks]{溢血深仇}、@UUID[Compendium.pf2e.spells-srd.fBoiPXmcIO50OFFR]{血液沸腾}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.Rhlm6BfbroWfLhSp]{血之泉}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.wAqvtJaxC5zpZyMa]{血友病}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.owt2TQbEz1AZyKfr]{可怖傀儡师}、@UUID[Compendium.pf2e.spells-srd.5zeSxzDxMSr0wgSF]{嗜血浓雾}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.mz2gp9EaIa5xSphZ]{虹吸细流} 与 @UUID[Compendium.sf2e.spells.fd31tAHSSGXyOxW6]{血族驱命} 加入你的法术列表。如此，你便可学习这些法术——即便它们通常不在你根源之法术列表中。</p>"
+      "description": "<p>研习鲜血者发现其力量超越魔法根源之常规概念。将 @UUID[Compendium.pf2e.spells-srd.Item.VXUrO8TwRqBpNzdU]{流血诅咒}、@UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]{溢血深仇}、@UUID[Compendium.pf2e.spells-srd.Item.fBoiPXmcIO50OFFR]{血液沸腾}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.Rhlm6BfbroWfLhSp]{血之泉}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.wAqvtJaxC5zpZyMa]{血友病}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.owt2TQbEz1AZyKfr]{可怖傀儡师}、@UUID[Compendium.pf2e.spells-srd.Item.5zeSxzDxMSr0wgSF]{嗜血浓雾}、@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.mz2gp9EaIa5xSphZ]{虹吸细流} 与 @UUID[Compendium.sf2e.spells.fd31tAHSSGXyOxW6]{血族驱命} 加入你的法术列表。如此，你便可学习这些法术——即便它们通常不在你根源之法术列表中。</p>"
     },
     "Adamantine Dragonbreath Morningstar": {
       "name": "精金龙息钉头锤 Adamantine Dragonbreath Morningstar",
@@ -937,7 +1087,7 @@
     },
     "Sanguine Sculpting": {
       "name": "鲜血雕塑 Sanguine Sculpting",
-      "description": "<p>你向法术之魔法框架注入少量鲜血以灌注可塑威能。你使用一个单一动作的塑法。当你施放该法术时，你的生命值减少等同于你以该塑法所修饰之法术的环级。此非伤害，因此不能被减少、抵抗或以任何其他方式减弱，否则法术失败。</p><hr /><p><strong>特殊</strong> 若你具备 @UUID[Compendium.pf2e.feats-srd.HASFgAZ7spYleeaq]{血术师入门}，你可改为消耗等同该法术环级的血法生命值。</p>"
+      "description": "<p>你向法术之魔法框架注入少量鲜血以灌注可塑威能。你使用一个单一动作的塑法。当你施放该法术时，你的生命值减少等同于你以该塑法所修饰之法术的环级。此非伤害，因此不能被减少、抵抗或以任何其他方式减弱，否则法术失败。</p><hr /><p><strong>特殊</strong> 若你具备 @UUID[Compendium.pf2e.feats-srd.Item.HASFgAZ7spYleeaq]{血术师入门}，你可改为消耗等同该法术环级的血法生命值。</p>"
     },
     "Diabolic Dragonbreath Spiked Chain": {
       "name": "地狱龙息刺链 Diabolic Dragonbreath Spiked Chain",
@@ -945,7 +1095,19 @@
     },
     "Savior": {
       "name": "救主 Savior",
-      "description": "<p>你将魔法之线穿过华美与生命之秘门。</p><p><strong>秘门特征</strong> 治疗、命能</p><p><strong>系链魔法</strong> 当你秘门之领域区域内的生物因你的法术恢复至满生命值时，其于 1 轮内对攻击掷骰获得 +1 状态加值，对伤害掷骰获得 +2 状态加值。此为情绪与心灵效果。该生物随后 1 分钟内对此效果免疫。</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.h9V3P2bxgAdhMqGA]{效果：救主恩典}</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.ZpRDuMJLaverCMMM]{效果：救主恩典免疫}</p><p><strong>压倒性秘门</strong> 当你以一道具备「治疗」与「命能」特征之法术作用于不死生物时，纵使该法术也具备「命能」特征且不死生物本应免疫治疗效果，你也可正常治疗该生物。当你为某生物移除濒死状态时，你于 1 轮内对心灵效果获得 +2 状态加值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.4mOzpWqesb5d230W]{效果：救主宁静}</p>"
+      "description": "<p>你将魔法之线穿过华美与生命之秘门。</p><p><strong>秘门特征</strong> 治疗、命能</p><p><strong>系链魔法</strong> 当你秘门之领域区域内的生物因你的法术恢复至满生命值时，其于 1 轮内对攻击掷骰获得 +1 状态加值，对伤害掷骰获得 +2 状态加值。此为情绪与心灵效果。该生物随后 1 分钟内对此效果免疫。</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.h9V3P2bxgAdhMqGA]{效果：救主恩典}</p><p>@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.ZpRDuMJLaverCMMM]{效果：救主恩典免疫}</p><p><strong>压倒性秘门</strong> 当你以一道具备「治疗」与「命能」特征之法术作用于不死生物时，纵使该法术也具备「命能」特征且不死生物本应免疫治疗效果，你也可正常治疗该生物。当你为某生物移除濒死状态时，你于 1 轮内对心灵效果获得 +2 状态加值。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.4mOzpWqesb5d230W]{效果：救主宁静}</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "When a creature within the area of your wicket's dominion is restored to full Hit Points from one of your spells, it gains a +1 status bonus to attack rolls and a +2 status bonus to damage rolls for 1 round. This is an emotion and mental effect. The creature is then immune to this effect for 1 minute. @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.h9V3P2bxgAdhMqGA]{Effect: Savior's Grace} @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.ZpRDuMJLaverCMMM]{Effect: Savior's Grace Immunity}",
+          "translation": "当你的法术使秘门领域内的生物恢复至满生命值时，该生物在攻击检定上获得+1状态加值，伤害掷骰上获得+2状态加值，持续1轮。这是情绪和心灵效果。随后，该生物在1分钟内对此效果免疫。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.h9V3P2bxgAdhMqGA]{效果：救主恩典} @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.Item.ZpRDuMJLaverCMMM]{效果：救主恩典免疫}"
+        }
+      ]
     },
     "Duplicitous Forms": {
       "name": "双重形态 Duplicitous Forms",
@@ -961,7 +1123,7 @@
     },
     "Essence Rebirth": {
       "name": "精质重生 Essence Rebirth",
-      "description": "<p>从 3 级起，你可通过施放抽取戏法重启精质循环。如此一来，精质施法者便可在遭遇全程持续施法——循环穿过若干环级法术与一道抽取戏法。</p><details class=\"team-plus-statblock\" style=\"padding:0.5rem\"><summary>例：游玩示例</summary><hr><p>例如：一名 17 级、精质抽取为 7、最大精质池为 9 的术士目前持有 7 精质。他们可施放一道 7环精质法术，例如 7环 @UUID[Compendium.sf2e.spells.o6YCGx4lycsYpww4]{加速术} 以为团队开局即取得强大益处，并将精质提升至 8。下回合可施放一道 8环精质法术，例如 @UUID[Compendium.pf2e.spells-srd.Oj1PJBMQD9vuwCv7]{迷障术} 把令人讨厌的敌人困于谜题之中，将精质提升至 9。第三回合可施放一道 9环精质法术，例如 @UUID[Compendium.sf2e.spells.10VcmSYNBrvBphu1]{大屠杀} 抹杀困于难局之敌的盟友。至此他们已完成精质循环，因此回到 0 精质，并可使用一道抽取戏法（例如 @UUID[Compendium.sf2e.spells.kBhaPuzLUSwS6vVf]{电弧击}）将精质重新抽至 7，开始第二个循环。</p></details>"
+      "description": "<p>从 3 级起，你可通过施放抽取戏法重启精质循环。如此一来，精质施法者便可在遭遇全程持续施法——循环穿过若干环级法术与一道抽取戏法。</p><details class=\"team-plus-statblock\" style=\"padding:0.5rem\"><summary>例：游玩示例</summary><hr><p>例如：一名 17 级、精质抽取为 7、最大精质池为 9 的术士目前持有 7 精质。他们可施放一道 7环精质法术，例如 7环 @UUID[Compendium.sf2e.spells.o6YCGx4lycsYpww4]{加速术} 以为团队开局即取得强大益处，并将精质提升至 8。下回合可施放一道 8环精质法术，例如 @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]{迷障术} 把令人讨厌的敌人困于谜题之中，将精质提升至 9。第三回合可施放一道 9环精质法术，例如 @UUID[Compendium.sf2e.spells.10VcmSYNBrvBphu1]{大屠杀} 抹杀困于难局之敌的盟友。至此他们已完成精质循环，因此回到 0 精质，并可使用一道抽取戏法（例如 @UUID[Compendium.sf2e.spells.kBhaPuzLUSwS6vVf]{电弧击}）将精质重新抽至 7，开始第二个循环。</p></details>"
     },
     "Share Eldritch Energy": {
       "name": "共享诡奇能量 Share Eldritch Energy",
@@ -977,7 +1139,19 @@
     },
     "Verdor": {
       "name": "苍翠者 Verdor",
-      "description": "<p>你将魔法之线穿过青翠生命与植被之秘门。</p><p><strong>秘门特征</strong> 植物、木</p><p><strong>系链魔法</strong> 在 30 尺内选择 4 格连续 @Template[distance:5|type:square]{方格}。你创造一小片植物与木的生长，提供次等掩蔽，持续至你秘门之领域不再生效为止。若你以此效果选择同一方格多次，它们改为提供标准掩蔽。</p><p><strong>压倒性秘门</strong> 当你施放一道具有「植物」或「木」特征且需要豁免之法术时，目标在大失败时 1 轮内 @UUID[Compendium.sf2e.conditions.eIcWbB5o3pP6OIMe]{禁足}。此效果之逃脱DC 为你的法术 DC。</p>"
+      "description": "<p>你将魔法之线穿过青翠生命与植被之秘门。</p><p><strong>秘门特征</strong> 植物、木</p><p><strong>系链魔法</strong> 在 30 尺内选择 4 格连续 @Template[distance:5|type:square]{方格}。你创造一小片植物与木的生长，提供次等掩蔽，持续至你秘门之领域不再生效为止。若你以此效果选择同一方格多次，它们改为提供标准掩蔽。</p><p><strong>压倒性秘门</strong> 当你施放一道具有「植物」或「木」特征且需要豁免之法术时，目标在大失败时 1 轮内 @UUID[Compendium.sf2e.conditions.eIcWbB5o3pP6OIMe]{禁足}。此效果之逃脱DC 为你的法术 DC。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Choose 4 contiguous @Template[distance:5|type:square]{squares} within 30 feet. You create a small growth of plants and wood that provide lesser cover that lasts for as long as your wicket's dominion remains in effect. If you choose the same square more than once with this effect, they provide standard cover instead of lesser cover.",
+          "translation": "在30尺内选择4个相连的@Template[distance:5|type:square]{方格}。你使少量草木长出并提供次等掩蔽，持续至秘门领域结束。若你以此效果多次选择同一方格，其中的草木改为提供标准掩蔽。"
+        }
+      ]
     },
     "Winter's Cold Embrace": {
       "name": "冬之寒拥 Winter's Cold Embrace",
@@ -1001,7 +1175,7 @@
     },
     "Carrier": {
       "name": "搬运者 Carrier",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Ms8EVO2mNbr4Zp1i]{递送物品} 或 @UUID[Compendium.pf2e.familiar-abilities.9PsptrEoCC4QdM23]{贴身仆宠}、@UUID[Compendium.pf2e.familiar-abilities.BXssJhTJjKrfojwG]{快速移动}、@UUID[Compendium.pf2e.familiar-abilities.cT5octWchU4gjrhP]{心灵手巧}</p><hr /><p>你的魔宠擅长物品传递。</p><p><strong>进阶搬运者</strong> 你的魔宠可以以「交互」处置至多 1 负载之物品。它可使用一个额外动作：在使用「递送物品」时于递送物品前移动，或在使用「贴身仆宠」时多取出一件物品。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.Ms8EVO2mNbr4Zp1i]{递送物品} 或 @UUID[Compendium.pf2e.familiar-abilities.Item.9PsptrEoCC4QdM23]{贴身仆宠}、@UUID[Compendium.pf2e.familiar-abilities.Item.BXssJhTJjKrfojwG]{快速移动}、@UUID[Compendium.pf2e.familiar-abilities.Item.cT5octWchU4gjrhP]{心灵手巧}</p><hr /><p>你的魔宠擅长物品传递。</p><p><strong>进阶搬运者</strong> 你的魔宠可以以「交互」处置至多 1 负载之物品。它可使用一个额外动作：在使用「递送物品」时于递送物品前移动，或在使用「贴身仆宠」时多取出一件物品。</p>"
     },
     "Reactive Aspect Transformation": {
       "name": "反应层面变形 Reactive Aspect Transformation",
@@ -1112,7 +1286,7 @@
     },
     "Skulker": {
       "name": "潜伏者 Skulker",
-      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.jevzf9JbJJibpqaI]{技能训练}（威吓）、@UUID[Compendium.pf2e.familiar-abilities.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.aEKA3YWekLhEhuV8]{展现威胁}</p><hr><p>你的魔宠令人胆寒，并助你扰乱敌人。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.zl1Z5XoLqwjpNWoI]{进阶潜伏者}</strong> 若你的魔宠对你试图挫败士气之生物处于藏匿，或它对其处于藏匿之生物使用挫败士气，则它可作为该动作的一部分移动或以其他方式现身，从而赐予该检定 +2 环境加值。你的魔宠必须位于目标生物 30 尺内且能够行动。</p>"
+      "description": "<p><strong>所需能力数</strong> 2</p><p><strong>授予能力</strong> @UUID[Compendium.pf2e.familiar-abilities.Item.jevzf9JbJJibpqaI]{技能训练}（威吓）、@UUID[Compendium.pf2e.familiar-abilities.Item.zyMRLQnFCQVpltiR]{说话}、@UUID[Compendium.pf2e.familiar-abilities.Item.aEKA3YWekLhEhuV8]{展现威胁}</p><hr><p>你的魔宠令人胆寒，并助你扰乱敌人。</p><p><strong>@UUID[Compendium.pf2e-team-plus-magic.sf2e-items.zl1Z5XoLqwjpNWoI]{进阶潜伏者}</strong> 若你的魔宠对你试图挫败士气之生物处于藏匿，或它对其处于藏匿之生物使用挫败士气，则它可作为该动作的一部分移动或以其他方式现身，从而赐予该检定 +2 环境加值。你的魔宠必须位于目标生物 30 尺内且能够行动。</p>"
     },
     "Summon Undead Aspect": {
       "name": "召唤不死层面 Summon Undead Aspect",
@@ -1192,7 +1366,19 @@
     },
     "Scissored Assault": {
       "name": "剪式突袭 Scissored Assault",
-      "description": "<p><strong>需求</strong> 你的神秘链结生效。</p><hr /><p>你与你的神秘搭档之协作已臻化境，让你能将魔法无缝融入其攻击之中。若你的下一动作是施放一道需要法术攻击掷骰的法术，你可改为将该法术灌注入你搭档之武器或无武装攻击中（替代常规效果）。你搭档下次进行的打击便决定打击与法术之效果，所有伤害合并以计算抗力。该打击获得该法术之全部特征。打击进行时你的神秘链结仍须生效，且打击必须于你下一回合开始前进行，否则法术消散无效。</p>"
+      "description": "<p><strong>需求</strong> 你的神秘链结生效。</p><hr /><p>你与你的神秘搭档之协作已臻化境，让你能将魔法无缝融入其攻击之中。若你的下一动作是施放一道需要法术攻击掷骰的法术，你可改为将该法术灌注入你搭档之武器或无武装攻击中（替代常规效果）。你搭档下次进行的打击便决定打击与法术之效果，所有伤害合并以计算抗力。该打击获得该法术之全部特征。打击进行时你的神秘链结仍须生效，且打击必须于你下一回合开始前进行，否则法术消散无效。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Your ability to work together with your mystic duo is honed and perfected, allowing you to seamlessly combine your magic with their attacks. If your next action is to Cast a Spell that requires a spell attack roll, you instead imbue your mystic duo's weapon or unarmed attack with the spell instead of the normal effects. The next Strike your mystic duo makes determines the effects of both the Strike and the spell, combining all damage for the purposes of calculating resistances. The Strike gains all the traits of the spell. Your mystic link must still be active when the Strike is made and the Strike must be made before the beginning of your next turn or the spell fizzles with no effect.",
+          "translation": "你与神秘搭档配合娴熟，能将你的魔法融入搭档的攻击。若你的下一个动作是施放需要法术攻击检定的法术，你将该法术灌注到神秘搭档的武器或徒手攻击中，取代法术的正常效果。神秘搭档的下一次打击同时决定该打击与法术的效果，计算抗力时将所有伤害合并。该打击获得法术的所有特征。打击发生时，你的神秘链结必须仍在生效，且该打击必须在你的下个回合开始前发生，否则法术消散，毫无效果。"
+        }
+      ]
     },
     "Mystic Duo Dedication": {
       "name": "神秘搭档入门 Mystic Duo Dedication",
@@ -1204,7 +1390,19 @@
     },
     "Scepter of Energy Ablation": {
       "name": "能量消蚀权杖 Scepter of Energy Ablation",
-      "description": "<p>此类权杖通常以重铁制成，并具备类似某些剑之大型护手。</p><div class=\"team-plus-statblock\"><p><strong>启动——能量消融</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr><p>若你的下一动作是施放一道造成至少一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）之法术，你于自己的下一回合结束前对该法术可造成的某种能量类型获得等同该法术环级的抗力。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.m8c2qvWRzj1FDY6c]{效果：能量消融}</p></div><div class=\"team-plus-statblock\"><p><strong>启动——能量摒弃</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr><p>你为 30 尺内的所有盟友赐予对你所选某种能量伤害类型的抗力，等同你所消耗法术位之环级两倍，持续轮数等同于所消耗法术位之环级。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.oo9MDcLeNtHCccRq]{效果：能量摒弃}</p></div>"
+      "description": "<p>此类权杖通常以重铁制成，并具备类似某些剑之大型护手。</p><div class=\"team-plus-statblock\"><p><strong>启动——能量消融</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr><p>若你的下一动作是施放一道造成至少一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）之法术，你于自己的下一回合结束前对该法术可造成的某种能量类型获得等同该法术环级的抗力。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.m8c2qvWRzj1FDY6c]{效果：能量消融}</p></div><div class=\"team-plus-statblock\"><p><strong>启动——能量摒弃</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr><p>你为 30 尺内的所有盟友赐予对你所选某种能量伤害类型的抗力，等同你所消耗法术位之环级两倍，持续轮数等同于所消耗法术位之环级。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.oo9MDcLeNtHCccRq]{效果：能量摒弃}</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If your next action is to Cast a Spell that deals at least one type of energy damage (acid, cold, electricity, fire, force, sonic, vitality, or void), you gain resistance to one energy type the spell could deal equal to the spell's rank until the end of your next turn. @UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.m8c2qvWRzj1FDY6c]{Effect: Energy Ablation}",
+          "translation": "若你的下一个动作是施放至少能造成一种能量伤害（酸蚀、寒冷、电击、火焰、力场、音波、命能或虚能）的法术，你选择一种该法术能造成的能量伤害类型，并获得等于法术环级的相应抗力，持续至你的下个回合结束。@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.m8c2qvWRzj1FDY6c]{效果：能量消融}"
+        }
+      ]
     },
     "Animal Shift": {
       "name": "动物变形 Animal Shift",
@@ -1280,7 +1478,7 @@
     },
     "Rumbustious Robes": {
       "name": "喧嚷长袍 Rumbustious Robes",
-      "description": "<p>结合两种法师之间历久弥新的传统——这件飘逸长袍布满表征其内里之混乱的符号。符文与符号如水面油层般在表面流动。长袍宽大的褶皱始终在动，仅在长袍之魔法被启动后片刻平息。长袍内含巨大口袋，可从其中取出混乱与各种实用物品。长袍口袋通向一处异维空间，可容纳总负载 2 之物品（每件不超过 1 负载）。这些物品不计入你的负载上限。</p><div class=\"team-plus-statblock\"><p><strong>启动——求即得</strong> <span class=\"action-glyph\">2</span>（专注、操作）</p><p><strong>频率</strong> 每小时一次</p><hr><p>你伸入口袋寻找某具体之 1 负载或更小物品，尝试以 @Check[dc:5|type:flat] 从未知空间召唤之。若成功，你作为此行动之一部分从长袍中取出该物品。该物品须为冒险装备（来自《玩家核心规则书 1》第 291 页之表格或其他冒险装备来源），不能是武器、护甲、炼金物品、魔法物品或其他财宝。其须为常见、等级不超过 8 级且负载为 1 或更小。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——口袋之乱</strong> <span class=\"action-glyph\">2</span>（专注、操作）</p><p><strong>频率</strong> 每 10 分钟一次</p><hr><p>你伸入口袋取出一张编号羊皮纸、石块或其他与长袍相符的象征物，其立即化为纯粹之混乱。在 60 尺内选择一个目标，然后掷一颗 1d20 依下表确定效果。任何所需之法术 DC 为 34，所需之法术攻击掷骰加值为+26。若长袍对你施法，你不获得豁免或其他防御。</p></div><details><summary style=\"text-align:center;padding:0.5rem\"><strong>口袋之乱表</strong></summary><table><tbody><tr><td style=\"text-align:center;background-color:#590c0b;padding:0 1rem\" data-colwidth=\"369\"><p><strong>[[/r d20]]</strong></p></td><td style=\"background-color:#590c0b;color:white\"><p><strong>效果</strong></p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>1</p></td><td><p>混乱搅动你的胃。你 @UUID[Compendium.sf2e.conditions.fesd1n5eVhpCSS18]{恶心1级} 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>2</p></td><td><p>你与目标互换位置。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>3</p></td><td><p>你施放一道 6环 @UUID[Compendium.sf2e.spells.TDNlDWbYb58Y55Da]{闪电链}。（@Check[type:reflex|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>4</p></td><td><p>[[/r 1d12]] 只老鼠从你袖中出现，听你指挥 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>5</p></td><td><p>掷 [[/r 1d4]]，结果为 1 时你成为目标。目标受 4环 @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{困惑术} 影响。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>6</p></td><td><p>目标鞋中有石子。其 @UUID[Compendium.sf2e.conditions.i3OJZU2nk64Df3xm]{笨拙1级} 直至以一个操作动作除去石子。若其未穿鞋则无效果。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>7</p></td><td><p>你与目标皆被击倒，处于 @UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>8</p></td><td><p>你变为巨龙，如同 @UUID[Compendium.sf2e.spells.5c692cCcTDXjSEzk]{巨龙形态} 法术，但持续 [[/r 1d8]] 轮。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>9</p></td><td><p>立即降下 1英寸雪，随后飘雪 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>10</p></td><td><p>未来 10 分钟内，所有人都能听到一股未知力量在解说你的动作。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>11</p></td><td><p>目标受 5环 @UUID[Compendium.pf2e.spells-srd.OAt2ZEns1gIOCgrn]{通感超载} 影响。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>12</p></td><td><p>你恢复 @Damage[(2 * @actor.level)[healing]] 等同你等级两倍之生命值。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>13</p></td><td><p>长袍开始大声尖啸。其作用如 @UUID[Compendium.pf2e.spells-srd.I7oklLZy4aTHIdc3]{困惑嚎叫} 法术且也作用于你，但你的结果自动为成功。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>14</p></td><td><p>你施放两道 5环 @UUID[Compendium.sf2e.spells.Y3G6Y6EDgCY0s3fq]{水流爆发}，其线形向相反方向。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>15</p></td><td><p>你于 @Template[type:emanation|distance:5] 内抛沙。区域内之生物须以 @Check[type:reflex|dc:34] 豁免成功，否则 @UUID[Compendium.sf2e.conditions.XgEqL1kFApUbl5Z2]{目盲} 1 轮。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>16</p></td><td><p>你对目标施放一道 6环 @UUID[Compendium.pf2e.spells-srd.2hMy9ROM2dOZB8Jq]{木化咒}。（@Check[type:fortitude|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>17</p></td><td><p>长袍似乎在 @Template[type:emanation|distance:20] 内涌动展开，赐予该区域内所有人 @UUID[Compendium.sf2e.conditions.DmAIPqOBomZ7H95W]{隐蔽}。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>18</p></td><td><p>你立即获得对目标 @UUID[Compendium.sf2e.actions.1OagaWtBpVXExToo]{回忆知识} 大成功之结果。@Check[type:flat|dc:7] 失败时，对方亦获得对你之同样结果。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>19</p></td><td><p>长袍布料化为厚熊毛 1 小时。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>20</p></td><td><p>掷两次，依顺序应用结果。忽略任何后续之 20 点。</p></td></tr></tbody></table></details>"
+      "description": "<p>结合两种法师之间历久弥新的传统——这件飘逸长袍布满表征其内里之混乱的符号。符文与符号如水面油层般在表面流动。长袍宽大的褶皱始终在动，仅在长袍之魔法被启动后片刻平息。长袍内含巨大口袋，可从其中取出混乱与各种实用物品。长袍口袋通向一处异维空间，可容纳总负载 2 之物品（每件不超过 1 负载）。这些物品不计入你的负载上限。</p><div class=\"team-plus-statblock\"><p><strong>启动——求即得</strong> <span class=\"action-glyph\">2</span>（专注、操作）</p><p><strong>频率</strong> 每小时一次</p><hr><p>你伸入口袋寻找某具体之 1 负载或更小物品，尝试以 @Check[dc:5|type:flat] 从未知空间召唤之。若成功，你作为此行动之一部分从长袍中取出该物品。该物品须为冒险装备（来自《玩家核心规则书 1》第 291 页之表格或其他冒险装备来源），不能是武器、护甲、炼金物品、魔法物品或其他财宝。其须为常见、等级不超过 8 级且负载为 1 或更小。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——口袋之乱</strong> <span class=\"action-glyph\">2</span>（专注、操作）</p><p><strong>频率</strong> 每 10 分钟一次</p><hr><p>你伸入口袋取出一张编号羊皮纸、石块或其他与长袍相符的象征物，其立即化为纯粹之混乱。在 60 尺内选择一个目标，然后掷一颗 1d20 依下表确定效果。任何所需之法术 DC 为 34，所需之法术攻击掷骰加值为+26。若长袍对你施法，你不获得豁免或其他防御。</p></div><details><summary style=\"text-align:center;padding:0.5rem\"><strong>口袋之乱表</strong></summary><table><tbody><tr><td style=\"text-align:center;background-color:#590c0b;padding:0 1rem\" data-colwidth=\"369\"><p><strong>[[/r d20]]</strong></p></td><td style=\"background-color:#590c0b;color:white\"><p><strong>效果</strong></p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>1</p></td><td><p>混乱搅动你的胃。你 @UUID[Compendium.sf2e.conditions.fesd1n5eVhpCSS18]{恶心1级} 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>2</p></td><td><p>你与目标互换位置。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>3</p></td><td><p>你施放一道 6环 @UUID[Compendium.sf2e.spells.TDNlDWbYb58Y55Da]{闪电链}。（@Check[type:reflex|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>4</p></td><td><p>[[/r 1d12]] 只老鼠从你袖中出现，听你指挥 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>5</p></td><td><p>掷 [[/r 1d4]]，结果为 1 时你成为目标。目标受 4环 @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{困惑术} 影响。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>6</p></td><td><p>目标鞋中有石子。其 @UUID[Compendium.sf2e.conditions.i3OJZU2nk64Df3xm]{笨拙1级} 直至以一个操作动作除去石子。若其未穿鞋则无效果。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>7</p></td><td><p>你与目标皆被击倒，处于 @UUID[Compendium.sf2e.conditions.j91X7x0XSomq8d60]{倒地}。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>8</p></td><td><p>你变为巨龙，如同 @UUID[Compendium.sf2e.spells.5c692cCcTDXjSEzk]{巨龙形态} 法术，但持续 [[/r 1d8]] 轮。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>9</p></td><td><p>立即降下 1英寸雪，随后飘雪 1 分钟。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>10</p></td><td><p>未来 10 分钟内，所有人都能听到一股未知力量在解说你的动作。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>11</p></td><td><p>目标受 5环 @UUID[Compendium.pf2e.spells-srd.Item.OAt2ZEns1gIOCgrn]{通感超载} 影响。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>12</p></td><td><p>你恢复 @Damage[(2 * @actor.level)[healing]] 等同你等级两倍之生命值。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>13</p></td><td><p>长袍开始大声尖啸。其作用如 @UUID[Compendium.pf2e.spells-srd.Item.I7oklLZy4aTHIdc3]{困惑嚎叫} 法术且也作用于你，但你的结果自动为成功。（@Check[type:will|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>14</p></td><td><p>你施放两道 5环 @UUID[Compendium.sf2e.spells.Y3G6Y6EDgCY0s3fq]{水流爆发}，其线形向相反方向。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>15</p></td><td><p>你于 @Template[type:emanation|distance:5] 内抛沙。区域内之生物须以 @Check[type:reflex|dc:34] 豁免成功，否则 @UUID[Compendium.sf2e.conditions.XgEqL1kFApUbl5Z2]{目盲} 1 轮。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>16</p></td><td><p>你对目标施放一道 6环 @UUID[Compendium.pf2e.spells-srd.Item.2hMy9ROM2dOZB8Jq]{木化咒}。（@Check[type:fortitude|dc:34]）</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>17</p></td><td><p>长袍似乎在 @Template[type:emanation|distance:20] 内涌动展开，赐予该区域内所有人 @UUID[Compendium.sf2e.conditions.DmAIPqOBomZ7H95W]{隐蔽}。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>18</p></td><td><p>你立即获得对目标 @UUID[Compendium.sf2e.actions.1OagaWtBpVXExToo]{回忆知识} 大成功之结果。@Check[type:flat|dc:7] 失败时，对方亦获得对你之同样结果。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>19</p></td><td><p>长袍布料化为厚熊毛 1 小时。</p></td></tr><tr><td style=\"text-align:center\" data-colwidth=\"369\"><p>20</p></td><td><p>掷两次，依顺序应用结果。忽略任何后续之 20 点。</p></td></tr></tbody></table></details>"
     },
     "Advanced Carrier": {
       "name": "进阶搬运者 Advanced Carrier",
@@ -1336,7 +1534,7 @@
     },
     "Life Essence Reservoir": {
       "name": "生命精质储池 Life Essence Reservoir",
-      "description": "<p>当你施放治疗法术时，你便编织生命精质。你具有一个生命精质储池，等同于你已准备或法术库中最高环级治疗法术的环级乘以12。每次你以精质法术治疗一名生物时，将储池减少同等量。你不能以精质法术为生物恢复超过你储池所剩生命值之生命值。每次再聚能时，你也会恢复等同你的最高环治疗法术的环级乘以4 的储池量。</p><p>与正常治疗不同，你始终可以选择以低于你法术所赐之治疗量进行治疗，以保留你的生命精质；因此，你始终可选择将某些生物排除于治疗之外（包括会出现在你精质治疗法术区域中的敌人）。以生命值治疗作为在两名盟友间转移生命值之方式之法术（例如「灵魂链接」），只要其转移之生命值与你或某永久盟友（非召唤生物等）失去之生命值相等，则不消耗你的生命精质储池；超过损失量之治疗则取自储池。</p><p>若你想治疗更多，你可选择接受「治疗者」或「大治疗者」调整。该决定于角色创建时作出且为永久。若你选择「治疗者」调整，你于每个精质法术环级少 1 道法术（依你职业准备或习得之类型）。作为交换，你从治疗术、伤害术或安抚术中选择一道在你法术列表上的法术，并可将所选法术以任意环级施放。此外，你的储池大小提升至最高环治疗法术的环级乘以18，且每次再聚能可恢复最高环治疗法术的环级乘以6。「大治疗者」交换将上述代价与益处翻倍：每个精质法术环级少 2 道法术，但获得「治疗者」交换之益处，储池大小提升至最高环治疗法术的环级乘以24，每次再聚能可恢复最高环治疗法术的环级乘以8。</p><p><strong>特殊</strong> 若你具有 @UUID[Compendium.pf2e.classfeatures.gblTFUOgolqFS9v4]{神力源泉}（伤害术或治疗术）职业特性，你便获得「大治疗者」之益处而无须放弃你的法术位。若你具备 @UUID[Compendium.pf2e.feats-srd.yyt2I2lGbRndXjbc]{选择导能} 职业专长，且你选择不在你的区域伤害术或治疗术法术区域中排除任何生物，则你可选择一名本会被你区域伤害术或治疗术治疗之生物。如此做时，该生物如常受到治疗，且不会减少你的生命精质储池总量（其他被治疗之生物仍如常减少你的储池）。该生物随后 1 日内对此效果暂时免疫。若你具有 @UUID[Compendium.pf2e.feats-srd.0PcVi7eav6PMLOPl]{滋养导流}，你可在每日准备时选择获得它授予的法术，并获得这些法术在你可施放的各个环级的版本（替代「大治疗者」之益处）。</p>",
+      "description": "<p>当你施放治疗法术时，你便编织生命精质。你具有一个生命精质储池，等同于你已准备或法术库中最高环级治疗法术的环级乘以12。每次你以精质法术治疗一名生物时，将储池减少同等量。你不能以精质法术为生物恢复超过你储池所剩生命值之生命值。每次再聚能时，你也会恢复等同你的最高环治疗法术的环级乘以4 的储池量。</p><p>与正常治疗不同，你始终可以选择以低于你法术所赐之治疗量进行治疗，以保留你的生命精质；因此，你始终可选择将某些生物排除于治疗之外（包括会出现在你精质治疗法术区域中的敌人）。以生命值治疗作为在两名盟友间转移生命值之方式之法术（例如「灵魂链接」），只要其转移之生命值与你或某永久盟友（非召唤生物等）失去之生命值相等，则不消耗你的生命精质储池；超过损失量之治疗则取自储池。</p><p>若你想治疗更多，你可选择接受「治疗者」或「大治疗者」调整。该决定于角色创建时作出且为永久。若你选择「治疗者」调整，你于每个精质法术环级少 1 道法术（依你职业准备或习得之类型）。作为交换，你从治疗术、伤害术或安抚术中选择一道在你法术列表上的法术，并可将所选法术以任意环级施放。此外，你的储池大小提升至最高环治疗法术的环级乘以18，且每次再聚能可恢复最高环治疗法术的环级乘以6。「大治疗者」交换将上述代价与益处翻倍：每个精质法术环级少 2 道法术，但获得「治疗者」交换之益处，储池大小提升至最高环治疗法术的环级乘以24，每次再聚能可恢复最高环治疗法术的环级乘以8。</p><p><strong>特殊</strong> 若你具有 @UUID[Compendium.pf2e.classfeatures.Item.gblTFUOgolqFS9v4]{神力源泉}（伤害术或治疗术）职业特性，你便获得「大治疗者」之益处而无须放弃你的法术位。若你具备 @UUID[Compendium.pf2e.feats-srd.Item.yyt2I2lGbRndXjbc]{选择导能} 职业专长，且你选择不在你的区域伤害术或治疗术法术区域中排除任何生物，则你可选择一名本会被你区域伤害术或治疗术治疗之生物。如此做时，该生物如常受到治疗，且不会减少你的生命精质储池总量（其他被治疗之生物仍如常减少你的储池）。该生物随后 1 日内对此效果暂时免疫。若你具有 @UUID[Compendium.pf2e.feats-srd.Item.0PcVi7eav6PMLOPl]{滋养导流}，你可在每日准备时选择获得它授予的法术，并获得这些法术在你可施放的各个环级的版本（替代「大治疗者」之益处）。</p>",
       "ruleTexts": [
         {
           "path": [
@@ -1402,7 +1600,19 @@
     },
     "Incantation Mastery": {
       "name": "咒诵精通 Incantation Mastery",
-      "description": "<p>从 7 级起，当你以咒诵施放一道环级低于你当前精质抽取的法术时，你可将施法时间增加至 1 分钟；如此做且该法术无持续时间时，你不会减少你的精质抽取或精质池。</p><p>此外，你获得 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.LpUkBQ44fun0a4it]{更新终焉}，让你能在精质循环之后清除你咒诵之效果。请注意，若你的精质抽取被减至 0，你便无法施放精质法术，亦不能完成循环以使用「更新终焉」。</p>"
+      "description": "<p>从 7 级起，当你以咒诵施放一道环级低于你当前精质抽取的法术时，你可将施法时间增加至 1 分钟；如此做且该法术无持续时间时，你不会减少你的精质抽取或精质池。</p><p>此外，你获得 @UUID[Compendium.pf2e-team-plus-magic.sf2e-items.LpUkBQ44fun0a4it]{更新终焉}，让你能在精质循环之后清除你咒诵之效果。请注意，若你的精质抽取被减至 0，你便无法施放精质法术，亦不能完成循环以使用「更新终焉」。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            1,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "Starting at 7th level, when you use an incantation for a spell of lower rank than your current essence draw, you can increase the casting time to 1 minute; if you do, and the spell doesn't have a duration, you don't reduce your essence draw or essence pool.",
+          "translation": "从7级起，当你用咒诵施放环级低于当前精质抽取的法术时，可以将施法时间延长至1分钟。若如此做，且该法术没有持续时间，你的精质抽取与精质池便不会降低。"
+        }
+      ]
     },
     "Diabolic Dragonbreath Greataxe": {
       "name": "地狱龙息巨斧 Diabolic Dragonbreath Greataxe",
@@ -1418,11 +1628,33 @@
     },
     "Advanced Acolyte": {
       "name": "进阶侍祭 Advanced Acolyte",
-      "description": "<p>当你的魔宠使用 @UUID[Compendium.pf2e.familiar-abilities.wOgvBymJOVQDSm1Q]{法术传递} 时，它可以在传递法术之前移动两次。</p>"
+      "description": "<p>当你的魔宠使用 @UUID[Compendium.pf2e.familiar-abilities.Item.wOgvBymJOVQDSm1Q]{法术传递} 时，它可以在传递法术之前移动两次。</p>"
     },
     "Scepter of Greater Distances": {
       "name": "更远距离权杖 Scepter of Greater Distances",
-      "description": "<p>这种权杖有时被误认为小型法杖，由竹子或其他生长迅速之植物制成。</p><div class=\"team-plus-statblock\"><p><strong>启动——及远法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道有射程之法术，将该法术之射程增加 30 尺。如延长法术射程之标准做法所示，若该法术常规射程为接触，则将其射程延长至 30 尺。若你具有 @UUID[Compendium.pf2e.feats-srd.BWomK7EVY0WXxWgh]{及远法术} 专长，则将该法术射程改为增加 45 尺（替代 30 尺）。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——动起距离</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予 +10 尺速度状态加值，以及对会施加禁足、受擒或束缚状态之效果的 DC 与检定 +1 状态加值，持续轮数等同于你所消耗法术位之环级。</p></div>"
+      "description": "<p>这种权杖有时被误认为小型法杖，由竹子或其他生长迅速之植物制成。</p><div class=\"team-plus-statblock\"><p><strong>启动——及远法术</strong> <span class=\"action-glyph\">1</span>（操作、塑法）</p><hr /><p>若你的下一动作是施放一道有射程之法术，将该法术之射程增加 30 尺。如延长法术射程之标准做法所示，若该法术常规射程为接触，则将其射程延长至 30 尺。若你具有 @UUID[Compendium.pf2e.feats-srd.Item.BWomK7EVY0WXxWgh]{及远法术} 专长，则将该法术射程改为增加 45 尺（替代 30 尺）。</p></div><div class=\"team-plus-statblock\"><p><strong>启动——动起距离</strong> <span class=\"action-glyph\">3</span>（操作）</p><p><strong>频率</strong> 每日一次；</p><p><strong>消耗</strong> 至少 2环法术位</p><hr /><p>你为 30 尺内的所有盟友赐予 +10 尺速度状态加值，以及对会施加禁足、受擒或束缚状态之效果的 DC 与检定 +1 状态加值，持续轮数等同于你所消耗法术位之环级。</p></div>",
+      "ruleTexts": [
+        {
+          "path": [
+            0,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that has a range, increase that spell's range by 30 feet. As is standard for increasing spell ranges, if the spell normally has a range of touch, you extend its range to 30 feet.",
+          "translation": "若你的下一个动作是施放一个有射程的法术，其射程增加30尺。按照延长法术射程的一般规则，若该法术原本的射程为接触，则改为30尺。"
+        },
+        {
+          "path": [
+            0,
+            "value",
+            1,
+            "text"
+          ],
+          "source": "If the next action you use is to Cast a Spell that has a range, increase that spell's range by 45 feet. As is standard for increasing spell ranges, if the spell normally has a range of touch, you extend its range to 45 feet.",
+          "translation": "若你的下一个动作是施放一个有射程的法术，其射程增加45尺。按照延长法术射程的一般规则，若该法术原本的射程为接触，则改为45尺。"
+        }
+      ]
     },
     "Essence Summoner": {
       "name": "精质召唤师 Essence Summoner",
@@ -1670,7 +1902,12 @@
     },
     "Advanced Domain Wicketeer": {
       "name": "进阶领域秘门术师 Advanced Domain Wicketeer",
-      "description": "<p>你于知识之深度更上层楼，深入魔法的神术丝线。你于已具备初始领域法术的领域之一中获得一道进阶领域法术。</p><hr /><p><strong>特殊</strong> 你可多次选取此专长。每次须选择一道不同的进阶领域法术。</p>"
+      "description": "<p>你于知识之深度更上层楼，深入魔法的神术丝线。你于已具备初始领域法术的领域之一中获得一道进阶领域法术。</p><hr /><p><strong>特殊</strong> 你可多次选取此专长。每次须选择一道不同的进阶领域法术。</p>",
+      "prerequisites": [
+        {
+          "value": "秘门领域"
+        }
+      ]
     },
     "Adamantine Dragonbreath Maul (Major)": {
       "name": "精金龙息大锤（上等） Adamantine Dragonbreath Maul (Major)",
@@ -1711,12 +1948,24 @@
     "rgKVFyjIvvCSzr43": {
       "name": "动态燃烧之息 Dynamic Breathe Fire",
       "description": "<p>一道火焰自你口中喷出。你对区域内的生物造成火焰伤害，允许基础反射豁免。</p><p><span class=\"action-glyph\">1</span> 你对 15 尺内单个 @Template[type:square|distance:5] 内的生物造成 1d6 火焰伤害。</p><p><span class=\"action-glyph\">2</span> 你在一道 @Template[distance:15|type:line] 内造成 2d6 火焰伤害。</p><p><span class=\"action-glyph\">3</span> 你在一道 @Template[distance:30|type:cone] 内造成 2d6 火焰伤害。</p><hr /><p><strong>升阶（+1）</strong> 1 动作版本之伤害增加 1d6，2 动作与 3 动作版本之伤害增加 2d6。</p>"
+    },
+    "UPR7vykGAVRshnrl": {
+      "name": "大师之纱 The Master's Veil",
+      "description": "<p>你与秘门之联系保护你免受类似性质之魔法。你对具有你秘门特征之效果的豁免获得 +1 状态加值。</p>"
     }
   },
   "mapping": {
     "ruleTexts": {
       "path": "system.rules",
       "converter": "team-plus-rule-text"
+    },
+    "prerequisites": {
+      "path": "system.prerequisites.value",
+      "converter": "structured",
+      "cardinality": "many",
+      "mapping": {
+        "value": "value"
+      }
     }
   }
 }

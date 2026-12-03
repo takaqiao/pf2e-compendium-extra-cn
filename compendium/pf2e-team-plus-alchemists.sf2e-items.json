@@ -991,7 +991,7 @@
     },
     "Barnacle Tree Seed": {
       "name": "藤壶树种子 Barnacle Tree Seed",
-      "description": "<p><strong>启动</strong> <span class=\"action-glyph\">2</span> @UUID[Compendium.sf2e.actions.PM5jvValFkbFH3TV]{骑乘}</p><hr /><p>传说中有一种藤壶树，这种极不寻常的树上长着巨大的藤壶，而藤壶里孕育着龙。虽然最初的故事多半是杜撰，炼金术士们却当真培育出了这样的造物。当你启动此物品时，你在自身邻接处造出一棵占据@Template[type:burst|distance:5]、高30尺的树。若这棵树位于土壤之中并存续到持续时间结束，它会作为一棵普通的树留存下来，继续生长繁茂。GM可以裁定在某些不宜生长的环境中，该树会立即消失。</p><p>树上有5个大藤壶。当一个生物使用交互打开一个藤壶时，一只@UUID[Compendium.pf2e.rage-of-elements-bestiary.NhmmvWicMmhXuKJo]{花口龙}会从中现身，并保持活跃1小时。打开藤壶的生物可以选择赋予该花口龙仆从与坐骑特征，从而骑乘它并把它当作坐骑使用。当你启动藤壶树种子时，你可以把交互并骑乘一只花口龙作为该次启动的一部分。这些花口龙不会在没有命令的情况下行动，也无法对其他生物使用敌对动作。</p>"
+      "description": "<p><strong>启动</strong> <span class=\"action-glyph\">2</span> @UUID[Compendium.sf2e.actions.PM5jvValFkbFH3TV]{骑乘}</p><hr /><p>传说中有一种藤壶树，这种极不寻常的树上长着巨大的藤壶，而藤壶里孕育着龙。虽然最初的故事多半是杜撰，炼金术士们却当真培育出了这样的造物。当你启动此物品时，你在自身邻接处造出一棵占据@Template[type:burst|distance:5]、高30尺的树。若这棵树位于土壤之中并存续到持续时间结束，它会作为一棵普通的树留存下来，继续生长繁茂。GM可以裁定在某些不宜生长的环境中，该树会立即消失。</p><p>树上有5个大藤壶。当一个生物使用交互打开一个藤壶时，一只@UUID[Compendium.pf2e.rage-of-elements-bestiary.Actor.NhmmvWicMmhXuKJo]{花口龙}会从中现身，并保持活跃1小时。打开藤壶的生物可以选择赋予该花口龙仆从与坐骑特征，从而骑乘它并把它当作坐骑使用。当你启动藤壶树种子时，你可以把交互并骑乘一只花口龙作为该次启动的一部分。这些花口龙不会在没有命令的情况下行动，也无法对其他生物使用敌对动作。</p>"
     },
     "Odoriferous Cheese (Moderate)": {
       "name": "浓臭奶酪（中等） Odoriferous Cheese (Moderate)",

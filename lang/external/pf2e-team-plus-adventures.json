@@ -10,5 +10,8 @@
   "PF2E.SpecificRule.Underling.Defenses.CriticalSuccess": "杂兵的生命值自动降至0。如果该攻击不造成伤害，它会失去意识，而不是获得濒死状态。",
   "TYPES.JournalEntryPage.pf2e-team-plus-adventures.path": "路线",
   "TYPES.JournalEntryPage.pf2e-team-plus-adventures.event": "旅行事件",
-  "TYPES.JournalEntryPage.pf2e-team-plus-adventures.approach": "行进方案"
+  "TYPES.JournalEntryPage.pf2e-team-plus-adventures.approach": "行进方案",
+  "PF2E.SpecificRule.VesselsProtection.BandsOfForce": "宿主防护（力场手环）",
+  "PF2E.SpecificRule.VesselsProtection.ExplorersClothing": "宿主防护（探险者服装）",
+  "PF2E.SpecificRule.VesselsProtection.MageArmor": "宿主防护（法术护甲）"
 }

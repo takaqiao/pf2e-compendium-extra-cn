@@ -45,7 +45,9 @@ export function translateAdventuresPageText(data, translations) {
       const key = JSON.stringify(row.path);
       if (seen.has(key)) throw new TypeError(`adventures-page-text: duplicate path ${page._id} ${key}`);
       seen.add(key);
-      if (at(page.system, row.path) !== row.source || row.source === row.translation) continue;
+      const original = at(page.system, row.path);
+      if (typeof original !== 'string' || (original !== row.source && original !== row.previousSource)) continue;
+      if (original === row.translation) continue;
       result = replaceAt(result, [pageIndex, 'system', ...row.path], row.translation);
     }
   }

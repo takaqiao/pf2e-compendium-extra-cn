@@ -1,9 +1,15 @@
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
 
-// lang/external/<id>.json holds only the keys that no other Chinese file sets: Sundry's own
-// cn.json and zzz_mod_chn's Cinematic Cut-Ins strings both lack them. With no key in common,
-// the order in which Foundry merges these language files does not matter.
-const MODULES = ['sundry', 'cinematic-cut-ins'];
+const MODULES = [
+  'sundry',
+  'cinematic-cut-ins',
+  'bbmm',
+  'pf2e-dailies',
+  'pf2e-runesmith-assistant',
+  'pf2e-summons-assistant',
+  'pf2e-trigger-animations-trove',
+  'trigger-animations',
+];
 
 Hooks.once('init', () => {
   const system = game.system?.id;

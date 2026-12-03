@@ -1,0 +1,9 @@
+{
+  "label": "SF2e 召唤助手物品",
+  "entries": {
+    "Effect: Skill Checks Succeed": {
+      "name": "效果：技能检定自动成功 Effect: Skill Checks Succeed",
+      "description": "<p>针对它进行的技能检定自动成功。</p>"
+    }
+  }
+}

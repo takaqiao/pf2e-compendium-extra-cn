@@ -138,8 +138,9 @@
               "path": [
                 "lead"
               ],
-              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Deception if you encounter a danger event that contains creatures that could be fooled by a disguise (subject to GM discretion), using the result of your Deception check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Perception DC among the creatures in the danger, whichever is higher.",
-              "translation": "如果遇到的险情事件包含可能受伪装蒙骗的生物（由主持人裁定），你可以用欺骗尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时的欺骗检定结果。其DC通常取路线等级对应的困难DC，或险情中所有生物的最高察觉DC，以较高者为准。"
+              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Deception if you encounter a danger event that contains creatures that could be fooled by a disguise (subject to GM discretion), using the result of your Deception check when you approach for your result. The DC is typically a hard DC of the path's level or the highest Perception DC among the creatures in the danger, whichever is higher.",
+              "translation": "如果遇到的险情事件包含可能受伪装蒙骗的生物（由主持人裁定），你可以用欺骗尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时的欺骗检定结果。其DC通常取路线等级对应的困难DC，或险情中所有生物的最高察觉DC，以较高者为准。",
+              "previousSource": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Deception if you encounter a danger event that contains creatures that could be fooled by a disguise (subject to GM discretion), using the result of your Deception check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Perception DC among the creatures in the danger, whichever is higher."
             }
           ]
         },
@@ -300,16 +301,18 @@
                 "discovery",
                 "repercussions"
               ],
-              "source": "The party misunderstands the bell’s purpose.",
-              "translation": "队伍误解了钟的用途。"
+              "source": "The party misunderstands the bell's purpose.",
+              "translation": "队伍误解了钟的用途。",
+              "previousSource": "The party misunderstands the bell’s purpose."
             },
             {
               "path": [
                 "discovery",
                 "revelation"
               ],
-              "source": "The bell tolls of its own accord as peaceful spirits briefly appear along the road. The party is given the traveler’s blessing, gaining a +2 status to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey} checks for the next 2 segments after they speak a deceased traveler’s name and ring the bell. This discovery provides its revelation benefit on subsequent journeys and ringings of the bell.",
-              "translation": "铁钟自行鸣响，平和的精魂在路边短暂显现。队伍获得旅行者的祝福，在说出一位逝去旅行者的姓名并敲钟之后，接下来 2 个路段内的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{勘察}检定获得 +2 状态加值。在后续旅程及再次敲钟时，这处发现仍会提供其揭示的益处。"
+              "source": "The bell tolls of its own accord as peaceful spirits briefly appear along the road. The party is given the traveler's blessing, gaining a +2 status to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey} checks for the next 2 segments after they speak a deceased traveler's name and ring the bell. This discovery provides its revelation benefit on subsequent journeys and ringings of the bell.",
+              "translation": "铁钟自行鸣响，平和的精魂在路边短暂显现。队伍获得旅行者的祝福，在说出一位逝去旅行者的姓名并敲钟之后，接下来 2 个路段内的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{勘察}检定获得 +2 状态加值。在后续旅程及再次敲钟时，这处发现仍会提供其揭示的益处。",
+              "previousSource": "The bell tolls of its own accord as peaceful spirits briefly appear along the road. The party is given the traveler’s blessing, gaining a +2 status to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey} checks for the next 2 segments after they speak a deceased traveler’s name and ring the bell. This discovery provides its revelation benefit on subsequent journeys and ringings of the bell."
             }
           ]
         },
@@ -743,8 +746,9 @@
                 "abundance",
                 "buffs"
               ],
-              "source": "Each party member regains 1 Endurance and Hit Points equal to twice the path’s level.",
-              "translation": "每位队员恢复 1 耐力，以及等于路线等级两倍的生命值。"
+              "source": "Each party member regains 1 Endurance and Hit Points equal to twice the path's level.",
+              "translation": "每位队员恢复 1 耐力，以及等于路线等级两倍的生命值。",
+              "previousSource": "Each party member regains 1 Endurance and Hit Points equal to twice the path’s level."
             },
             {
               "path": [
@@ -812,8 +816,9 @@
               "path": [
                 "lead"
               ],
-              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Diplomacy if you encounter a danger event that contains creatures that could be negotiated with (subject to GM discretion), using the result of your Diplomacy check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Will DC among the creatures in the danger, whichever is higher.",
-              "translation": "如果遇到的险情事件包含能够协商的生物（由主持人裁定），你可以用交涉尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时的交涉检定结果。其DC通常取路线等级对应的困难DC，或险情中所有生物的最高意志DC，以较高者为准。"
+              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Diplomacy if you encounter a danger event that contains creatures that could be negotiated with (subject to GM discretion), using the result of your Diplomacy check when you approach for your result. The DC is typically a hard DC of the path's level or the highest Will DC among the creatures in the danger, whichever is higher.",
+              "translation": "如果遇到的险情事件包含能够协商的生物（由主持人裁定），你可以用交涉尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时的交涉检定结果。其DC通常取路线等级对应的困难DC，或险情中所有生物的最高意志DC，以较高者为准。",
+              "previousSource": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Diplomacy if you encounter a danger event that contains creatures that could be negotiated with (subject to GM discretion), using the result of your Diplomacy check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Will DC among the creatures in the danger, whichever is higher."
             }
           ]
         },
@@ -838,8 +843,9 @@
               "path": [
                 "lead"
               ],
-              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Stealth if you encounter a danger event that contains creatures you could avoid the notice of (subject to GM discretion), using the result of your Stealth check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Perception DC among the creatures in the danger, whichever is higher.",
-              "translation": "如果遭遇的险情事件包含你有可能避开其注意的生物（由 GM 裁定），你可以使用隐秘尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时所作的隐秘检定结果。DC 通常取路线等级的困难 DC，或险情中生物的最高察觉 DC，两者取较高值。"
+              "source": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Stealth if you encounter a danger event that contains creatures you could avoid the notice of (subject to GM discretion), using the result of your Stealth check when you approach for your result. The DC is typically a hard DC of the path's level or the highest Perception DC among the creatures in the danger, whichever is higher.",
+              "translation": "如果遭遇的险情事件包含你有可能避开其注意的生物（由 GM 裁定），你可以使用隐秘尝试@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{迂回}，采用行进时所作的隐秘检定结果。DC 通常取路线等级的困难 DC，或险情中生物的最高察觉 DC，两者取较高值。",
+              "previousSource": "You can attempt to @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rddqPIKA1s7vTMHE]{Circumvent} using Stealth if you encounter a danger event that contains creatures you could avoid the notice of (subject to GM discretion), using the result of your Stealth check when you approach for your result. The DC is typically a hard DC of the path’s level or the highest Perception DC among the creatures in the danger, whichever is higher."
             }
           ]
         },
@@ -938,8 +944,9 @@
                 "abundance",
                 "buffs"
               ],
-              "source": "Each party member regains 1 Endurance, regains all of its Hit Points, and gains the effects of a neutralize poison and remove disease spells of a rank equal to half the path’s level rounded up.",
-              "translation": "每位队伍成员恢复 1 点耐力和全部生命值，并获得中和毒性和移除疾病法术的效果，法术环阶等于路线等级的一半，向上取整。"
+              "source": "Each party member regains 1 Endurance, regains all of its Hit Points, and gains the effects of a neutralize poison and remove disease spells of a rank equal to half the path's level rounded up.",
+              "translation": "每位队伍成员恢复 1 点耐力和全部生命值，并获得中和毒性和移除疾病法术的效果，法术环阶等于路线等级的一半，向上取整。",
+              "previousSource": "Each party member regains 1 Endurance, regains all of its Hit Points, and gains the effects of a neutralize poison and remove disease spells of a rank equal to half the path’s level rounded up."
             },
             {
               "path": [
@@ -994,8 +1001,9 @@
                 "stages",
                 1
               ],
-              "source": "As stage 1, and each member of the company must attempt a Fortitude save against a standard DC of the path’s level, becoming @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigued} on a failure",
-              "translation": "同阶段 1，且全队每位成员都必须尝试一次强韧豁免，DC 等于路线等级的标准 DC，失败时陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}"
+              "source": "As stage 1, and each member of the company must attempt a Fortitude save against a standard DC of the path's level, becoming @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigued} on a failure",
+              "translation": "同阶段 1，且全队每位成员都必须尝试一次强韧豁免，DC 等于路线等级的标准 DC，失败时陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}",
+              "previousSource": "As stage 1, and each member of the company must attempt a Fortitude save against a standard DC of the path’s level, becoming @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigued} on a failure"
             },
             {
               "path": [
@@ -1053,8 +1061,9 @@
                 "inclemency",
                 "movement"
               ],
-              "source": "difficult terrain. Creatures must use @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Climb} to move against an Athletics DC of the path’s level unless they have a fly Speed.",
-              "translation": "困难地形。除非拥有飞行速度，否则生物必须使用@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{攀爬}移动，运动 DC 等于路线等级对应的 DC。"
+              "source": "difficult terrain. Creatures must use @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Climb} to move against an Athletics DC of the path's level unless they have a fly Speed.",
+              "translation": "困难地形。除非拥有飞行速度，否则生物必须使用@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{攀爬}移动，运动 DC 等于路线等级对应的 DC。",
+              "previousSource": "difficult terrain. Creatures must use @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Climb} to move against an Athletics DC of the path’s level unless they have a fly Speed."
             },
             {
               "path": [
@@ -1137,8 +1146,9 @@
                 "inclemency",
                 "movement"
               ],
-              "source": "As @UUID[.jscfgtTBrFgxOsTQ]{Wind (Strong)}, but even creatures on the ground or in water suffer. Creatures on the ground must succeed on an Athletics check to move. On a critical failure, the creature is knocked back 20 feet and becomes @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prone}. Creatures that are swimming must make an Athletics check to @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Swim}, or they are knocked back 20 feet and become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{off-guard} for 1 round. The DC of the Athletics checks is equal to a hard DC of the path’s level.",
-              "translation": "同@UUID[.jscfgtTBrFgxOsTQ]{风（强烈）}，但连地面或水中的生物也会受到影响。地面上的生物必须在运动检定中成功才能移动。大失败时，该生物被击退20尺并@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。游泳中的生物必须进行运动检定来@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{游泳}，否则会被击退20尺，并陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}1轮。这些运动检定的DC等于此路线等级的困难DC。"
+              "source": "As @UUID[.jscfgtTBrFgxOsTQ]{Wind (Strong)}, but even creatures on the ground or in water suffer. Creatures on the ground must succeed on an Athletics check to move. On a critical failure, the creature is knocked back 20 feet and becomes @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prone}. Creatures that are swimming must make an Athletics check to @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Swim}, or they are knocked back 20 feet and become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{off-guard} for 1 round. The DC of the Athletics checks is equal to a hard DC of the path's level.",
+              "translation": "同@UUID[.jscfgtTBrFgxOsTQ]{风（强烈）}，但连地面或水中的生物也会受到影响。地面上的生物必须在运动检定中成功才能移动。大失败时，该生物被击退20尺并@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。游泳中的生物必须进行运动检定来@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{游泳}，否则会被击退20尺，并陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}1轮。这些运动检定的DC等于此路线等级的困难DC。",
+              "previousSource": "As @UUID[.jscfgtTBrFgxOsTQ]{Wind (Strong)}, but even creatures on the ground or in water suffer. Creatures on the ground must succeed on an Athletics check to move. On a critical failure, the creature is knocked back 20 feet and becomes @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prone}. Creatures that are swimming must make an Athletics check to @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Swim}, or they are knocked back 20 feet and become @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{off-guard} for 1 round. The DC of the Athletics checks is equal to a hard DC of the path’s level."
             },
             {
               "path": [
@@ -1228,8 +1238,9 @@
                 "stages",
                 1
               ],
-              "source": "As stage 1, except each member of the company must attempt a Will save against a standard DC of the path’s level, becoming @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{frightened 1} or increasing their frightened value by 1 on a failure. This frightened condition remains until the navigation event is resolved or the party retreats.",
-              "translation": "同第 1 阶段，但每位随行队员必须进行一次意志豁免，对抗路线等级对应的标准DC，失败时陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 1}，或使其惊惧值增加 1。该惊惧状态持续至导航事件解决或队伍撤退。"
+              "source": "As stage 1, except each member of the company must attempt a Will save against a standard DC of the path's level, becoming @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{frightened 1} or increasing their frightened value by 1 on a failure. This frightened condition remains until the navigation event is resolved or the party retreats.",
+              "translation": "同第 1 阶段，但每位随行队员必须进行一次意志豁免，对抗路线等级对应的标准DC，失败时陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 1}，或使其惊惧值增加 1。该惊惧状态持续至导航事件解决或队伍撤退。",
+              "previousSource": "As stage 1, except each member of the company must attempt a Will save against a standard DC of the path’s level, becoming @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{frightened 1} or increasing their frightened value by 1 on a failure. This frightened condition remains until the navigation event is resolved or the party retreats."
             }
           ]
         },
@@ -1240,8 +1251,9 @@
               "path": [
                 "special"
               ],
-              "source": "When you @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey}, you can increase the Endurance cost by 1 to adjust your course to account for the wind. If the check is successful, you end the inclemency’s effects and instead gain the effects of @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{tailwind} for the remaining duration of the inclemency.",
-              "translation": "你@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{勘察}时，可以将耐力费用增加1，以调整路线适应风向。若检定成功，此恶劣环境的效果结束，改为在其剩余持续时间内获得@UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{顺风奔行}的效果。"
+              "source": "When you @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey}, you can increase the Endurance cost by 1 to adjust your course to account for the wind. If the check is successful, you end the inclemency's effects and instead gain the effects of @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{tailwind} for the remaining duration of the inclemency.",
+              "translation": "你@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{勘察}时，可以将耐力费用增加1，以调整路线适应风向。若检定成功，此恶劣环境的效果结束，改为在其剩余持续时间内获得@UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{顺风奔行}的效果。",
+              "previousSource": "When you @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.KAI1cIP3cAOTl74c]{Survey}, you can increase the Endurance cost by 1 to adjust your course to account for the wind. If the check is successful, you end the inclemency’s effects and instead gain the effects of @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{tailwind} for the remaining duration of the inclemency."
             },
             {
               "path": [
@@ -1594,15 +1606,17 @@
               "path": [
                 "company"
               ],
-              "source": "You gain a consumable of the path’s level or lower during an abundance event, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and last until the end of the journey.",
-              "translation": "发生丰饶事件时，你获得一件等级不高于路线等级的消耗品；若该丰饶事件本就提供消耗品，则额外获得一件。这种消耗品通常是炼金食品，但也可以是其他类型（由主持人裁定）。这些额外物品具有灌注特征，并持续至旅程结束。"
+              "source": "You gain a consumable of the path's level or lower during an abundance event, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and last until the end of the journey.",
+              "translation": "发生丰饶事件时，你获得一件等级不高于路线等级的消耗品；若该丰饶事件本就提供消耗品，则额外获得一件。这种消耗品通常是炼金食品，但也可以是其他类型（由主持人裁定）。这些额外物品具有灌注特征，并持续至旅程结束。",
+              "previousSource": "You gain a consumable of the path’s level or lower during an abundance event, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and last until the end of the journey."
             },
             {
               "path": [
                 "lead"
               ],
-              "source": "You grant a consumable of the path’s level or lower during an abundance event to each of your other party members, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and until the end of the journey.",
-              "translation": "发生丰饶事件时，你给予其他每位队员一件等级不高于路线等级的消耗品；若该丰饶事件本就提供消耗品，则额外给予一件。这种消耗品通常是炼金食品，但也可以是其他类型（由主持人裁定）。这些额外物品具有灌注特征，并持续至旅程结束。"
+              "source": "You grant a consumable of the path's level or lower during an abundance event to each of your other party members, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and until the end of the journey.",
+              "translation": "发生丰饶事件时，你给予其他每位队员一件等级不高于路线等级的消耗品；若该丰饶事件本就提供消耗品，则额外给予一件。这种消耗品通常是炼金食品，但也可以是其他类型（由主持人裁定）。这些额外物品具有灌注特征，并持续至旅程结束。",
+              "previousSource": "You grant a consumable of the path’s level or lower during an abundance event to each of your other party members, or an additional consumable if the abundance already provided a consumable. This consumable is usually an alchemical food, though it can be another type (subject to GM discretion). These bonus items have the infused trait and until the end of the journey."
             }
           ]
         },
@@ -1640,8 +1654,9 @@
                 "inclemency",
                 "movement"
               ],
-              "source": "As @UUID[.V7Mzzq6pJo3RGlMH]{Wind}, but using the @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Fly} requires a @UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Maneuver in Flight} against a hard DC of the path’s level. On a critical failure, flying creatures are moved 20 feet in a non-vertical direction of the GM’s choosing.",
-              "translation": "同@UUID[.V7Mzzq6pJo3RGlMH]{风}，但使用@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}需要进行一次@UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{空中机动}，对抗此路线等级的困难DC。大失败时，飞行中的生物沿游戏主持人选择的一个非垂直方向移动20尺。"
+              "source": "As @UUID[.V7Mzzq6pJo3RGlMH]{Wind}, but using the @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Fly} requires a @UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Maneuver in Flight} against a hard DC of the path's level. On a critical failure, flying creatures are moved 20 feet in a non-vertical direction of the GM's choosing.",
+              "translation": "同@UUID[.V7Mzzq6pJo3RGlMH]{风}，但使用@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}需要进行一次@UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{空中机动}，对抗此路线等级的困难DC。大失败时，飞行中的生物沿游戏主持人选择的一个非垂直方向移动20尺。",
+              "previousSource": "As @UUID[.V7Mzzq6pJo3RGlMH]{Wind}, but using the @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Fly} requires a @UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Maneuver in Flight} against a hard DC of the path’s level. On a critical failure, flying creatures are moved 20 feet in a non-vertical direction of the GM’s choosing."
             },
             {
               "path": [
@@ -1699,8 +1714,9 @@
                 "discovery",
                 "keyActions"
               ],
-              "source": "Sense Motive to understand the hart’s intentions, Command an Animal to ask for its aid, Track to follow it, any attack action (detrimental).",
-              "translation": "用察言观色理解白鹿的意图；用指挥动物请求其协助；用追踪跟随它；任意攻击动作（有害）。"
+              "source": "Sense Motive to understand the hart's intentions, Command an Animal to ask for its aid, Track to follow it, any attack action (detrimental).",
+              "translation": "用察言观色理解白鹿的意图；用指挥动物请求其协助；用追踪跟随它；任意攻击动作（有害）。",
+              "previousSource": "Sense Motive to understand the hart’s intentions, Command an Animal to ask for its aid, Track to follow it, any attack action (detrimental)."
             },
             {
               "path": [
@@ -1715,8 +1731,9 @@
                 "discovery",
                 "revelation"
               ],
-              "source": "The hart accepts the party’s presence and leads them to a nearby waterfall and cave before disappearing into the wilderness. The discovery becomes a @UUID[.70rm3X0PEZcL4yTz]{Majestic Waterfall} abundance.",
-              "translation": "白鹿接纳队伍的存在，将他们带到附近的一处瀑布与洞穴，然后消失在荒野中。此发现变为@UUID[.70rm3X0PEZcL4yTz]{壮丽瀑布}丰饶事件。"
+              "source": "The hart accepts the party's presence and leads them to a nearby waterfall and cave before disappearing into the wilderness. The discovery becomes a @UUID[.70rm3X0PEZcL4yTz]{Majestic Waterfall} abundance.",
+              "translation": "白鹿接纳队伍的存在，将他们带到附近的一处瀑布与洞穴，然后消失在荒野中。此发现变为@UUID[.70rm3X0PEZcL4yTz]{壮丽瀑布}丰饶事件。",
+              "previousSource": "The hart accepts the party’s presence and leads them to a nearby waterfall and cave before disappearing into the wilderness. The discovery becomes a @UUID[.70rm3X0PEZcL4yTz]{Majestic Waterfall} abundance."
             }
           ]
         },
@@ -1762,8 +1779,9 @@
                 "discovery",
                 "repercussions"
               ],
-              "source": "The door takes offense and the knocker’s eyes close. If the repercussions are the result of attempting to Force Open the door, it becomes a @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.h74BX4Iw78gWewa4]{mimic} and immediately triggers Object Lesson reaction from the offending creature, after which an encounter begins.",
-              "translation": "门被冒犯，门环的眼睛闭上。如果不良后果是由尝试破拆门导致，它会变成@UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.h74BX4Iw78gWewa4]{拟态怪}，并立即由冒犯它的生物触发实物教训反应，随后开始一场遭遇。"
+              "source": "The door takes offense and the knocker's eyes close. If the repercussions are the result of attempting to Force Open the door, it becomes a @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.h74BX4Iw78gWewa4]{mimic} and immediately triggers Object Lesson reaction from the offending creature, after which an encounter begins.",
+              "translation": "门被冒犯，门环的眼睛闭上。如果不良后果是由尝试破拆门导致，它会变成@UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.h74BX4Iw78gWewa4]{拟态怪}，并立即由冒犯它的生物触发实物教训反应，随后开始一场遭遇。",
+              "previousSource": "The door takes offense and the knocker’s eyes close. If the repercussions are the result of attempting to Force Open the door, it becomes a @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.h74BX4Iw78gWewa4]{mimic} and immediately triggers Object Lesson reaction from the offending creature, after which an encounter begins."
             },
             {
               "path": [
@@ -1874,8 +1892,9 @@
                 "stages",
                 1
               ],
-              "source": "As stage 1, except attempting to Navigate deals piercing damage equal to the path’s level",
-              "translation": "同阶段 1，但尝试导航会造成等于路线等级的穿刺伤害"
+              "source": "As stage 1, except attempting to Navigate deals piercing damage equal to the path's level",
+              "translation": "同阶段 1，但尝试导航会造成等于路线等级的穿刺伤害",
+              "previousSource": "As stage 1, except attempting to Navigate deals piercing damage equal to the path’s level"
             },
             {
               "path": [
@@ -2152,16 +2171,18 @@
                 "discovery",
                 "repercussions"
               ],
-              "source": "The party misinterprets the monument. If the repercussions are the result of a Force Open, the hero’s spirit rises to defend its resting place, starting an encounter.",
-              "translation": "队伍误解了这座纪念碑。若这一后果源自破拆，英雄的精魂将现身保卫其安息之地，开始一场遭遇。"
+              "source": "The party misinterprets the monument. If the repercussions are the result of a Force Open, the hero's spirit rises to defend its resting place, starting an encounter.",
+              "translation": "队伍误解了这座纪念碑。若这一后果源自破拆，英雄的精魂将现身保卫其安息之地，开始一场遭遇。",
+              "previousSource": "The party misinterprets the monument. If the repercussions are the result of a Force Open, the hero’s spirit rises to defend its resting place, starting an encounter."
             },
             {
               "path": [
                 "discovery",
                 "revelation"
               ],
-              "source": "The hero’s spirit briefly manifests and blesses those who remembered their deeds. The tomb becomes a @UUID[.EyODCVNqf0vbLc6P]{Blessed Shrine} abundance.",
-              "translation": "英雄的精魂短暂显现，为铭记其事迹的人赐福。这座陵墓成为@UUID[.EyODCVNqf0vbLc6P]{赐福神龛}丰饶事件。"
+              "source": "The hero's spirit briefly manifests and blesses those who remembered their deeds. The tomb becomes a @UUID[.EyODCVNqf0vbLc6P]{Blessed Shrine} abundance.",
+              "translation": "英雄的精魂短暂显现，为铭记其事迹的人赐福。这座陵墓成为@UUID[.EyODCVNqf0vbLc6P]{赐福神龛}丰饶事件。",
+              "previousSource": "The hero’s spirit briefly manifests and blesses those who remembered their deeds. The tomb becomes a @UUID[.EyODCVNqf0vbLc6P]{Blessed Shrine} abundance."
             }
           ]
         },
@@ -2210,8 +2231,9 @@
               "path": [
                 "description"
               ],
-              "source": "<p>This appears to be an adventurer’s gear that was left behind, either as a result of a hasty retreat or less fortunate circumstances.</p>",
-              "translation": "<p>这些似乎是冒险者留下的装备，可能遗落于仓促撤退之际，也可能意味着更不幸的遭遇。</p>"
+              "source": "<p>This appears to be an adventurer's gear that was left behind, either as a result of a hasty retreat or less fortunate circumstances.</p>",
+              "translation": "<p>这些似乎是冒险者留下的装备，可能遗落于仓促撤退之际，也可能意味着更不幸的遭遇。</p>",
+              "previousSource": "<p>This appears to be an adventurer’s gear that was left behind, either as a result of a hasty retreat or less fortunate circumstances.</p>"
             },
             {
               "path": [
@@ -2226,8 +2248,9 @@
                 "abundance",
                 "loot"
               ],
-              "source": "1 permanent magic item, an @UUID[Compendium.pf2e.equipment-srd.Item.2req0jGaxz8hScdB]{adventurer’s pack}, and a common or uncommon weapon",
-              "translation": "1 件永久魔法物品、一个@UUID[Compendium.pf2e.equipment-srd.Item.2req0jGaxz8hScdB]{冒险装备包}，以及一件普通或罕见武器"
+              "source": "1 permanent magic item, an @UUID[Compendium.pf2e.equipment-srd.Item.2req0jGaxz8hScdB]{adventurer's pack}, and a common or uncommon weapon",
+              "translation": "1 件永久魔法物品、一个@UUID[Compendium.pf2e.equipment-srd.Item.2req0jGaxz8hScdB]{冒险装备包}，以及一件普通或罕见武器",
+              "previousSource": "1 permanent magic item, an @UUID[Compendium.pf2e.equipment-srd.Item.2req0jGaxz8hScdB]{adventurer’s pack}, and a common or uncommon weapon"
             }
           ]
         },

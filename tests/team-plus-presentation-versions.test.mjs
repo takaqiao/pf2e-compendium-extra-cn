@@ -19,9 +19,9 @@ function fixture({version='1.3.6',source='new source',fetchSource}={}){
  })};
  return {...runtime,module,settings,adapter:createPresentationAdapter(runtime)};
 }
-function buttonLabel(adapter){
+function buttonLabel(adapter,uuid=data.dynamic[0].uuid){
  const buttons=[{class:'dynamic-mastery',label:'Dynamic Mastery'}];
- adapter.headerButtons({item:{uuid:data.dynamic[0].uuid}},buttons);
+ adapter.headerButtons({item:{uuid}},buttons);
  return buttons[0].label;
 }
 
@@ -46,13 +46,42 @@ test('inactive modules, other languages, systems and Babele modes keep native co
   ['extra inactive',f=>{f.game.modules.get('pf2e-compendium-extra-cn').active=false;}],
   ['english',f=>{f.game.i18n.lang='en';}],
   ['zh-CN code',f=>{f.game.i18n.lang='zh-CN';}],
-  ['other system',f=>{f.game.system.id='sf2e';}],
+  ['other system',f=>{f.game.system.id='dnd5e';}],
   ['babele translation off',f=>{f.settings.mode='disabled';}],
   ['settings unreadable',f=>{f.game.settings.get=()=>{throw Error('not ready');};}],
  ];
  for(const [label,apply] of cases){
   const f=fixture();apply(f);
   assert.equal(buttonLabel(f.adapter),'Dynamic Mastery',label);
+ }
+});
+
+test('SF2e presents Magic+ controls for the matching spell in its own pack',()=>{
+ const {game}=fixture();
+ const adapter=createPresentationAdapter({game,data});
+ const pf=data.dynamic[0].uuid,sf=pf.replace('.items.','.sf2e-items.');
+ assert.equal(buttonLabel(adapter,sf),'Dynamic Mastery');
+ game.system.id='sf2e';
+ assert.equal(buttonLabel(adapter,sf),'动态精通');
+ const buttons=[];
+ adapter.headerButtons({item:{uuid:sf}},buttons);
+ assert.deepEqual(buttons,[]);
+ assert.equal(buttonLabel(adapter,sf.replace('.sf2e-items.','.other-items.')),'Dynamic Mastery');
+ const feats='pf2e-team-plus-feats';
+ game.modules.set(feats,{active:true});
+ assert.equal(adapter.allowed(feats),false);
+});
+
+test('the Boom-a-rang variant requires the complete Magic+ spell identity',()=>{
+ const {game,adapter}=fixture();
+ const id='4ryvly84IUf6HZaO', name='Boom-a-rang (Return)';
+ const pf=`Compendium.${MAGIC}.items.Item.${id}`,sf=pf.replace('.items.','.sf2e-items.');
+ for(const [system,uuid,expected] of [
+  ['pf2e',pf,true], ['sf2e',sf,true], ['pf2e',sf,false], ['sf2e',sf.replace(MAGIC,'other'),false],
+ ]){
+  game.system.id=system;
+  const item={name,_stats:{compendiumSource:uuid}};
+  assert.equal(adapter.displayedName(item),expected?'回旋爆裂（返回） Boom-a-rang (Return)':null);
  }
 });
 
@@ -88,6 +117,29 @@ test('missing source files are recorded without blocking translation',async()=>{
  const {adapter}=fixture({fetchSource:async()=>{throw Error('missing source');}});
  assert.deepEqual(await adapter.recordSources(),[{module:MAGIC,version:'1.3.6',reviewed:false}]);
  assert.equal(buttonLabel(adapter),'动态精通');
+});
+
+test('split builds read only the chunks belonging to the matched loader',async()=>{
+ const {game}=fixture();
+ const main='dist/magic.js',chunk='dist/legacy.js';
+ const payload={...data,profiles:{[MAGIC]:{
+  files:{[main]:hash('old')},additionalVersions:{'1.4.4':{files:{[main]:hash('new'),[chunk]:hash('legacy')}}}
+ }}};
+ for(const [loader,legacy,reviewed,expected] of [
+  ['old',null,true,[main]],['new','legacy',true,[main,chunk]],
+  ['new','modified',false,[main,chunk]],['unrelated',null,false,[main]],
+ ]){
+  const requests=[];
+  const adapter=createPresentationAdapter({game,data:payload,fetchSource:async path=>{
+   const file=path.slice(`modules/${MAGIC}/`.length);
+   requests.push(file);
+   return file===main?loader:legacy;
+  }});
+  const [diagnostic]=await adapter.recordSources();
+  assert.equal(diagnostic.reviewed,reviewed);
+  assert.deepEqual(requests,expected);
+  assert.equal(buttonLabel(adapter),'动态精通');
+ }
 });
 
 test('repeated source records replace the previous record',async()=>{

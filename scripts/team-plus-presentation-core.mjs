@@ -61,9 +61,9 @@ export function replaceText(root,before,after,{substring=false}={}) {
  return count;
 }
 export function sourceUuid(item) {return item?._stats?.compendiumSource||item?._source?._stats?.compendiumSource||item?.uuid;}
-export function dynamicCandidate(item,rows) {
+export function dynamicCandidate(item,rows,uuid=sourceUuid(item)) {
  if(item?.flags?.['pf2e-team-plus-magic']?.mastered!==true)return null;
- const row=rows.find(r=>r.uuid===sourceUuid(item));if(!row)return null;
+ const row=rows.find(r=>r.uuid===uuid);if(!row)return null;
  const text=item.system?.description?.value;
  if(typeof text!=='string')return null;
  const hash=sha256(text);

@@ -54,7 +54,7 @@
     },
     "Spore Cloud": {
       "name": "孢子云 Spore Cloud",
-      "description": "<p>层面散发一团孢子云，使其周围视线难以辨识。它在@Template[distance:15|type:emanation]内散发一团孢子云。孢子云内所有生物@UUID[Compendium.pf2e.kingmaker-features.tWS8aMCyeGKcnFh1]{隐蔽}，且孢子云外所有生物对云内生物视为隐蔽。孢子云持续至法术结束或被强风吹散。</p><hr><p><strong>提升（4阶）</strong> 层面之孢子云引发幻觉。真菌可在其孢子云内散发有毒气体，区域内生物须以@Check[fortitude|dc:resolve(@actor.flags.sf2e.aspectDC)]豁免成功，否则@UUID[Compendium.sf2e.conditions.AJh5ex99aV6VTggg]{措手不及}并@UUID[Compendium.sf2e.conditions.e1XGnhKNSQIm5IXg]{呆滞1级}（大失败时@UUID[Compendium.sf2e.conditions.yblD8fOR1J8rDwEQ]{困惑}），持续[[/r 1d4]]轮。无论结果如何，该生物之后1分钟内对此暂时免疫。</p>"
+      "description": "<p>层面散发一团孢子云，使其周围视线难以辨识。它在@Template[distance:15|type:emanation]内散发一团孢子云。孢子云内所有生物@UUID[Compendium.pf2e.kingmaker-features.Item.tWS8aMCyeGKcnFh1]{隐蔽}，且孢子云外所有生物对云内生物视为隐蔽。孢子云持续至法术结束或被强风吹散。</p><hr><p><strong>提升（4阶）</strong> 层面之孢子云引发幻觉。真菌可在其孢子云内散发有毒气体，区域内生物须以@Check[fortitude|dc:resolve(@actor.flags.sf2e.aspectDC)]豁免成功，否则@UUID[Compendium.sf2e.conditions.AJh5ex99aV6VTggg]{措手不及}并@UUID[Compendium.sf2e.conditions.e1XGnhKNSQIm5IXg]{呆滞1级}（大失败时@UUID[Compendium.sf2e.conditions.yblD8fOR1J8rDwEQ]{困惑}），持续[[/r 1d4]]轮。无论结果如何，该生物之后1分钟内对此暂时免疫。</p>"
     },
     "Trample": {
       "name": "践踏 Trample",
@@ -100,7 +100,8 @@
       "description": "<p><strong>需求</strong> 层面通过擒拿束缚至少比其小一档之生物。</p><hr><p>该生物@UUID[Compendium.sf2e.conditions.VcDeM8A5oI6VqhbM]{束缚}至其@UUID[Compendium.sf2e.actions.SkZAQRkLLkmBQNB9]{逃脱}为止；层面可使用之前用于擒拿的肢体。同时只能以此方式占用一名生物。</p>"
     },
     "Collapse": {
-      "name": "崩塌 Collapse"
+      "name": "崩塌 Collapse",
+      "description": "<p><strong>触发</strong> 层面被一次打击重击命中</p><hr /><p>层面崩解成碎块，触发的打击视为普通成功。层面可以花费一个动作以站立姿态重新成形。在此之前，它处于@UUID[Compendium.sf2e.conditions.eIcWbB5o3pP6OIMe]{禁足}和@UUID[Compendium.sf2e.conditions.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
     },
     "Archon": {
       "name": "圣使 Archon",
@@ -192,7 +193,29 @@
     },
     "Directive of Guidance": {
       "name": "引导指令 Directive of Guidance",
-      "description": "<p>层面能很好地教导他人。它获得@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.zSlBwwLCDeSQBSoi]{强化协助（宗教）}层面能力。</p>"
+      "description": "<p>层面能很好地教导他人。它获得@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.zSlBwwLCDeSQBSoi]{强化协助（宗教）}层面能力。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            6,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The aspect's senses heighten. It gains an entropy sense as an imprecise sense with a range of 30 feet.",
+          "translation": "层面的感官变得敏锐。它获得30尺熵感，作为一种模糊感官。"
+        },
+        {
+          "path": [
+            8,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The aspect increases the area of its Psychopomp's Dirge to 60 feet.",
+          "translation": "层面将引魂使者之挽歌的范围扩大至60尺。"
+        }
+      ]
     },
     "Know Thy Magic": {
       "name": "识汝魔法 Know Thy Magic",
@@ -690,7 +713,7 @@
     },
     "Trick for Every Occasion": {
       "name": "万用伎俩 Trick for Every Occasion",
-      "description": "<p>层面具@UUID[Compendium.pf2e.feats-srd.5eNKs6738aykAhK2]{阴招}技能专长。层面可将@UUID[Compendium.sf2e.spells.0zU8CPejjQFnhZFI]{虚构幻术}作为内在原能戏法施放。</p>"
+      "description": "<p>层面具@UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{阴招}技能专长。层面可将@UUID[Compendium.sf2e.spells.0zU8CPejjQFnhZFI]{虚构幻术}作为内在原能戏法施放。</p>"
     },
     "Spell Effect: Wicket Dominion Aura": {
       "name": "法术效果：秘门领域灵光 Spell Effect: Wicket Dominion Aura",
@@ -1159,7 +1182,7 @@
     },
     "Essence Conduit": {
       "name": "精质导管 Essence Conduit",
-      "description": "<p>你将自身化作魔法精质之导管。直至你回合结束，下次你以1或2动作施放法术时，即便该法术原本不会增加你的精质（如聚能法术），你的精质也会增加1。如该法术为1动作精质法术，则你不会经历精质泄露。</p><p><strong>特别</strong> 若你为召唤师并以@UUID[Compendium.pf2e.actionspf2e.2KV87ponbWXgGIhZ]{同步行动}使用精质导管，则可改为：当你的幻灵以同步行动之动作施放1或2动作法术，或使用一个由其类型或进化专长授予的2动作幻灵能力时，你的精质增加1。</p>"
+      "description": "<p>你将自身化作魔法精质之导管。直至你回合结束，下次你以1或2动作施放法术时，即便该法术原本不会增加你的精质（如聚能法术），你的精质也会增加1。如该法术为1动作精质法术，则你不会经历精质泄露。</p><p><strong>特别</strong> 若你为召唤师并以@UUID[Compendium.pf2e.actionspf2e.Item.2KV87ponbWXgGIhZ]{同步行动}使用精质导管，则可改为：当你的幻灵以同步行动之动作施放1或2动作法术，或使用一个由其类型或进化专长授予的2动作幻灵能力时，你的精质增加1。</p>"
     },
     "Spell Effect: Celestial Shift": {
       "name": "法术效果：天族变形 Spell Effect: Celestial Shift",
@@ -2101,8 +2124,8 @@
             0,
             "text"
           ],
-          "source": "**Cantrip:** @UUID[Compendium.sf2e.spells.mAMEt4FFbdqoRnkN]{Void Warp}, **1st:** @UUID[Compendium.sf2e.spells.vLA0q0WOK2YPuJs6]{Charm} or @UUID[Compendium.sf2e.spells.wdA52JJnsuQWeyqz]{Harm}, **2nd:** @UUID[Compendium.pf2e.spells-srd.JhRuR7Jj3ViShpq7]{Ghoulish Cravings}, **3rd:** @UUID[Compendium.sf2e.spells.IihxWhRfpsBgQ5jS]{Enthrall}, **4th:** @UUID[Compendium.sf2e.spells.qwlh6aDgi86U3Q7H]{Suggestion}, **5th:** @UUID[Compendium.sf2e.spells.GaRQlC9Yw1BGKHfN]{Wave of Despair}, **6th:** @UUID[Compendium.sf2e.spells.OsOhx3TGIZ7AhD0P]{Dominate}, **7th:** @UUID[Compendium.sf2e.spells.Z9OrRXKgAPv6Hn5l]{Execute}, **8th:** @UUID[Compendium.pf2e.spells-srd.Item.HEuvZAjD1q0J8Y5i]{Unholy Army}",
-          "translation": "**戏法：** @UUID[Compendium.sf2e.spells.mAMEt4FFbdqoRnkN]{虚能噬}，**1 环：** @UUID[Compendium.sf2e.spells.vLA0q0WOK2YPuJs6]{魅惑术}或@UUID[Compendium.sf2e.spells.wdA52JJnsuQWeyqz]{伤害术}，**2 环：** @UUID[Compendium.pf2e.spells-srd.JhRuR7Jj3ViShpq7]{食腐渴望}，**3 环：** @UUID[Compendium.sf2e.spells.IihxWhRfpsBgQ5jS]{注目术}，**4 环：** @UUID[Compendium.sf2e.spells.qwlh6aDgi86U3Q7H]{暗示术}，**5 环：** @UUID[Compendium.sf2e.spells.GaRQlC9Yw1BGKHfN]{极潮绝望}，**6 环：** @UUID[Compendium.sf2e.spells.OsOhx3TGIZ7AhD0P]{支配术}，**7 环：** @UUID[Compendium.sf2e.spells.Z9OrRXKgAPv6Hn5l]{处死一指}，**8 环：** @UUID[Compendium.pf2e.spells-srd.Item.HEuvZAjD1q0J8Y5i]{邪秽军势}"
+          "source": "**Cantrip:** @UUID[Compendium.sf2e.spells.mAMEt4FFbdqoRnkN]{Void Warp}, **1st:** @UUID[Compendium.sf2e.spells.vLA0q0WOK2YPuJs6]{Charm} or @UUID[Compendium.sf2e.spells.wdA52JJnsuQWeyqz]{Harm}, **2nd:** @UUID[Compendium.pf2e.spells-srd.Item.JhRuR7Jj3ViShpq7]{Ghoulish Cravings}, **3rd:** @UUID[Compendium.sf2e.spells.IihxWhRfpsBgQ5jS]{Enthrall}, **4th:** @UUID[Compendium.sf2e.spells.qwlh6aDgi86U3Q7H]{Suggestion}, **5th:** @UUID[Compendium.sf2e.spells.GaRQlC9Yw1BGKHfN]{Wave of Despair}, **6th:** @UUID[Compendium.sf2e.spells.OsOhx3TGIZ7AhD0P]{Dominate}, **7th:** @UUID[Compendium.sf2e.spells.Z9OrRXKgAPv6Hn5l]{Execute}, **8th:** @UUID[Compendium.pf2e.spells-srd.Item.HEuvZAjD1q0J8Y5i]{Unholy Army}",
+          "translation": "**戏法：** @UUID[Compendium.sf2e.spells.mAMEt4FFbdqoRnkN]{虚能噬}，**1 环：** @UUID[Compendium.sf2e.spells.vLA0q0WOK2YPuJs6]{魅惑术}或@UUID[Compendium.sf2e.spells.wdA52JJnsuQWeyqz]{伤害术}，**2 环：** @UUID[Compendium.pf2e.spells-srd.Item.JhRuR7Jj3ViShpq7]{食腐渴望}，**3 环：** @UUID[Compendium.sf2e.spells.IihxWhRfpsBgQ5jS]{注目术}，**4 环：** @UUID[Compendium.sf2e.spells.qwlh6aDgi86U3Q7H]{暗示术}，**5 环：** @UUID[Compendium.sf2e.spells.GaRQlC9Yw1BGKHfN]{极潮绝望}，**6 环：** @UUID[Compendium.sf2e.spells.OsOhx3TGIZ7AhD0P]{支配术}，**7 环：** @UUID[Compendium.sf2e.spells.Z9OrRXKgAPv6Hn5l]{处死一指}，**8 环：** @UUID[Compendium.pf2e.spells-srd.Item.HEuvZAjD1q0J8Y5i]{邪秽军势}"
         },
         {
           "path": [
@@ -3126,7 +3149,7 @@
             0,
             "text"
           ],
-          "source": "The aspect’s spells are the same as an 8th-rank @UUID[Compendium.pf2e-team-plus-magic.sf2e-journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{elemental aspect} with the same elemental trait as the empowered aspect.",
+          "source": "The aspect's spells are the same as an 8th-rank @UUID[Compendium.pf2e-team-plus-magic.sf2e-journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{elemental aspect} with the same elemental trait as the empowered aspect.",
           "translation": "该层面的法术与 8 环@UUID[Compendium.pf2e-team-plus-magic.sf2e-journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{元素层面}的法术相同；该元素层面须与赋能层面具有相同的元素特征。"
         },
         {
@@ -3242,8 +3265,8 @@
             0,
             "text"
           ],
-          "source": "**Cantrip:** @UUID[Compendium.pf2e.spells-srd.EqdSKqr8Qj5TUhMR]{Approximate}, **1st:** @UUID[Compendium.pf2e.spells-srd.pBevG6bSQOiyflev]{Befuddle}, **2nd:** @UUID[Compendium.sf2e.spells.CQb8HtQ1BPeZmu9h]{Stupefy}, **3rd:** @UUID[Compendium.pf2e.spells-srd.fPlFRu4dp09qJs3K]{Mind of Menace}, **4th:** @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{Confusion}, **5th:** @UUID[Compendium.pf2e.spells-srd.qxJE2iSJwPFLZrcK]{Belittling Boast}, **6th:** @UUID[Compendium.pf2e.spells-srd.oCdcZ8EqoC1K0Drq]{Missed Cue}, **7th:** @UUID[Compendium.pf2e.spells-srd.qOeBQyC1z7OScHvP]{Maze of Locked Doors}, **8th:** @UUID[Compendium.pf2e.spells-srd.Oj1PJBMQD9vuwCv7]{Quandary}",
-          "translation": "**戏法：** @UUID[Compendium.pf2e.spells-srd.EqdSKqr8Qj5TUhMR]{估量术}，**1环：** @UUID[Compendium.pf2e.spells-srd.pBevG6bSQOiyflev]{迷惑术}，**2环：** @UUID[Compendium.sf2e.spells.CQb8HtQ1BPeZmu9h]{愚者之思}，**3环：** @UUID[Compendium.pf2e.spells-srd.fPlFRu4dp09qJs3K]{危惧心智}，**4环：** @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{困惑术}，**5环：** @UUID[Compendium.pf2e.spells-srd.qxJE2iSJwPFLZrcK]{蔑视吹嘘}，**6环：** @UUID[Compendium.pf2e.spells-srd.oCdcZ8EqoC1K0Drq]{失不再来}，**7环：** @UUID[Compendium.pf2e.spells-srd.qOeBQyC1z7OScHvP]{锁迷宫}，**8环：** @UUID[Compendium.pf2e.spells-srd.Oj1PJBMQD9vuwCv7]{迷障术}"
+          "source": "**Cantrip:** @UUID[Compendium.pf2e.spells-srd.Item.EqdSKqr8Qj5TUhMR]{Approximate}, **1st:** @UUID[Compendium.pf2e.spells-srd.Item.pBevG6bSQOiyflev]{Befuddle}, **2nd:** @UUID[Compendium.sf2e.spells.CQb8HtQ1BPeZmu9h]{Stupefy}, **3rd:** @UUID[Compendium.pf2e.spells-srd.Item.fPlFRu4dp09qJs3K]{Mind of Menace}, **4th:** @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{Confusion}, **5th:** @UUID[Compendium.pf2e.spells-srd.Item.qxJE2iSJwPFLZrcK]{Belittling Boast}, **6th:** @UUID[Compendium.pf2e.spells-srd.Item.oCdcZ8EqoC1K0Drq]{Missed Cue}, **7th:** @UUID[Compendium.pf2e.spells-srd.Item.qOeBQyC1z7OScHvP]{Maze of Locked Doors}, **8th:** @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]{Quandary}",
+          "translation": "**戏法：** @UUID[Compendium.pf2e.spells-srd.Item.EqdSKqr8Qj5TUhMR]{估量术}，**1环：** @UUID[Compendium.pf2e.spells-srd.Item.pBevG6bSQOiyflev]{迷惑术}，**2环：** @UUID[Compendium.sf2e.spells.CQb8HtQ1BPeZmu9h]{愚者之思}，**3环：** @UUID[Compendium.pf2e.spells-srd.Item.fPlFRu4dp09qJs3K]{危惧心智}，**4环：** @UUID[Compendium.sf2e.spells.LiGbewa9pO0yjbsY]{困惑术}，**5环：** @UUID[Compendium.pf2e.spells-srd.Item.qxJE2iSJwPFLZrcK]{蔑视吹嘘}，**6环：** @UUID[Compendium.pf2e.spells-srd.Item.oCdcZ8EqoC1K0Drq]{失不再来}，**7环：** @UUID[Compendium.pf2e.spells-srd.Item.qOeBQyC1z7OScHvP]{锁迷宫}，**8环：** @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]{迷障术}"
         }
       ]
     },
@@ -4474,7 +4497,7 @@
     },
     "Terminus of Cataclysm": {
       "name": "灾劫终焉 Terminus of Cataclysm",
-      "description": "<p><strong>前置</strong> 能施放可造成伤害之元素法术或可造成酸性、寒冷、电击或毒素伤害之法术之NPC施法者</p><p><strong>触发</strong> 施法者完成一次精质循环。</p><hr /><p>施法者之魔法反映于其周围之世界，召唤一场灾劫以惩处其敌。</p><p><strong>循环1+ </strong>施法者创造一场可由其随心引导且力量渐增之灾劫。施法者在60尺内创造一个@Template[distance:15|type:burst]之灾劫。处于初始爆发区域内或在区域内结束回合的生物，每阶施法者可施法之最高阶法术承受1d6伤害。伤害类型须为施法者可用以满足此终焉动作前置之类型之一。施法者可每回合一次以免费动作维持此效果，将爆发移至60尺内另一位置。此外，施法者从下列效果中选择其一。</p><ul><li><p>区域为困难地形。</p></li><li><p>区域为有害地形，对穿过区域或在区域内开始回合之生物造成@Damage[@actor.level[acid]]{每等级1点伤害}（取施法者之等级）。</p></li><li><p>区域内所有生物@UUID[Compendium.pf2e.kingmaker-features.tWS8aMCyeGKcnFh1]{隐蔽}（且区域外所有生物对区域内之生物视为隐蔽）。</p></li></ul><hr /><p><strong>Foundry注</strong> 便利之伤害掷骰。</p><ul><li><p><em><strong>最高阶</strong></em> @Damage[max(1,(ceil(@actor.level/2)))d6[acid]]</p></li><li><p><em><strong>最高阶 - 1</strong></em> @Damage[(ceil(@actor.level/2) - 1)d6[acid]]</p></li><li><p><em><strong>最高阶 - 2</strong></em> @Damage[(ceil(@actor.level/2) - 2)d6[acid]]</p></li></ul>"
+      "description": "<p><strong>前置</strong> 能施放可造成伤害之元素法术或可造成酸性、寒冷、电击或毒素伤害之法术之NPC施法者</p><p><strong>触发</strong> 施法者完成一次精质循环。</p><hr /><p>施法者之魔法反映于其周围之世界，召唤一场灾劫以惩处其敌。</p><p><strong>循环1+ </strong>施法者创造一场可由其随心引导且力量渐增之灾劫。施法者在60尺内创造一个@Template[distance:15|type:burst]之灾劫。处于初始爆发区域内或在区域内结束回合的生物，每阶施法者可施法之最高阶法术承受1d6伤害。伤害类型须为施法者可用以满足此终焉动作前置之类型之一。施法者可每回合一次以免费动作维持此效果，将爆发移至60尺内另一位置。此外，施法者从下列效果中选择其一。</p><ul><li><p>区域为困难地形。</p></li><li><p>区域为有害地形，对穿过区域或在区域内开始回合之生物造成@Damage[@actor.level[acid]]{每等级1点伤害}（取施法者之等级）。</p></li><li><p>区域内所有生物@UUID[Compendium.pf2e.kingmaker-features.Item.tWS8aMCyeGKcnFh1]{隐蔽}（且区域外所有生物对区域内之生物视为隐蔽）。</p></li></ul><hr /><p><strong>Foundry注</strong> 便利之伤害掷骰。</p><ul><li><p><em><strong>最高阶</strong></em> @Damage[max(1,(ceil(@actor.level/2)))d6[acid]]</p></li><li><p><em><strong>最高阶 - 1</strong></em> @Damage[(ceil(@actor.level/2) - 1)d6[acid]]</p></li><li><p><em><strong>最高阶 - 2</strong></em> @Damage[(ceil(@actor.level/2) - 2)d6[acid]]</p></li></ul>"
     },
     "Effect: Channel Essence Leak": {
       "name": "效果：引渡精质泄露 Effect: Channel Essence Leak",
@@ -5143,7 +5166,7 @@
     },
     "Terrifier": {
       "name": "骇人者 Terrifier",
-      "description": "<p>层面具@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.22loipZM4KOOB7A6]{金刚怒目}技能专长。层面可将@UUID[Compendium.pf2e.spells-srd.sX2g6WFSQPNW9jzx]{跃迁步}作为内在原能戏法施放。</p>"
+      "description": "<p>层面具@UUID[Compendium.pf2e-team-plus-magic.sf2e-misc.22loipZM4KOOB7A6]{金刚怒目}技能专长。层面可将@UUID[Compendium.pf2e.spells-srd.Item.sX2g6WFSQPNW9jzx]{跃迁步}作为内在原能戏法施放。</p>"
     },
     "Archmage's Counter": {
       "name": "大法师反制 Archmage's Counter",

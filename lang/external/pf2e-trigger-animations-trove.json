@@ -1,0 +1,10 @@
+{
+  "pf2e-trigger-animations-trove": {
+    "module-settings": {
+      "force-trigger-refresh-menu": {
+        "label": "启用全部触发器",
+        "hint": "重新询问是否启用全部触发器。之前关闭过提示，或希望再次启用全部触发器时，可以使用此项。"
+      }
+    }
+  }
+}

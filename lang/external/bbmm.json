@@ -1,0 +1,9 @@
+{
+  "bbmm": {
+    "moduleManagement": {
+      "tagMgrActiveOnly": "仅显示已启用的模组",
+      "sysCompatMin": "此模组要求 {system} 系统版本至少为 {minimum}。当前版本为 {version}，请更新系统。",
+      "sysCompatMax": "此模组支持的 {system} 系统版本最高为 {maximum}。当前版本为 {version}。"
+    }
+  }
+}

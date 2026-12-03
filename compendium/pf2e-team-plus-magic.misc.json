@@ -84,7 +84,29 @@
     },
     "Directive of Guidance": {
       "name": "引导指令 Directive of Guidance",
-      "description": "<p>层面能很好地教导他人。它获得@UUID[Compendium.pf2e-team-plus-magic.misc.zSlBwwLCDeSQBSoi]{强化协助（宗教）}层面能力。</p>"
+      "description": "<p>层面能很好地教导他人。它获得@UUID[Compendium.pf2e-team-plus-magic.misc.zSlBwwLCDeSQBSoi]{强化协助（宗教）}层面能力。</p>",
+      "ruleTexts": [
+        {
+          "path": [
+            6,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The aspect's senses heighten. It gains an entropy sense as an imprecise sense with a range of 30 feet.",
+          "translation": "层面的感官变得敏锐。它获得30尺熵感，作为一种模糊感官。"
+        },
+        {
+          "path": [
+            8,
+            "value",
+            0,
+            "text"
+          ],
+          "source": "The aspect increases the area of its Psychopomp's Dirge to 60 feet.",
+          "translation": "层面将引魂使者之挽歌的范围扩大至60尺。"
+        }
+      ]
     },
     "Know Thy Magic": {
       "name": "识汝魔法 Know Thy Magic",
@@ -3038,7 +3060,7 @@
             0,
             "text"
           ],
-          "source": "The aspect’s spells are the same as an 8th-rank @UUID[Compendium.pf2e-team-plus-magic.journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{elemental aspect} with the same elemental trait as the empowered aspect.",
+          "source": "The aspect's spells are the same as an 8th-rank @UUID[Compendium.pf2e-team-plus-magic.journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{elemental aspect} with the same elemental trait as the empowered aspect.",
           "translation": "该层面的法术与 8 环@UUID[Compendium.pf2e-team-plus-magic.journals.JournalEntry.2ywfGZz3We3np1MB.JournalEntryPage.7uM4JwbEJVzFrkiH]{元素层面}的法术相同；该元素层面须与赋能层面具有相同的元素特征。"
         },
         {
@@ -5073,7 +5095,8 @@
       "description": "<p><strong>需求</strong> 层面通过擒拿束缚至少比其小一档之生物。</p><hr /><p>该生物@UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM]{束缚}至其@UUID[Compendium.pf2e.actionspf2e.SkZAQRkLLkmBQNB9]{逃脱}为止；层面可使用之前用于擒拿的肢体。同时只能以此方式占用一名生物。</p>"
     },
     "Collapse": {
-      "name": "崩塌 Collapse"
+      "name": "崩塌 Collapse",
+      "description": "<p><strong>触发</strong> 层面被一次打击重击命中</p><hr /><p>层面崩解成碎块，触发的打击视为普通成功。层面可以花费一个动作以站立姿态重新成形。在此之前，它处于@UUID[Compendium.pf2e.conditionitems.eIcWbB5o3pP6OIMe]{禁足}和@UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
     },
     "Archon": {
       "name": "圣使 Archon",

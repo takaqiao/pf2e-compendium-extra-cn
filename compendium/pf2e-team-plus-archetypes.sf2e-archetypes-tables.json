@@ -1,0 +1,182 @@
+{
+  "label": "变体+ 掷骰表（SF2e） Archetypes+ Tables",
+  "entries": {
+    "Expanded Wellspring Surges Table": {
+      "name": "扩展泉源涌动表 Expanded Wellspring Surges Table",
+      "description": "<p><em>提示：掷骰前请先选中一个指示物，以便公式正确取值。</em></p>",
+      "results": {
+        "0pWyeuvloadyhQfG": {
+          "description": "穿行诸界（传送）。你奔跑时，维度在你面前展开。你的速度获得 +10 尺状态加值，持续 3 轮。在此期间，你可以用一个具有专注特征的单动作传送到距离不超过你速度一半的空间。"
+        },
+        "0qb4CxPbgTfpIXzb": {
+          "description": "心灵播报（侦测、预言系、心灵）。你周围 30 尺内的所有人都能听见你的表层思绪，持续 1 分钟。"
+        },
+        "2AvF3WjKjYNarwUA": {
+          "description": "暴风雪（寒冷）。一场不合时令的暴风雪席卷而来。1 英里范围内的气温降至酷寒，持续 1 分钟。"
+        },
+        "2Mro8sK7JVrrSHey": {
+          "description": "耀眼光辉（光亮）。你放出如太阳般耀眼的光芒，照亮半径 60 尺的区域，使其处于明亮光照下，持续 1 分钟。"
+        },
+        "40e0fPA5NpBiV5Ps": {
+          "description": "演奏吧！乐队（听觉、幻术系）。接下来 1 分钟里，你所做的一切都会伴有呼应其情绪的管弦乐。你的交涉、威吓和表演检定获得 +2 状态加值，欺骗检定受到 –2 状态减值，部分运用隐秘技能的尝试几乎不可能成功。GM 可以酌情决定其他效果。"
+        },
+        "4JEos9AkwJUAFmii": {
+          "description": "诅咒蔓延（诅咒、死亡）。你身上浮现诅咒印记，并不断扩张。自第三次掷出本结果起，每次掷出时都必须进行 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)|basic:true]。若失败，你的生命值降至 0 并陷入濒死 2，大失败则陷入濒死 3。只有神明干预或祈愿术之类的效果才能移除这个诅咒。"
+        },
+        "4MN7aQgrYCz6jnut": {
+          "description": "灾厄锣鸣（听觉）。一声可怖的锣响传遍 1 英里半径。50 尺内的所有生物必须进行 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)]。失败者陷入 @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{耳聋}，持续 3 轮，大失败则持续 1 分钟。"
+        },
+        "5kE8fBRYeyYgVTFV": {
+          "description": "法术浪涌。立即从你的法术库中施放一个环级不高于涌动法术环级的法术。若你没有法术库却被迫引发泉源涌动，则从已准备的法术或天生法术中选择。所选法术的施法时间必须为 3 个动作或更少。"
+        },
+        "6DaNmbGxK44E6s2J": {
+          "description": "强制诚实。谎言忽然变得难以出口。你在 @Template[type:burst|distance:10] 内产生诚实之域。"
+        },
+        "8iOf3b5DQH1u4zZl": {
+          "description": "色彩反转。你的衣服、眼睛和头发呈现出相反的颜色，这一变化似乎会永久持续。你因此陷入呆滞，持续 1 分钟。"
+        },
+        "90KKZ6TnYFDE9q24": {
+          "description": "畸形变身（心灵、化形、变化系）。你变成某种与你的魔法有关的生物的夸张形象，持续 1 分钟。由 GM 决定是哪种生物。你的武器与无武装攻击伤害掷骰获得等于涌动法术环级的状态加值。变身期间，你每回合开始时必须进行 @Check[type:will|dc:resolve(@actor.attributes.spellDC.value)]，若失败则陷入 @UUID[Compendium.sf2e.conditions.Item.yblD8fOR1J8rDwEQ]{困惑}，直到你下回合开始。若大成功，你可以选择完全结束该效果，同时失去上述状态加值。"
+        },
+        "97Gz2tWFIXzoSEq7": {
+          "description": "荧光滋扰（幻术系、视觉）。彩光凝成许多蝙蝠、蜂鸟之类的微型飞行生物，从你身上飞出，掠过 @Template[type:cone|distance:30]。你和锥形区域内的所有生物都必须通过意志豁免，否则会 @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩} 1 分钟，大失败则先 @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{目盲} 1 轮，再目眩 1 分钟。"
+        },
+        "9BhXICi5AX7AJ4UR": {
+          "description": "反魔法脉冲（防护系）。涌动会尝试反制你和 @Template[type:burst|distance:10] 内每个生物身上各一个随机的生效中法术。"
+        },
+        "Bd6I56T3au5bPa1M": {
+          "description": "伤害过载。泉源之光在你血管中流淌。你施放的下一个法术，其伤害获得等于该法术环级的状态加值。"
+        },
+        "BrTr9Qw4DyZ2Ysn2": {
+          "description": "魔法眩晕。法术令你天旋地转。你和你身边 5 尺内的所有生物必须进行 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)]。失败者陷入 @UUID[Compendium.sf2e.conditions.Item.i3OJZU2nk64Df3xm]{笨拙 1}，持续 3 轮，大失败则持续 1 分钟。"
+        },
+        "DMAlMtV98BTmKxJm": {
+          "description": "狂风大作（气、塑能系）。@Template[type:emanation|distance:40] 内天气剧变，强风朝随机方向吹拂，持续 1 分钟。在区域内开始其回合的生物必须通过 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)]，否则会 @UUID[Compendium.sf2e.conditions.Item.j91X7x0XSomq8d60]{倒地}，大失败还会被推开 10 尺。你在涌动发生后立即进行此豁免。逆风移动时视为困难地形，逆风飞行时视为高等困难地形。"
+        },
+        "E9oBvl3oUSRrclW4": {
+          "description": "质量虹吸（变化系）。直到你下回合结束，@Template[type:emanation|distance:30] 内的生物和物体几乎失重。这些生物可以用陆上速度攀爬，向上 @UUID[Compendium.sf2e.actions.Item.d5I6018Mci2SWokk]{跳跃}时可以跳出平时水平跳跃的距离。"
+        },
+        "Fo2UzhnsgrteNsvp": {
+          "description": "时间错位。你周围的时间流速减慢，你的动作则加快。你获得 @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}，持续 3 轮。你可以用额外的动作快步或行走。"
+        },
+        "Gp1ewFrgADj4e5Pv": {
+          "description": "磁力牵引。你释放出一阵强烈的磁力脉冲。40 尺内所有身穿金属的生物必须通过 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)|basic:true]，否则会被迫向你靠近 10 尺。撞上你的生物受到 @Damage[(ceil(@actor.level/2))d4[bludgeoning]]。"
+        },
+        "GxV89TMM7xr91SNI": {
+          "description": "笑声不绝（情绪、心灵）。泉源让人忍不住窃笑。15 尺内的所有生物必须通过 @Check[type:will|dc:resolve(@actor.attributes.spellDC.value)]，否则直到各自下回合开始都无法使用反应。"
+        },
+        "HXSFhrm4sS2bWCFe": {
+          "description": "急速凝血（治疗、死灵系、正能量）。你的伤口以惊人的速度闭合。你获得等于涌动法术环级的快速治疗，持续 3 轮。"
+        },
+        "HhmWl8eu3A1rqSSi": {
+          "description": "正能量爆发（治疗、死灵系、正能量）。正能量向外迸发，使 @Template[type:burst|distance:20] 内的活物恢复相当于涌动 @Damage[(ceil(@actor.level/2))d8[vitality]] 的生命值。不死生物改为受到等量的正能量伤害，进行 @Check[type:will|dc:resolve(@actor.attributes.spellDC.value)|basic:true]。"
+        },
+        "I29JbRul3JXCTgOE": {
+          "description": "地狱之门。一扇传送门开启，一只等级不高于你的魔鬼出现在你身边 30 尺内，停留 1 分钟。它敌视除魔鬼以外的一切生物，每回合都会尽力攻击距它最近的生物。"
+        },
+        "LUFafiGNajvlWZa8": {
+          "description": "电弧迸发。闪电在你体内奔流，触碰你会很危险。在你下回合开始前，下一个触碰你或对你进行近战打击的生物必须进行 @Check[type:reflex|dc:resolve(@actor.attributes.spellDC.value)|basic:true]，否则会受到涌动的 @Damage[(ceil(@actor.level/2))d6[electricity]]。"
+        },
+        "NkfPL2pCXv2MIiYH": {
+          "description": "生命流失（死灵系）。涌动抽走你的生命力和力量。你陷入 @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失 1}和 @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{毁灭 1}，并陷入 @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭 2}，持续 1 分钟。"
+        },
+        "P1BVkAstcrRkRc9u": {
+          "description": "泉源浩劫。你吸收了泉源，泉源也吸收了你。接下来 1 分钟内，每当你的回合开始时都掷一次此表。再次掷出本结果则重掷。"
+        },
+        "PUAlo7FcecGAPIO4": {
+          "description": "空间扭曲（传送）。位面仿佛重新排列，120 尺内的所有生物随机交换位置。"
+        },
+        "PUfF7YPpOHhvTpHq": {
+          "description": "位面交叠。我们所在的位面与另一个位面重叠。@Template[type:burst|distance:20] 内所有方格都变成来自另一个位面的有害地形，造成 @Damage[(ceil(@actor.level/2))] 点伤害。"
+        },
+        "PZeAq0fqlI0vxOBu": {
+          "description": "冻结！（寒冷）寒冰流过你的血管，向四周迸射。你在 @Template[type:burst|distance:10] 内造成涌动的 @Damage[(ceil(@actor.level/2))d6[cold]]，进行 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)|basic:true]。你和豁免失败的生物速度受到 –10 尺状态减值，持续 1 轮。"
+        },
+        "QzHVc6Z0UG7hEgrx": {
+          "description": "熄灯（黑暗）。你的魔法激起一阵怪风，吹熄光源。涌动熄灭 @Template[type:emanation|distance:30] 内的非魔法光源，并尝试反制其中的魔法光源。反制环级等于涌动的法术环级。"
+        },
+        "RgBKuyOdti9K2Ec9": {
+          "description": "林木萌生（咒法系、植物）。一片森林从 @Template[type:emanation|distance:50] 内的地面冒出，使该区域成为困难地形。若你本来就身处森林或类似的植被茂密地带，则改为高等困难地形。"
+        },
+        "RuILCxoc1LFAvCBt": {
+          "description": "奇想飞扬。你施展魔法时也赐下飞行之力。区域内的生物获得 15 尺飞行速度，持续 3 轮。"
+        },
+        "SsDhW9lejFVoGMJ7": {
+          "description": "油滑失控。魔法反噬，油污四溅。你产生与 @UUID[Compendium.sf2e.spells.Item.Wu0xFpewMKRK3HG8]{油腻术}相同的效果，但区域改为以你为中心的 @Template[type:burst|distance:15]。"
+        },
+        "Tq7VIDFrWjdMznlb": {
+          "description": "突来大雨（塑能系、水）。水流从上方倾泻而下，扑灭 @Template[type:burst|distance:10] 内的非魔法火焰，并尝试反制其中的魔法火焰。"
+        },
+        "WfIsx3zTPVNYO7aX": {
+          "description": "大地震颤（土、塑能系）。@Template[type:emanation|distance:40] 内的大地震动。站在地表上的每个生物都必须立即通过 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)]，否则会 @UUID[Compendium.sf2e.conditions.Item.j91X7x0XSomq8d60]{倒地}。随后该地表成为困难地形，持续 1 分钟。"
+        },
+        "ZD9Sb4OYil3rHVGM": {
+          "description": "异语通晓。你能理解并说出原本不懂的语言。你受到 @UUID[Compendium.sf2e.spells.Item.SwUiVavHKMWG7t5K]{实言术}的影响，持续 1 分钟。"
+        },
+        "bpkH3abeOr7cUHz0": {
+          "description": "情绪混乱（情绪、惑控系、心灵）。涌动的魔法使矛盾的情绪一齐涌上你的心头。接下来 1 分钟内，你每回合开始时进行 @Check[type:flat|dc:11]。若成功，你的所有攻击掷骰、豁免检定和技能检定获得 +2 状态加值，若失败则改为受到 –2 状态减值。"
+        },
+        "dtopLfi8JIKsdJta": {
+          "description": "魔法爆炸（火）。你的法术伴随猛烈的爆炸。向法术区域中的生物释放 @Template[type:cone|distance:15]，造成涌动的 @Damage[(ceil(@actor.level/2))d6]，进行 @Check[type:reflex|dc:resolve(@actor.attributes.spellDC.value)|basic:true]。锥形始终朝向远离你的方向。"
+        },
+        "faJLWP6bAUAsbGKu": {
+          "description": "灌脑之音（预言系、心灵、非致命）。你的缪斯、神祇、先祖或其他合适存在的声音骤然占据你的心神。你必须进行 @Check[type:will|dc:resolve(@actor.attributes.spellDC.value)|basic:true]，并受到涌动的 @Damage[(ceil(@actor.level/2))d4[mental]]。若失败，你还会陷入 @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑 1}，大失败则陷入 @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑 2}。"
+        },
+        "fwzPdqeYkv9jZJ3U": {
+          "description": "时间涟漪。时间流转的顺序被改写，战斗次序随之改变。所有参战生物都必须重掷先攻，按新次序行动。<hr><p><strong>效果</strong>若须由掷先攻触发，此次不会触发。</p>"
+        },
+        "h80B8p5wJyg35iHU": {
+          "description": "强重力。你和附近的所有人都承受着极大的压力。你使 @Template[type:emanation|distance:30] 内的区域具有超重力位面特征。"
+        },
+        "j0UtjTBbgYAQh9LH": {
+          "description": "苍翠之握（咒法系、植物）。草木与藤蔓从 20 尺内的所有表面长出。区域内的生物陷入 @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}，除非它们通过 @Check[type:reflex|dc:resolve(@actor.attributes.spellDC.value)]。@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}的 DC 等于法术 DC。"
+        },
+        "jKvWhrW0UK7p3NQB": {
+          "description": "蝴蝶斗篷（幻术系）。成群的幻蝶环绕你，使你获得 @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}，持续 3 轮。你无法借此隐蔽躲藏或 @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{潜行}。"
+        },
+        "je40WcPwHyQyto0r": {
+          "description": "灵光乍现（治疗）。你顿感轻松，立即恢复 1 点聚能点。若聚能点已满，你改为获得 @Damage[(ceil(@actor.level/2))d4[vitality]]，持续 1 分钟。"
+        },
+        "k1l8WkQqpXZKdSdg": {
+          "description": "无影无踪（幻术系）。他们去哪儿了？区域内的生物陷入 @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{隐形}，持续 3 轮。结束隐形的条件与 2 环 @UUID[Compendium.sf2e.spells.Item.XXqE1eY3w3z6xJCB]{隐形术}相同。"
+        },
+        "krv6qfWOZtPGTEEJ": {
+          "description": "斑斓巨象。一头颜色奇特的 @UUID[Compendium.pf2e-anachronism.pathfinder-monster-core.Actor.1x0BdpVQLX7o3rrA]{大象}现身。除非受到惊吓，它对你既不亲近也无敌意。它现身时对所有生物态度冷淡，若遭攻击或挑衅，则会在逃离时尝试践踏途中的任何生物。"
+        },
+        "kyszshyfLK3PT4VV": {
+          "description": "双重泉源。你的魔法自行翻倍。掷此表两次并应用两次结果，若再次掷出本结果则重掷。"
+        },
+        "lkxoNC3sYSDwQytm": {
+          "description": "消融屏障（防护系）。能量形成一道屏障，随着区域内生物受到伤害而逐渐消融。@Template[type:burst|distance:40] 内的所有生物都获得对所有伤害的抗力，数值等于涌动法术环级的两倍，最多持续 1 分钟。每当一个生物用到此抗力，所有受影响生物的抗力值都减少 1。减至 0 时，对所有生物的效果同时结束。"
+        },
+        "mbTKYPFWL4xLr9n7": {
+          "description": "能量释放（塑能系）。原始能量在 @Template[type:burst|distance:10] 内爆发，涌动法术每环造成 @Damage[max(2, @actor.level/2)d6] 点伤害，进行 @Check[type:reflex|dc:resolve(@actor.attributes.spellDC.value)|basic:true]。"
+        },
+        "oSzXK31ZzJBkyrNg": {
+          "description": "娇小无害（变形、变化系）。你变成一只可爱的小动物。你受到 @UUID[Compendium.sf2e.spells.Item.gfPjmG6Fe6D3MFjl]{害兽形态}的影响，持续 1 轮，期间无法解除该法术。"
+        },
+        "qTFxtEPzR1f2aQug": {
+          "description": "恶臭（嗅觉）。你的法术散发出可怕的恶臭。区域内的生物必须进行 @Check[type:fortitude|dc:resolve(@actor.attributes.spellDC.value)]。失败者陷入 @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}，大失败则陷入 @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 2}。拥有嗅觉的生物在此豁免上受到 –1 状态减值。"
+        },
+        "qU0O0ihqsni60O4M": {
+          "description": "魔法复制（幻术系）。你制造出自己的一个幻象分身，持续 1 分钟。其效果如同 @UUID[Compendium.pf2e-anachronism.spells.Item.j8vIoIEWElvpwkcI]{镜影术}，但只有一个分身。"
+        },
+        "tld9CGA9k0Bf25iI": {
+          "description": "饰物风暴（幻术系）。与你的魔法相关的物品化作视觉幻象，在 @Template[type:burst|distance:40] 内落下如雨，持续 1 分钟，使区域内的生物获得 @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}。生物可以尝试识破这个幻象。"
+        },
+        "uqot7pMoGuKM9i46": {
+          "description": "恐怖色调（情绪、惑控系、恐惧、心灵）。20 尺内的所有生物都被强烈的恐惧笼罩，须进行 @Check[type:will|dc:resolve(@actor.attributes.spellDC.value)]。失败者陷入 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 1}，大失败则陷入 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 2}。"
+        },
+        "vQkyBNoHtHeT80m1": {
+          "description": "鳞甲。你的皮肤长出爬行动物般的鳞片。你的 AC 获得 +1 状态加值，持续 1 分钟。"
+        },
+        "wi8KIxsgoBSPmvWs": {
+          "description": "水晶柱。你身边 60 尺内升起 4 根直径 20 尺、高 30 尺的水晶柱，有可能将生物托至半空。"
+        },
+        "xxrJ260fzA0r6aJ6": {
+          "description": "自焚（火）。你浑身燃起烈焰，受到 @Damage[(ceil(@actor.level/2))[persistent,fire]]。"
+        }
+      }
+    }
+  }
+}

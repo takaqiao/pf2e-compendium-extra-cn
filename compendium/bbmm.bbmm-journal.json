@@ -1,0 +1,14 @@
+{
+  "label": "BBMM 使用手册",
+  "entries": {
+    "HlNgBs29jBCBnzbP": {
+      "name": "BBMM 模组管理器 Big Bad Module Manager",
+      "pages": {
+        "1mPrapuBoNRZTWXo": {
+          "name": "包含项与排除项管理器 Inclusion / Exclusion Manager",
+          "text": "<h3>⚠ 请谨慎使用此工具 ⚠</h3><p>详情见@UUID[Compendium.bbmm.bbmm-journal.JournalEntry.HlNgBs29jBCBnzbP.JournalEntryPage.XsS4wjBTXbMDeHpr]{隐藏设置}。</p><hr><p>*从 v0.7.0 起，包含项与排除项管理器已合并为一个工具。</p><h3>排除项</h3><ul><li><p>排除某个设置或模组后，所有导出和预设都会忽略它。</p></li><li><p>排除整个模组会排除它的所有设置！</p></li><li><p>排除项优先。即使把该模组的某个设置加入包含项，只要模组已被排除，该设置仍会被忽略。</p></li></ul><h3>包含项</h3><ul><li><p>将某个设置或模组加入包含项，可确保导出和预设都包含对应的设置。</p></li><li><p>默认已包含所有可见设置，无需再添加。重复添加也不会造成问题。详情见@UUID[Compendium.bbmm.bbmm-journal.JournalEntry.HlNgBs29jBCBnzbP.JournalEntryPage.XsS4wjBTXbMDeHpr]{隐藏设置}。</p></li><li><p>只有在<strong>非常确定</strong>要将某个模组的全部设置纳入导出或预设时，才建议包含整个模组。恢复某些隐藏设置可能导致数据丢失！详情见@UUID[Compendium.bbmm.bbmm-journal.JournalEntry.HlNgBs29jBCBnzbP.JournalEntryPage.XsS4wjBTXbMDeHpr]{隐藏设置}。</p></li></ul><h3>其他说明</h3><ul><li><p>设置文字显示为橙色时，表示该设置存储的数据较多，其中更可能含有不宜纳入导出或预设的内容。详情见@UUID[Compendium.bbmm.bbmm-journal.JournalEntry.HlNgBs29jBCBnzbP.JournalEntryPage.XsS4wjBTXbMDeHpr]{隐藏设置}。</p></li></ul>"
+        }
+      }
+    }
+  }
+}

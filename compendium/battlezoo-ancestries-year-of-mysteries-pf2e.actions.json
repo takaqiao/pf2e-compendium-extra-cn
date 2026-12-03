@@ -52,6 +52,22 @@
     "Venomous Strike": {
       "name": "毒液打击 Venomous Strike",
       "description": "<p><strong>频率</strong> 每天一次</p><hr><p><strong>效果</strong> 你挤出毒刺中的毒液，将其涂遍全身。在你的下个回合结束前，你的下一次成功徒手攻击额外造成1d6毒素伤害。此伤害的增量为1d6，首次在3级生效，此后每2级再增加一次。</p>"
+    },
+    "Spurn the Divine": {
+      "name": "拒斥神恩 Spurn the Divine",
+      "description": "<p><strong>触发</strong> 你要对一个神术效果进行豁免，尚未掷骰。</p><hr><p><strong>效果</strong> 你苦练多年，学会了抵御自己不愿承受的神力影响。在触发此反应的豁免，以及直到本回合结束前对抗神术效果的其他豁免中，你获得+2环境加值。如果效果来自那位你不愿侍奉的庇护者的信徒或仆从，加值提高至+3。在加值持续期间，若你对抗这类信徒或仆从的神术效果时豁免成功，则改为大成功。</p>"
+    },
+    "Panoptic Vision": {
+      "name": "全视 Panoptic Vision",
+      "description": "<p>你获得全域视野，直到你的下个回合开始。在此期间，你能看清四面八方，因此不会被夹击。</p>"
+    },
+    "Weep Fluids": {
+      "name": "渗出异液 Weep Fluids",
+      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>触发</strong> 一个生物以近战无武装攻击命中你、在你5尺内以近战武器攻击命中你，或将你活吞。</p><hr><p><strong>效果</strong> 你身上的突起渗出液体，令敌人作呕。该生物必须尝试一次@Check[fortitude|against:class-spell]豁免，DC为你的职业DC或法术DC，取较高者。若失败，它陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}。若大失败，则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}。如果触发此反应的攻击是噬咬、尖牙、喙、颚钳或其他用嘴咬你的无武装攻击，该生物此次豁免受到–2环境减值。如果它触发此反应的方式是将你活吞，此次豁免的环境减值改为–4。</p>"
+    },
+    "Gather Tentacles": {
+      "name": "聚拢触手 Gather Tentacles",
+      "description": "<p><strong>频率</strong> 每轮一次</p><hr><p><strong>效果</strong> 你将触手拢在一起，使自己的触及增加5尺，直到你的回合结束。你也可以让一条手臂脱落，把触及伸得更远。如果你这么做，你用这条手臂拿着的东西、绑在上面的东西，以及其他一切靠它使用的物品都会掉落。作为交换，直到你的回合结束，另一只手持用的任何武器的触及改为增加10尺，而非5尺。回合结束时，你的触及恢复正常，脱落的手臂也会归位。</p><hr><p><strong>特殊</strong> 如果你让一条手臂脱落，然后使用异怪之魂变体的伸展打击，则该次伸展打击的触及改为加倍，而非增加10尺。</p>"
     }
   },
   "folders": {
@@ -61,6 +77,8 @@
     "Serpentfolk": "蛇人 Serpentfolk",
     "Saurus": "蜥族 Saurus",
     "House Spirit": "家宅精灵 House Spirit",
-    "Will-o'-Wisp": "鬼火 Will-o'-Wisp"
+    "Will-o'-Wisp": "鬼火 Will-o'-Wisp",
+    "Xulgath": "地蜥人 Xulgath",
+    "Enigmites": "谜灵 Enigmites"
   }
 }

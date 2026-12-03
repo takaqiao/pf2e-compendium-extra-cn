@@ -1,0 +1,36 @@
+{
+  "label": "SF2e 召唤助手角色",
+  "entries": {
+    "Ember Doppelgänger": {
+      "name": "余烬二重身 Ember Doppelgänger",
+      "prototypeToken": "余烬二重身 Ember Doppelgänger",
+      "items": {
+        "1qc1Vhl6Z97ZTHqO": {
+          "name": "豁免和技能检定全部失败 Fails all Saving Throws and Skill Checks",
+          "description": "<p>所有豁免检定和技能检定均自动失败。</p>"
+        },
+        "AC5u7fzssFmCFjai": {
+          "name": "余烬行走 Ember Stride",
+          "description": "<p>当你施放该法术时，以及在后续轮次中每回合第一次维持该法术时，复制体行走至多30尺，并向至多30尺外的@Template[burst|distance:10]区域发射火焰。爆发区域内的每个生物受到@Damage[(@actor.level + 1)d6[fire]]点伤害，并进行一次@Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|basic]豁免，使用你的法术DC。</p>"
+        }
+      }
+    },
+    "Spiritual Guardian": {
+      "name": "灵能守卫 Spiritual Guardian",
+      "prototypeToken": "灵能守卫 Spiritual Guardian",
+      "items": {
+        "kDIGv6bgoG2cnPdC": {
+          "name": "与守卫互动 Guardian Interactions",
+          "description": "<p>生物可以穿过守卫占据的空间，但不能在其中结束移动。你和你的盟友可以与守卫形成夹击。守卫有50点生命值，只有在保护生物时才会失去生命值，且无法以任何方式恢复。除此以外，守卫没有生物通常具备的其他属性。</p>"
+        },
+        "ynO0YI1gIlDkhPBK": {
+          "name": "保护 Protect",
+          "description": "<p>守卫保护一个你选择的生物。每当该生物即将受到伤害时，若守卫与其邻接，守卫代替该盟友承受最初的@Damage[10[Protect Damage]]点伤害。此保护持续到你命令守卫攻击、命令它保护另一个生物，或守卫被摧毁为止。</p>"
+        }
+      }
+    }
+  },
+  "mapping": {
+    "prototypeToken": "prototypeToken.name"
+  }
+}

@@ -2,7 +2,117 @@
   "label": "指示物预览",
   "entries": {
     "Year of Mysteries Token Preview": {
-      "name": "谜团之年棋子预览 Year of Mysteries Token Preview"
+      "name": "谜团之年棋子预览 Year of Mysteries Token Preview",
+      "tiles": {
+        "17CyxPMg2l7fuB25": {
+          "name": "小鬼棋子 7 Imp Token 7"
+        },
+        "1vzV8216v5MjquQ7": {
+          "name": "谜灵 Enigmites"
+        },
+        "3FAigqpXfd10uS00": {
+          "name": "小鬼棋子 4 Imp Token 4"
+        },
+        "4HzzFlfODw6HA8j9": {
+          "name": "谜灵棋子 6 Enigmite Token 6"
+        },
+        "5b7Dv6C8VSVzFHcW": {
+          "name": "小鬼插画 2 Imp Art 2"
+        },
+        "5oVpNkzj78ZfZI9q": {
+          "name": "小鬼棋子 6 Imp Token 6"
+        },
+        "D2IEbQBTPVTwfkfO": {
+          "name": "谜灵插画 6 Enigmite Art 6"
+        },
+        "GGuvpyIXueKMftjB": {
+          "name": "小鬼棋子 3 Imp Token 3"
+        },
+        "GmI5BPkvk7EQJvmr": {
+          "name": "小鬼插画 5 Imp Art 5"
+        },
+        "LqqLjhVZuHfnsWG7": {
+          "name": "谜灵棋子 7 Enigmite Token 7"
+        },
+        "NbBHK5QEDPJhK9ER": {
+          "name": "小鬼棋子 7 Imp Token 7"
+        },
+        "NijQ2NtSwa73WD14": {
+          "name": "谜灵棋子 1 Enigmite Token 1"
+        },
+        "Or1SsMC25690ytXK": {
+          "name": "谜灵棋子 3 Enigmite Token 3"
+        },
+        "ST12hbF6i9tYqwJl": {
+          "name": "小鬼插画 4 Imp Art 4"
+        },
+        "TBoa466JuJjfG8JN": {
+          "name": "谜灵插画 4 Enigmite Art 4"
+        },
+        "VGnBvHJzDVGJHeOU": {
+          "name": "谜灵插画 7 Enigmite Art 7"
+        },
+        "ZN7UGxA5BmW5mqZ3": {
+          "name": "小鬼插画 6 Imp Art 6"
+        },
+        "Zdd7IRV9r4qmbo1N": {
+          "name": "小鬼插画 7 Imp Art 7"
+        },
+        "dkYXcbuaDWIWtVeA": {
+          "name": "小鬼插画 3 Imp Art 3"
+        },
+        "dqe2GWerOjUzg37K": {
+          "name": "谜灵棋子 4 Enigmite Token 4"
+        },
+        "ejBiL73kndF8tSsb": {
+          "name": "小鬼棋子 2 Imp Token 2"
+        },
+        "fZUoVYaU7dKTSvNB": {
+          "name": "小鬼插画 7 Imp Art 7"
+        },
+        "inMdxEPD7TlO92NV": {
+          "name": "小鬼 Imps"
+        },
+        "j65c2havL0eMMwi4": {
+          "name": "谜灵棋子 2 Enigmite Token 2"
+        },
+        "jiF5FMsbYFWFB24p": {
+          "name": "谜灵插画 2 Enigmite Art 2"
+        },
+        "kIk5w2FgPfFwVVoG": {
+          "name": "谜灵插画 3 Enigmite Art 3"
+        },
+        "lbAuy0my4dlGNNzf": {
+          "name": "小鬼插画 1 Imp Art 1"
+        },
+        "pNJcUIYJdlpuTvaA": {
+          "name": "谜灵插画 5 Enigmite Art 5"
+        },
+        "qOBCiZI6Q9M0oFKg": {
+          "name": "谜灵棋子 5 Enigmite Token 5"
+        },
+        "u8I5faFxonCPenTT": {
+          "name": "小鬼棋子 1 Imp Token 1"
+        },
+        "ubqU5GdxIs3WKeEL": {
+          "name": "谜灵插画 1 Enigmite Art 1"
+        },
+        "uuWcRMPRlDaPualV": {
+          "name": "小鬼棋子 5 Imp Token 5"
+        }
+      }
+    }
+  },
+  "mapping": {
+    "tiles": {
+      "path": "tiles",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name"
+      }
     }
   }
 }

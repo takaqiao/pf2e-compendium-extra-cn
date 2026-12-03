@@ -86,6 +86,15 @@ test('duplicate paths fail before returning partial item data', () => {
   assert.equal(system.requirements, 'One hand');
 });
 
+test('a known previous spelling still matches a saved item', () => {
+  const labels = [{path: ['rules', 0, 'label'], source: "Vessel's Protection", previousSource: 'Vessel’s Protection', translation: '宿主防护'}];
+  for (const label of ["Vessel's Protection", 'Vessel’s Protection', 'Custom Protection']) {
+    const system = {rules: [{key: 'FlatModifier', value: 1, label}]};
+    assert.equal(translateAdventuresItemText(system, labels).rules[0].label,
+      label === 'Custom Protection' ? label : '宿主防护');
+  }
+});
+
 test('the Babele patch leaves the normal description mapping out of its merge payload', () => {
   const system = {description: {value: 'Original prose'}, range: {value: '10 feet'}, rules: []};
   assert.deepEqual(adventuresItemTextPatch(system, [row(['range', 'value'], '10 feet', '10尺')]), {range: {value: '10尺'}});

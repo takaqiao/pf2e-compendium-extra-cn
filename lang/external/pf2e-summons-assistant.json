@@ -1,0 +1,14 @@
+{
+  "pf2e-summons-assistant": {
+    "module-settings": {
+      "necromancer": {
+        "thrall": {
+          "handle-thrall-charge": {
+            "name": "[死灵师] 自动应用奴仆冲锋效果",
+            "hint": "启用后，施放奴仆冲锋时，会将该法术的效果应用于你选定的第一个目标。"
+          }
+        }
+      }
+    }
+  }
+}

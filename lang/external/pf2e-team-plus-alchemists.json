@@ -1,0 +1,11 @@
+{
+  "PF2ETeamPlusAlchemists": {
+    "FieldVials": {
+      "salty": "咸味",
+      "sour": "酸味",
+      "sweet": "甜味",
+      "bitter": "苦味",
+      "umami": "鲜味"
+    }
+  }
+}

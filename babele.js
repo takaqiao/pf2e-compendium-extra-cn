@@ -6,6 +6,8 @@ import './scripts/team-plus-rule-text-register.mjs';
 import './scripts/team-plus-aspect-register.mjs';
 import './scripts/sog-851.mjs';
 import './scripts/sog-fields.mjs';
+import './scripts/sog-scene-embeds.mjs';
+import './scripts/year-of-mysteries-slug.mjs';
 
 const MODULE_ID = 'pf2e-compendium-extra-cn';
 const CHN_MODULE_ID = 'pf2e_compendium_chn';

@@ -1697,6 +1697,351 @@
     "Wriggle Out": {
       "name": "扭身脱困 Wriggle Out",
       "description": "<p>你的蛇形身体十分适合扭动脱身，摆脱束缚或限制。你对抗一切会擒拿或束缚你的效果时，豁免DC获得+1环境加值；所有逃脱或挤入检定也获得此加值。你还获得@UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{迅速挤入}技能专长，无需满足先决条件。</p>"
+    },
+    "Enigmatic Ascent": {
+      "name": "谜灵攀行 Enigmatic Ascent",
+      "description": "<p>凭借谜灵的身体构造，你爬得虽慢，却步步稳当。你可以把身上突出的牙齿当作岩钉，让流出的血液变得黏稠，用无数触手扣住岩壁上的着力点，或以其他方式发挥这副奇异身躯的本领。你获得10尺攀爬速度。</p>"
+    },
+    "Confounding Anatomy": {
+      "name": "怪异构造 Confounding Anatomy",
+      "description": "<p>你离奇反常的身体有时能抵挡本该重创你的攻击。一刀砍在硬化的血肉上便滑开了，一拳从体内的空腔穿过也没能伤到你。你的异形身躯总有出人意料之处。每当你受到重击时，尝试一次@Check[flat|dc:17]。成功则该重击变为普通命中。此效果与护命符文不叠加。</p><hr><p><strong>特殊</strong> 若你拥有超维构造专长，该专长赋予你的精准伤害抗力提高至等于你的等级。</p>"
+    },
+    "Grotesque Reprisal": {
+      "name": "怪躯反击 Grotesque Reprisal",
+      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>触发</strong> 一个生物成功擒拿你</p><hr><p>你的身体或许会渗出鲜血或毒脓，或许长满牙齿或触手。无论你有何种怪相，主动伸手抓你的对手都得吃上一番苦头。触发生物受到@Damage[floor((@actor.level -1)/2)d6[untyped]]伤害，具体效果取决于其对抗你的职业DC或法术DC（取较高者）的豁免结果。在11级时以及此后每2级，伤害提高1d6，最高在19级时达到10d6。若你是违理谜灵或多触谜灵，造成钝击伤害，对方进行@Check[reflex|against:class-spell]豁免。若你是遍齿谜灵，造成穿刺伤害，对方进行反射豁免。若你是全视谜灵，造成心灵伤害，对方进行@Check[will|against:class-spell]豁免。若你是涌血谜灵，造成酸蚀伤害，对方进行反射豁免。若你是疣生谜灵，造成毒素伤害，对方进行@Check[fortitude|against:class-spell]豁免。</p><hr><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害。它也可以选择让你打断其成功@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]的效果，以免受这次伤害。</p><p><strong>失败</strong> 该生物受到全额伤害。它也可以选择让你打断其成功擒拿的效果，以免受这次伤害。</p><p><strong>大失败</strong> 该生物受到全额伤害，且你打断其成功擒拿的效果。</p>",
+      "prerequisites": [
+        {
+          "value": "遍齿谜灵、违理谜灵、全视谜灵、涌血谜灵、多触谜灵或疣生谜灵传承"
+        }
+      ]
+    },
+    "Unfliching Stomach": {
+      "name": "铁胃 Unfliching Stomach",
+      "description": "<p>你闻惯了刺鼻的气味，也见惯了令人不安的仪式，因而十分耐得住身体上的不适，即使反胃也能很快缓过来。</p><p>你在对抗具有嗅觉特征的效果、避免陷入恶心状态，以及移除恶心状态的豁免中获得+2环境加值。如果你进行豁免是为了避免因具有嗅觉特征的效果而陷入恶心，该环境加值提高至+4。在受此加值影响的强韧豁免中，若你骰出成功，则改为大成功。</p>"
+    },
+    "Enigma Vessel": {
+      "name": "谜团之器 Enigma Vessel",
+      "description": "<p>你的心智承载着谜团的力量，凡间的魔法几乎不可能侵入其中，更无从理解其中奥妙。你在对抗心灵效果的豁免中获得+4状态加值。这层心灵屏障还会尝试反制一切侦测、揭示与探知效果。反制等级等于你等级的一半（向上取整），反制调整值取你的@Check[will|options:counteract]豁免调整值和你的@Check[spell|options:counteract]{法术DC – 10}中的较高者。若反制成功，该效果照常生效，但侦测不到任何与你及你随身物品有关的信息。例如，@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]仍能侦测区域内的其他魔法，但侦测不到你身上的任何魔法。</p>"
+    },
+    "Enigmatic Truths": {
+      "name": "谜灵真知 Enigmatic Truths",
+      "description": "<p>神秘的魔力从体内蔓延到你全身，让你领悟了隐藏在魔法背后的真相。选择一个3环异能法术和一个4环异能法术。两者都必须是常见法术或其他你有权选用的法术。你可以将这两个法术作为天生法术，每日各施放一次。</p>",
+      "prerequisites": [
+        {
+          "value": "谜灵秘法"
+        }
+      ]
+    },
+    "Enigmatic Grappler": {
+      "name": "谜灵擒拿手 Enigmatic Grappler",
+      "description": "<p>凭借谜灵的身躯，你无需用手也能擒拿敌人。你可以让身体以违背常理的方式扭曲，操纵自己的血液或身上赘生物渗出的体液，也可以动用身上长出的嘴、眼睛或触手。你在运动上受训（若你已在运动上受训，则改为在另一项自选技能上受训）。即使没有空闲手，你也可以用谜灵的身躯[[/act grapple]]生物。</p><hr><p><strong>特殊</strong> 若你是@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.heritages.Item.vyvWskEPjipydY1o]，你的牙齿无武装攻击获得擒拿特征。</p>"
+    },
+    "Xulgath Lore": {
+      "name": "地蜥人学识 Xulgath Lore",
+      "description": "<p>你成长的文化既看重信仰，也崇尚武艺。无论你遵从自幼受教的传统，还是将所学用于追求自己的目标，昔日习得的本领始终伴随着你。你在运动和宗教上的熟练度提升至受训。若你原本会自动在其中一项技能上受训（例如来自背景或职业），则改为在一项自选技能上受训。</p><p>你还获得额外学识技能专长，所选学识为地蜥人学识。</p>"
+    },
+    "Divine Blessing": {
+      "name": "神赐祝福 Divine Blessing",
+      "description": "<p>你深得所信神祇的赏识，祂如今允许你领受一些较小的祝福。选择一个1环神术法术，以及一个不高于2环的神术法术。这两个法术都必须是你有权选用的法术。你可以将这两个法术作为神术天生法术，每日各施放一次。</p>",
+      "prerequisites": [
+        {
+          "value": "神赐祷术"
+        }
+      ]
+    },
+    "Eye-Watering Stench": {
+      "name": "催泪恶臭 Eye-Watering Stench",
+      "description": "<p><strong>频率</strong> 每小时一次</p><hr><p>你从数个臭腺中喷出一股浓液，熏得30尺内一个目标感官失灵。对其AC进行一次远程攻击。若命中，这阵恶臭可能使目标@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}或恶心，具体取决于它对抗你的职业DC或法术DC（取较高者）的@Check[fortitude|against:class-spell]豁免结果。无论豁免结果如何，被命中的生物都会散发强烈的气味，持续1分钟，在此期间它获得你的体臭族裔能力的效果。</p><hr><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物目眩1轮。</p><p><strong>失败</strong> 该生物目眩1轮，并陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}。</p><p><strong>大失败</strong> 该生物目眩3轮，并陷入恶心1。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ]
+    },
+    "Expel Toxin": {
+      "name": "排出毒素 Expel Toxin",
+      "description": "<p><strong>需求</strong> 你处于恶心状态</p><hr><p>即使有人让你反胃，你也能很快缓过来，从令你作呕的物质中提取恶臭的毒素，释放到空气中。进行两次干呕检定以移除恶心状态。只要至少一次检定成功，你就会释放一团毒云。弥漫范围内的所有生物都必须进行一次@Check[fortitude|against:class-spell]豁免，对抗你的职业DC或法术DC（取较高者），失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}（大失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}）。弥漫半径以尺计，等于你移除的恶心状态值的10倍。例如，若你原本处于@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心3}，将其状态值降低2点至恶心1，则弥漫半径为20尺。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ]
+    },
+    "Enigmatic Magic": {
+      "name": "谜灵魔法 Enigmatic Magic",
+      "description": "<p>塑造你的谜团在你转化时留下了魔力的回响，仿佛留下了自己独有的指印或签名。随着这股力量开始渗入你的身体，你渐渐掌握了奇异的魔法。你获得一个自选的异能戏法，作为异能天生法术。所选戏法必须是常见异能戏法，或是其他你有权选用的异能戏法。与通常一样，你可以随意施放这个戏法，其环级会升至你等级的一半（向上取整）。</p>"
+    },
+    "Scent Artisan": {
+      "name": "调香巧匠 Scent Artisan",
+      "description": "<p>你运用气味的手法如此精妙，大多数生物只能靠言语或手势完成的事，你单凭气味就能办到。你可以借助气味来指挥动物、[[/act create-a-diversion]]、[[/act perform]]或指出位置。此时，动作获得嗅觉特征，取代听觉或视觉特征。以气味执行这些动作时，你进行的所有技能检定都获得+1环境加值。若你在对应技能上达到大师，该环境加值提高至+2。以气味演出时，你的气味还提供+1物品加值，在9级时提高至+2，17级时提高至+3。一般而言，若其他动作或能力允许使用者在听觉与视觉之间任选其一，你也可以用这种方式选择嗅觉。哪些能力适用，由GM作最终裁定。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ]
+    },
+    "Super-Metallic Serration": {
+      "name": "异金锯齿 Super-Metallic Serration",
+      "description": "<p>你吞食了具有神秘力量的金属，改变了牙齿上金属齿脊的成分，使它在对抗超自然生物时更为有效。从寒铁和银中选择一种。在判定弱点、抗力等效果时，你从族裔获得的噬咬打击视为由所选的贵金属制成。</p>",
+      "prerequisites": [
+        {
+          "value": "锯齿地蜥人传承或锯齿噬咬专长"
+        },
+        {
+          "value": "必须曾吞食过一块寒铁或银"
+        }
+      ]
+    },
+    "Esoteric Aegis": {
+      "name": "秘法庇护 Esoteric Aegis",
+      "description": "<p>种种秘奥之力都很难伤到谜团，而你也分得了这份韧性。你对酸蚀、力场、心灵、毒素、音波、精魂、命能和虚能伤害获得抗力5。</p>"
+    },
+    "Supress Stench": {
+      "name": "收敛恶臭 Supress Stench",
+      "description": "<p>你学会了掩盖天生的气味，在需要低调行事时避开旁人的注意。你迅速闭合臭腺并清洁身体，抑制体臭族裔能力的全部效果，直至你@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}、花费一个动作重新打开臭腺，或使用收敛恶臭以外任何以体臭族裔能力为先决条件的动作。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ]
+    },
+    "Dissociate": {
+      "name": "躯体离散 Dissociate",
+      "description": "<p><strong>频率</strong> 每10分钟一次</p><p><strong>触发</strong> 一名敌人以攻击对你造成重击。</p><hr><p>你的身体散开，变成一摊血水、一团赘生物、一堆牙齿和毛发、一团眼球、一堆肢体或一窝触手，再也看不出原貌。触发攻击仅造成普通命中的伤害。该次重击引发的其他效果照常发生。躯体离散期间，你处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态，唯一能做的事就是用交互动作把自己的身体拼起来。拼好后，你便不再措手不及，可以正常行动。</p>"
+    },
+    "Aggressive Tentacle": {
+      "name": "进击触手 Aggressive Tentacle",
+      "description": "<p>你的触手除了能帮其他肢体延伸触及，还能用来攻击敌人。你获得属于搏击武器组的触手无武装攻击，造成1d6钝击伤害，具有娴熟和擒拿特征。在5级时，你获得触手无武装攻击的重击专精效果。</p><hr><p><strong>特殊</strong> 若你拥有@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.feats.Item.BD5wzzaxpe1bHxVq]{谜灵擒拿手}专长，你的触手无武装攻击获得摔绊特征。</p>",
+      "prerequisites": [
+        {
+          "value": "多触谜灵传承"
+        }
+      ]
+    },
+    "Olfactory Communication": {
+      "name": "嗅觉交流 Olfactory Communication",
+      "description": "<p>你尤其擅长从气味中察知他人的情绪。当你进行察觉检定以[[/act sense-motive]]或辨别他人的情绪时，获得+1环境加值。面对试图向你说谎的生物时，你的察觉DC也获得+1环境加值。若你的察觉熟练度达到大师，这些加值提高至+2。面对气味不会随情绪变化的生物时，这些加值不适用，例如大多数构装体或虚体生物。</p>",
+      "prerequisites": [
+        {
+          "value": "灵嗅地蜥人"
+        }
+      ]
+    },
+    "Serrated Bite": {
+      "name": "锯齿噬咬 Serrated Bite",
+      "description": "<p>你牙齿上的锯齿富含铁质，比起刺穿，更擅长咬碎和切割。若你没有锯齿地蜥人传承，你获得属于搏击组的噬咬无武装攻击，造成1d6挥砍伤害，具有灵巧和娴熟特征。</p><p>若你拥有锯齿地蜥人传承，则改为使你的噬咬无武装攻击获得背刺和擒拿特征，并在5级时获得噬咬的重击专精增益。若你还会从其他来源获得重击专精增益，则每当你以传承赋予的噬咬造成重击时，可以在通常的搏击组重击专精效果和你传承赋予的持续流血伤害之间任选其一。</p>"
+    },
+    "Divine Miracle": {
+      "name": "神赐奇迹 Divine Miracle",
+      "description": "<p>你所信奉的神祇赐予你施展强大奇迹的能力，这样的恩典通常只留给祂最信任、最有建树的战斗祭司。选择一个不高于5环的神术法术和一个不高于6环的神术法术。这两个法术都必须是你有权选用的法术。你可以将这两个法术作为神术天生法术，每日各施放一次。</p>",
+      "prerequisites": [
+        {
+          "value": "神赐眷顾"
+        }
+      ]
+    },
+    "Divine Providence": {
+      "name": "神赐眷顾 Divine Providence",
+      "description": "<p>你得到所信神祇的眷顾，获赐了更强大的魔法。选择一个不高于3环的神术法术和一个不高于4环的神术法术。这两个法术都必须是你有权选用的法术。你可以将这两个法术作为神术天生法术，每日各施放一次。</p>",
+      "prerequisites": [
+        {
+          "value": "神赐祝福"
+        }
+      ]
+    },
+    "Enigmatic Secrets": {
+      "name": "谜灵秘法 Enigmatic Secrets",
+      "description": "<p>你体内神秘的魔力日益增长，翻涌间显露出更深的秘密与隐匿的法术。选择一个1环异能法术和一个2环异能法术。两者都必须是常见法术或其他你有权选用的法术。你可以将这两个法术作为天生法术，每日各施放一次。</p>",
+      "prerequisites": [
+        {
+          "value": "谜灵魔法"
+        }
+      ]
+    },
+    "Divine Orison": {
+      "name": "神赐祷术 Divine Orison",
+      "description": "<p>你所信奉的神祇准许你呼唤祂的名，并会赐下一道小小的祷术作为回应。选择一个常见神术戏法。你可以将其作为神术天生法术随意施放。</p>"
+    },
+    "Bizarre Barrage": {
+      "name": "怪躯齐射 Bizarre Barrage",
+      "description": "<p>谜灵独有的身体构造能让你发动远程无武装攻击。你获得一项无武装攻击，具体种类取决于你的传承。下列每种无武装攻击在重击时都有其独特效果，均不应用重击专精效果。</p><p><strong>遍齿：</strong>你获得飞牙无武装攻击，可以向敌人射出牙齿或尖刺。此攻击造成1d4穿刺伤害，具有投掷和多用钝击特征，射程增量为20尺。以穿刺伤害造成重击时，目标受到1d6持续流血伤害。此次流血伤害获得等于你攻击检定物品加值的物品加值。以钝击伤害造成重击时，目标须进行一次对抗你职业DC的@Check[fortitude|against:class]豁免，失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑1}。</p><p><strong>违理：</strong>你获得飞肢无武装攻击，可以出其不意地射出手指、手掌或其他身体部位。射出的部位之后会重新长出或飞回。此攻击造成1d4钝击伤害，具有背刺和投掷特征，射程增量为20尺。重击时，该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}，直到你的下个回合开始。</p><p><strong>全视：</strong>你获得眼波无武装攻击，可以从许多只眼睛中释放心灵波。此攻击造成1d4心灵伤害，射程增量为20尺。每次用眼波攻击时，你都可以选择是否让它获得非致命特征。眼波不易被掩体遮挡，目标对抗此攻击时，AC从掩体或盾牌获得的环境加值降低1。重击时，该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞1}，直到你的下个回合开始。</p><p><strong>涌血：</strong>你获得酸血无武装攻击，可以操纵自己的血液飞向敌人。此攻击造成1d4酸蚀伤害，具有拆毁特征，射程增量为20尺。重击时，该生物受到1d6持续酸蚀伤害。此次酸蚀伤害获得等于你攻击检定物品加值的物品加值。</p><p><strong>多触：</strong>你获得飞掷触手无武装攻击，可以向敌人掷出触手。此攻击造成1d4钝击伤害，具有投掷特征，射程增量为20尺。命中时，该生物的各项速度受到–5尺环境减值，持续1轮。若其速度已受到环境减值，则改为受到等于你武器伤害骰数量的额外伤害。重击时，触手缠住该生物，使其各项速度受到–15尺环境减值，直到它用一个交互动作移除触手或经过[[/gmr 1d4 #rounds]]{1d4轮}，以先发生者为准。即使该生物的速度原先没有环境减值，它也会受到飞掷触手的额外伤害。</p><p><strong>疣生：</strong>你获得喷液无武装攻击，可以从身上的突起中喷出体液。此攻击造成1d4毒素伤害，具有多用酸蚀特征，射程增量为20尺。重击时，该生物须进行一次对抗你职业DC的@Check[fortitude|against:class]豁免，失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}。</p><hr><p><strong>特殊</strong> 若你拥有@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.feats.Item.eMzloxVmgLSiWkjf]{第二重奥秘}专长，还会获得第二项传承对应的远程无武装攻击。</p>",
+      "prerequisites": [
+        {
+          "value": "遍齿谜灵、违理谜灵、全视谜灵、涌血谜灵、多触谜灵或疣生谜灵传承"
+        }
+      ]
+    },
+    "Hyperdimensional Anatomy": {
+      "name": "超维构造 Hyperdimensional Anatomy",
+      "description": "<p>常规几何无法完全解释你的身体构造。重塑你的谜团在你身上留下了一些超维结构，因此猛烈或精准的打击落在你身上时，往往不如别人想象的那样有效。你对重击与精准伤害获得等于你等级一半的抗力。此抗力最多只能将一次重击的伤害降至该攻击普通命中时应造成的伤害。例如，你在16级时从超维构造获得抗力8。若你受到一次重击，骰出的6点伤害翻倍至12点，则此抗力只能将伤害降至6点，而无法将其降至4点。</p>"
+    },
+    "Enigmite Lore": {
+      "name": "谜灵学识 Enigmite Lore",
+      "description": "<p>你理解封存在自己血肉中、令人不安的秘密。你在威吓和神秘上的熟练度提升至受训。若你原本会自动在其中一项技能上受训，则改为在一项自选技能上受训。你还获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}通用专长，所选学识为谜灵学识。</p>"
+    },
+    "Unnatural Resilience": {
+      "name": "超常韧性 Unnatural Resilience",
+      "description": "<p>现实之外的存在改造过你的身体，现实中的危险也就难以在你身上久留。你进行纯骰检定以移除持续酸蚀、流血、火焰或毒素伤害时，DC 从 15 降至 10（若获得特别有效的协助，则从 10 降至 5）。</p><hr><p><strong>特殊</strong> 如果你是@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.heritages.Item.FAhIcRqxKZUGnvS2]，而且希望持续流血伤害继续生效，你可以选择忽略超常韧性对该持续流血伤害 DC 的调整。</p>"
+    },
+    "Concentrate Stench": {
+      "name": "凝聚恶臭 Concentrate Stench",
+      "description": "<p><strong>频率</strong> 每小时一次</p><hr><p>你的体味大概永远也不会像玫瑰那样芬芳，但要驱赶敌人时，你倒能放出一团令人作呕的臭气。你朝四周的空气释放一团恶臭物质，形成 30 尺灵光。你可以维持该灵光至多 1 分钟。生物进入灵光或在灵光内开始其回合时，必须尝试一次@Check[fortitude|against:class-spell]豁免，DC 取你的职业 DC 或法术 DC 中较高者。失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}。大失败时，只要该生物仍然恶心，它还会陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢 1}。豁免成功或从恶心状态中恢复的生物，暂时对所有恶臭灵光免疫 1 分钟。</p><hr><p><strong>特殊</strong> 使用凝聚恶臭后，你必须先花 10 分钟彻底清洗自己，才能再次使用收敛恶臭。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ],
+      "selfEffectName": "灵光：凝聚恶臭 Aura: Concentrate Stench"
+    },
+    "Repulsive Taste": {
+      "name": "令人作呕的滋味 Repulsive Taste",
+      "description": "<p>你的皮肤涂满了臭腺的分泌物，足以让胆敢下口的生物望而却步。活物用嘴进行攻击检定并命中你时，必须尝试一次@Check[fortitude|against:class-spell]豁免，DC 取你的职业 DC 或法术 DC 中较高者，失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}，大失败则陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 2}。只要你还活着并留在吞下你的生物体内，它每个回合结束时都必须进行该豁免并承受 –2 环境减值，失败便会陷入恶心。</p>",
+      "prerequisites": [
+        {
+          "value": "体臭族裔能力"
+        }
+      ]
+    },
+    "Telepathy": {
+      "name": "心灵感应 Telepathy",
+      "description": "<p>你能用心灵感应与其他生物交流。你获得范围 30 尺的心灵感应。只要双方有共通的语言，你就能在此范围内与任何生物进行心灵交流。你并不能借此窥探对方的想法或与他人的交谈，能传达的信息也不比正常说话更多。</p><p>到 17 级时，你的心灵感应范围增至 100 尺。</p>"
+    },
+    "Animal Guise": {
+      "name": "动物伪装 Animal Guise",
+      "description": "<p>你能把整个身体压缩成一只微型动物，无限期地维持这个形态，也能解除变化，让血肉猛然向外膨胀，恢复原形。你的动物形态是一只特定的微型陆生动物。它的样貌独一无二，每次变化都一样。你可能仍带有一些泄露谜灵本性的特征，比如一撮血红的毛、多出的一只眼睛或格外锋利的牙齿，也可能与同种动物毫无分别。就欺骗技能的@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{乔装}动作而言，使用动物伪装视为制作伪装，但仅限于变成你的这一形态。在此微型动物形态下，你获得@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]的数据。你可以无限期地保持该形态，再次使用本动作即可变回真身。</p>"
+    },
+    "dUC10iiFlxxy9qtu": {
+      "name": "匿形无踪 Go Unseen",
+      "description": "<p>你喜欢藏在他人的视线之外，让别人吸引注意，自己则悄然行动。你或许会用这份能力帮助身边的人，始终不让他们发觉，也可能只对敌人隐去身形，一直警醒地守护他人。你每小时可以将@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]作为原能天生法术施放一次。施放时，你可以选择让法术正常生效，也可以改变法术，让孩子以及任何你曾视为家人的人（例如近亲或队友）依然看得见你。</p>"
+    },
+    "Metallize Scales": {
+      "name": "金属鳞片 Metallize Scales",
+      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>需求</strong> 你必须有一块可供吃下的铁块（市价 1 银币）</p><hr><p>有些地蜥人咀嚼金属，让金属融入牙齿，而你找到了将其融入鳞片的方法。你使用交互动作取出并吃下一块铁，鳞片便会暂时变得坚如钢铁，每受一次攻击就剥落一些。你获得对物理伤害（精金除外）的抗力 9，持续 10 分钟。每当该抗力生效一次，抗力值就降低 1。若会因此降到 0，效果便提前结束。</p>",
+      "selfEffectName": "效果：金属鳞片 Effect: Metallize Scales"
+    },
+    "Second Mystery": {
+      "name": "第二重奥秘 Second Mystery",
+      "description": "<p>谜团的谋划曲折诡谲，鲜少只走一步。你的变化也是如此，或许那个谜团早已为你下一阶段的演化做好了打算。保留你原有的传承，并额外获得一个你尚未拥有的谜灵传承。</p>"
+    },
+    "Pierce Night's Mysteries": {
+      "name": "洞穿暗夜之谜 Pierce Night's Mysteries",
+      "description": "<p>你已经能在黑暗中视物，长夜、地下隧道，甚至不见天日的异能领域，在你眼里都能揭开神秘面纱。你获得黑暗视觉。</p>",
+      "prerequisites": [
+        {
+          "value": "昏暗视觉"
+        }
+      ]
+    },
+    "Mortal Guise": {
+      "name": "凡人伪装 Mortal Guise",
+      "description": "<p>你能让身体恢复原本的凡人模样。只要你把旧日的形体当成伪装，用它骗过旁人，让他们以为一切照旧，你就不会像大多数谜灵那样，对自己的旧貌产生本能的厌恶。</p><p>你呈现的类人生物形态就是你原来的模样，属于你成长之地广泛分布的一个常见类人族裔（通常是人类）。它看上去就像你的谜灵形态褪去了变化留下的一切痕迹，每次变身都一样。就欺骗技能的乔装动作而言，使用凡人伪装视为制作伪装，但仅限于变回你原有的模样。你可以无限期地保持这个形态，再次使用本动作即可变回谜灵真身。</p>"
+    },
+    "Thoughts Best Left Undisturbed": {
+      "name": "莫扰其心 Thoughts Best Left Undisturbed",
+      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>触发</strong> 一个生物对你使用了接触你心智的心灵效果。这包括心灵法术和魔法能力。与人交往时产生的心灵效果（如@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]）不在此列。由 GM 判定哪些心灵效果符合条件。</p><hr><p>你的心智曾接触过一个谜团，那是来自现实之外的危险神祇。其他生物探入你的心智时总有几分危险，因为它们可能会触及谜团留下的联系。触发生物受到@Damage[ceil((@actor.level +2)/2)d8[mental]]伤害。它必须进行一次@Check[will|against:class-spell]豁免，DC 取你的职业 DC 和法术 DC 中较高者，具体效果取决于豁免结果。在 11 级和此后每 2 级，伤害增加 1d8，最高在 19 级时达到 11d8。</p><hr><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害。</p><p><strong>失败</strong> 该生物受到全额伤害并陷入@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑 1}。这可能使它在自己的回合内陷入震慑。若其本回合仍有动作剩余，则在结算完触发效果后，立即应用通常在生物回合开始、获得动作时才生效的震慑效果。</p><p><strong>大失败</strong> 如同失败，且你不受触发效果影响（该效果仍会发生，也可能影响其他生物）。</p>"
+    },
+    "Undying Pawn": {
+      "name": "不死棋子 Undying Pawn",
+      "description": "<p>只要创造你的谜团还用得着你，祂就会设法把这颗钟爱的棋子重新摆回棋盘。你死亡时，只要创造你的谜团尚未用完你这颗棋子（通常都是如此，至于祂的计划是否完成、何时完成，由 GM 决定），你便可以允许祂的力量将你的尸体化作无形的意识容器，飘荡于现实之外的领域，装备则留在原地，供盟友收拾。此时你已身死，因此做出决定的是你的灵魂。除非你认为会有盟友很快将你复活，否则你通常都会同意。如果你选择化作无形的意识容器，你的身体就会在谜团方便让你重返棋局的地点重塑。这通常是冒险途中一个便于和盟友会合、取回装备的地方。GM 可以选择有趣或富有戏剧性的时间和地点让你归来。你或许会出现在某间密室，或某个藏有谜团希望你找到的知识的地方，从而发现一个秘密。即使一直没有这样的机会，你也一定会在[[/gmr 1d4 #days]]{1d4 天}内归来。届时你会完全恢复健康，身穿一套朴素的衣服。</p><p>你每 29 天只能通过不死棋子安全地死而复生一次。据学者所知，这条奇怪的限制与复生的日子有关，必须等到前十个质数的日子都过去。若你在这段时间内再次死亡，每少经过一个质数日，谜团需消耗的力量便会成倍递增（第 23 至 28 天需耗费平时的 10 倍，第 19 至 22 天为 100 倍，以此类推）。除非你对其计划至关重要，且离达成祂的心愿只差一步，否则大多数谜团都不愿付出这等代价。</p>"
+    },
+    "Reaching Tentacles": {
+      "name": "长伸触手 Reaching Tentacles",
+      "description": "<p>你的触手又多又长，能伸得比平常更远。你@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.actions.Item.hsSd0fpilCsHALsF]{聚拢触手}时，触及范围原本增加 5 尺，若脱落一条手臂则增加 10 尺。现在这两种情况下触及范围分别增加 15 尺和 25 尺，持续至你的回合结束。</p>",
+      "prerequisites": [
+        {
+          "value": "多触谜灵传承"
+        }
+      ]
+    },
+    "Shattering Serration": {
+      "name": "破甲锯齿 Shattering Serration",
+      "description": "<p>你吞食了精金这种星金属，重塑了牙齿上的金属棱脊，使其几乎坚不可摧。你从族裔获得的噬咬打击视为精金。</p>",
+      "prerequisites": [
+        {
+          "value": "锯齿地蜥人传承或锯齿噬咬专长"
+        },
+        {
+          "value": "必须吃过一块精金"
+        }
+      ]
+    },
+    "Echoes of the Collapse": {
+      "name": "大崩塌的回响 Echoes of the Collapse",
+      "description": "<p><strong>频率</strong> 每天一次</p><hr><p>没人知道究竟是什么引发了大崩塌。不论当初的起因是什么，它或许已经与你建立了联系。你获得了引发局部地震的能力。地震的区域为以你为中心的@Template[emanation|distance:30]，持续 1 轮。它会产生@UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]法术所列的地面震动、裂隙和坍塌效果。</p>"
+    },
+    "Collapsible Body": {
+      "name": "柔缩之躯 Collapsible Body",
+      "description": "<p>你的身体曾被谜团依其意志捏塑、扭曲，早已没有真正固定的形体。需要穿过窄缝时，你可以轻易把自己挤压成合适的形状。你可以在@UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{挤入}时以全速移动。</p><hr><p><strong>特殊</strong> 若你的体型为中型或更大，且拥有@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.heritages.Item.7mjRNCdkuMRmku1m]传承，你还可以挤入通常只有比你小一个体型类别的生物才能挤入的空间（例如，中型生物通常可以视为小型生物挤入）。</p>"
+    },
+    "Ominous Visions": {
+      "name": "不祥异象 Ominous Visions",
+      "description": "<p>自幼，你便时常在梦中看见诡异难解的异象。你也许知道或猜到是哪股超自然力量送来了异象，例如给你起名的战斗祭司所侍奉的神祇，也可能对它的来源一无所知。</p><p>这些异象常令人不安，但你不得不承认，它们确实曾预警了迫近的危险。通常只有当次日可能遭遇重大危险，例如将要出外冒险时，你才会在夜里看见异象。在安全之处度过的寻常休整日，一般不会出现异象。醒来时，梦中景象会凝成一个不祥的词语，在你脑海中回响。词义虽然晦涩，却与你在接下来 24 小时内可能遇上的某个主要威胁有关。例如，若 GM 安排了一场狮鹫伏击，可能会给出“羽毛”“扑击”或“天空”这样的词。对通常的异象而言，“鹰”“狮子”或“狮鹫”都过于直白。</p>"
+    },
+    "Apostate's Bulwark": {
+      "name": "弃信者的壁垒 Apostate's Bulwark",
+      "description": "<p>你早已习惯拒绝魔族及其他邪恶存在蛊惑人心的低语，如今即使在睡梦中，也会本能地抵御神术的影响。你对抗神术效果的所有豁免检定获得 +1 环境加值。你使用拒斥神恩反应，对抗神术效果的豁免检定掷出成功时，改为获得大成功的结果，即使你对抗的并非那位你不愿侍奉的庇护者的仆从或信徒，也同样如此。使用拒斥神恩时，如果神术效果来自那位庇护者的仆从或信徒，且你对抗该效果的豁免检定掷出大失败，则改为失败。</p>",
+      "prerequisites": [
+        {
+          "value": "弃信地蜥人传承"
+        }
+      ]
+    },
+    "Ever Vigilant": {
+      "name": "时刻警觉 Ever Vigilant",
+      "description": "<p>即使你没有特意留心每只眼睛看到的景象，也只有真正强大的敌人才能避开你的目光。等级小于或等于你的生物无法夹击你，即使你尚未花费动作获得全域视野也是如此。</p>",
+      "prerequisites": [
+        {
+          "value": "全视谜灵传承"
+        }
+      ]
+    },
+    "Abundant Flesh": {
+      "name": "增生血肉 Abundant Flesh",
+      "description": "<p>你的肉体蠕动变形，长出大团额外的血肉，四肢变得又细又长，甚至整个身体都可能随之膨大。选择本专长时，你可以决定是否长成大型体型。无论怎样选择，你的触及范围都会从 5 尺增至 10 尺，近战伤害获得 +2 状态加值，并永久陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙 1}。你可以使用一个具有专注特征的单动作，在一阵令人作呕的湿黏声中把身体压缩回去，压制增生血肉的所有效果，直到你用相同的动作重新膨胀至完整体型。延长触及范围、提供额外伤害和使你笨拙都来自增生血肉的同一效果。因此，任何能减轻或移除笨拙状态效果的事物也会使你失去其余好处，持续时间相同。</p>",
+      "prerequisites": [
+        {
+          "value": "体型为小型或中型"
+        }
+      ]
+    },
+    "Enigmatic Transcendence": {
+      "name": "谜灵超脱 Enigmatic Transcendence",
+      "description": "<p>你体内的神秘魔力已经突破现实的界限，使你的魔法得以更进一步。选择一道 5 环和一道 6 环异能法术。所选法术必须是常见法术，或你有许可使用的其他法术。你每天可以将这两道法术各作为天生法术施放一次。</p>"
+    },
+    "Insidious Critical": {
+      "name": "侵体重击 Insidious Critical",
+      "description": "<p>你最强大的谜灵无武装攻击会把你身体的一小部分留在敌人体内，侵蚀对方。敌人的下场总是颇为难受。当你以先决条件所列的传承或专长赋予的无武装攻击造成重击时，额外造成 1d4 持续伤害，其类型取决于所用的无武装攻击，见下文。该持续伤害与重击专精或专长本身造成的持续伤害叠加（例如，酸血重击造成的持续酸蚀伤害等于 1d6 加上 1d4，再加上攻击检定的物品加值）。</p><p><strong>酸血：</strong>持续酸蚀伤害</p><p><strong>眼波：</strong>持续心灵伤害</p><p><strong>喷液：</strong>持续毒素伤害</p><p><strong>飞肢、飞掷触手、触手：</strong>持续钝击伤害</p><p><strong>飞牙、牙齿：</strong>持续流血伤害</p>",
+      "prerequisites": [
+        {
+          "value": "遍齿谜灵传承、进击触手或怪躯齐射"
+        }
+      ]
+    },
+    "Multitalented Warrior-Priest": {
+      "name": "多才的战斗祭司 Multitalented Warrior-Priest",
+      "description": "<p>磨练了各式各样的其他本事之后，你决心加深族裔与神祇之间的联系。无论你是否真心想走上战斗祭司的道路，其他地蜥人都很可能会指望你来领导他们。选择并获得神卫入门或牧师入门专长。你必须满足所选专长的常规先决条件，但即使通常需要先从当前变体中再取得若干专长才能选择另一项入门专长，你依然能获得它。</p>"
+    },
+    "Ominous Prophet": {
+      "name": "不祥先知 Ominous Prophet",
+      "description": "<p>在梦中联络你的存在有更宏大的计划要你参与，于是透露给你更多隐晦的暗示与警告。异象中的警告由单个词变为更长的线索，可能是一首神秘的诗、一句谚语、一个陈述或一个问题。线索依然含蓄，但那个奇异的存在有意用它来引导你走向自己期望的方向。即便初见异象时难解其意，你通常也能在关键时刻领悟，至少事后回想时能明白其中含义。</p>",
+      "prerequisites": [
+        {
+          "value": "不祥异象"
+        }
+      ]
+    },
+    "Unparalleled Stench": {
+      "name": "无双恶臭 Unparalleled Stench",
+      "description": "<p>你的臭腺以超自然的速度重新蓄满分泌物，几乎无须准备就能再度发动嗅觉攻势。你每 10 分钟可以使用一次恶臭能力。</p>",
+      "prerequisites": [
+        {
+          "value": "凝聚恶臭"
+        }
+      ]
+    },
+    "Canny Merchant": {
+      "name": "精明商贩 Canny Merchant",
+      "description": "<p>你擅长淘到便宜货，也懂得如何把货物卖给来自不同族裔和文化的人。你的交涉达到受训。如果你原本就会自动获得交涉受训（例如来自背景或职业），则改为自选一项技能达到受训。你还学会两门新语言，从本地广泛使用的常见或罕见语言中选择。此外，你获得二道贩子技能专长。</p>"
     }
   },
   "folders": {
@@ -1714,7 +2059,9 @@
     "House Spirit": "家宅精灵 House Spirit",
     "Will-o'-Wisp": "鬼火 Will-o'-Wisp",
     "Mushie": "蘑菇人 Mushie",
-    "Kushtaka": "陆獭人 Kushtaka"
+    "Kushtaka": "陆獭人 Kushtaka",
+    "Enigmite": "谜灵 Enigmite",
+    "Xulgath": "地蜥人 Xulgath"
   },
   "mapping": {
     "prerequisites": {
@@ -1724,6 +2071,7 @@
       "mapping": {
         "value": "value"
       }
-    }
+    },
+    "selfEffectName": "system.selfEffect.name"
   }
 }

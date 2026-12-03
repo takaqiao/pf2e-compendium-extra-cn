@@ -100,6 +100,30 @@
     "Effect: Invigorating Victory": {
       "name": "效果：振奋胜利 Effect: Invigorating Victory",
       "description": "<p>你获得等于自身等级一半的临时生命值，持续1分钟。</p>"
+    },
+    "Aura: Concentrate Stench": {
+      "name": "灵光：凝聚恶臭 Aura: Concentrate Stench",
+      "description": "<p>生物进入灵光或在灵光范围内开始自己的回合时，必须尝试一次@Check[fortitude|against:class-spell]豁免，DC为你的职业DC或法术DC，取较高者。若失败，它陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}。若大失败，则在恶心期间还会陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}。若生物豁免成功或从恶心状态中恢复，它暂时免疫所有恶臭灵光，持续1分钟。</p>"
+    },
+    "Effect: Panoptic Vision": {
+      "name": "效果：全视 Effect: Panoptic Vision",
+      "description": "<p>由@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.actions.Item.N2Y5uMG8DRlkJs4E]{全视}赋予</p><p>你获得全域视野。</p>"
+    },
+    "Effect: Entangling Tentacles (Critical)": {
+      "name": "效果：纠缠触手（重击） Effect: Entangling Tentacles (Critical)",
+      "description": "<p>由@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.feats.Item.W3R3XkJrnGob7TSV]{怪躯齐射}赋予</p><p>你的所有速度都受到–15尺环境减值。</p>"
+    },
+    "Effect: Sanguine Enigmite": {
+      "name": "效果：涌血谜灵 Effect: Sanguine Enigmite",
+      "description": "<p>由@UUID[Compendium.battlezoo-ancestries-year-of-mysteries-pf2e.heritages.Item.FAhIcRqxKZUGnvS2]{涌血谜灵}赋予</p><p>你的武器和无武装攻击伤害掷骰获得环境加值，每颗武器伤害骰提供+1加值。</p>"
+    },
+    "Effect: Metallize Scales": {
+      "name": "效果：金属鳞片 Effect: Metallize Scales",
+      "description": "<p>你用交互动作取出并吞下一块铁。你的鳞片暂时变得坚如钢铁，每次受到攻击时都会片片剥落。你获得对物理伤害（精金除外）的抗力9，持续10分钟。每次应用此抗力后，其数值降低1。如果这会使抗力降至0，效果便提前结束。</p>"
+    },
+    "Effect: Entangling Tentacles": {
+      "name": "效果：纠缠触手 Effect: Entangling Tentacles",
+      "description": "<p>由@UUID[Compendium.battlezoo-ancestries-enigmites-pf2e.feats.Item.W3R3XkJrnGob7TSV]{怪躯齐射}赋予</p><p>你的所有速度都受到–5尺环境减值。</p>"
     }
   }
 }
