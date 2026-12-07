@@ -407,6 +407,16 @@ export function createAdventuresPresentation({game, data, fromUuid = globalThis.
     }
   }
 
+  // PF2e Dailies renders each row of the Not Them daily (registered as module.adventuresplus-not-them)
+  // as <label data-row> followed by its <select>; the label is the fixed English "Ally".
+  function dailies(app, root) {
+    if (!String(app.id).startsWith('pf2e-dailies-interface-')) return;
+    for (const select of root.querySelectorAll('select[data-dailykey="module.adventuresplus-not-them"]')) {
+      const label = select.previousElementSibling;
+      if (label?.tagName === 'LABEL' && ['ally1', 'ally2'].includes(label.dataset.row)) present(label, 'dailies');
+    }
+  }
+
   function application(app, html) {
     if (!adventuresEnabled(game)) return;
     const root = rootOf(html);
@@ -416,7 +426,7 @@ export function createAdventuresPresentation({game, data, fromUuid = globalThis.
     const run = () => {
       if (!adventuresEnabled(game)) return;
       if (surface) owned(app, root, surface);
-      else { settings(root); dialog(app, root); embedded(root); }
+      else { settings(root); dialog(app, root); embedded(root); dailies(app, root); }
     };
     run();
     if (surface || dialogs.has(app)) observe(root, run);

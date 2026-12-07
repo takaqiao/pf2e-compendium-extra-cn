@@ -199,6 +199,7 @@ test('all notification templates retain dynamic names and values', () => {
     [349, 'Every neighbouring segment is linked already.', []],
     [350, 'Every link joins neighbouring segments already.', []],
     [351, "The map image custom/Hero Map.webp couldn't be loaded.", ['custom/Hero Map.webp']],
+    [424, 'A GM must be logged in to give your allies the Not Them effect.', []],
   ];
   for (const [id, source, preserved] of fixtures) {
     const result = chat.notification(id, source);
@@ -218,21 +219,32 @@ test('the set-out warning is recognised in its literal and its system-dependent 
   assert.equal(chat.notification(224, 'Assign characters to the players in User Configuration before setting out.'), null);
 });
 
+test('the Not Them warning is recognised and translated', () => {
+  const site = text => notificationCallsites(`function f(e){${text}}`, reviewedContracts).map(row => row.id);
+  assert.deepEqual(site('ui.notifications.warn(`A GM must be logged in to give your allies the Not Them effect.`)'), [424]);
+  assert.deepEqual(site('ui.notifications.warn(`A GM must be logged in to change the journey.`)'), [260]);
+  const chat = createAdventuresChat({game: context(), data: translations});
+  assert.equal(chat.notification(424, 'A GM must be logged in to give your allies the Not Them effect.'), '必须有主持人在线，才能为你的盟友赋予别伤害他们效果。');
+});
+
 // Released Adventures+ builds are not kept in this repository; each variable names a saved copy of
 // dist/pf2e-team-plus-adventures.js, identified by its hash so the test cannot read a different build.
+// `absent` lists contracts for calls the build does not contain yet.
 const adventuresBuilds = [
-  {version: '1.1.3', env: 'ADVENTURES_113_DIST', sha256: '38d933137a11e3a7ffd30ca8ea58b6ed987d27e7d1464d2a45bdebc858b6cf78'},
-  {version: '1.2.1', env: 'ADVENTURES_121_DIST', sha256: '060e19ca69e22f3e45b2e16c21b4daa1995e3f0690456c2f7c78b78714cee1a4'},
-  {version: '1.2.2', env: 'ADVENTURES_122_DIST', sha256: '7d96d395db602f030d4f4406d4fad4d123aa8310449b574cb8e435c93d0614e1'},
+  {version: '1.1.3', env: 'ADVENTURES_113_DIST', sha256: '38d933137a11e3a7ffd30ca8ea58b6ed987d27e7d1464d2a45bdebc858b6cf78', absent: [424]},
+  {version: '1.2.1', env: 'ADVENTURES_121_DIST', sha256: '060e19ca69e22f3e45b2e16c21b4daa1995e3f0690456c2f7c78b78714cee1a4', absent: [424]},
+  {version: '1.2.2', env: 'ADVENTURES_122_DIST', sha256: '7d96d395db602f030d4f4406d4fad4d123aa8310449b574cb8e435c93d0614e1', absent: [424]},
+  {version: '1.3.0', env: 'ADVENTURES_130_DIST', sha256: '40d1c7e44efe378726eb6c459399700a09469ba384899b84ece4122fdc950214', absent: []},
 ];
-for (const {version, env, sha256} of adventuresBuilds) {
+for (const {version, env, sha256, absent} of adventuresBuilds) {
   const path = process.env[env];
   test(`every notification contract finds exactly one call in Adventures+ ${version}`, {skip: path ? false : `${env} is not set`}, () => {
     const bytes = readFileSync(path);
     assert.equal(createHash('sha256').update(bytes).digest('hex'), sha256);
     const ids = notificationCallsites(bytes.toString('utf8'), reviewedContracts).map(call => call.id).sort((a, b) => a - b);
-    assert.deepEqual(ids, [...new Set(reviewedContracts.map(contract => contract.id))].sort((a, b) => a - b));
-    assert.equal(ids.length, 17);
+    const expected = [...new Set(reviewedContracts.map(contract => contract.id))].filter(id => !absent.includes(id));
+    assert.deepEqual(ids, expected.sort((a, b) => a - b));
+    assert.equal(ids.length, 17 + (absent.includes(424) ? 0 : 1));
   });
 }
 

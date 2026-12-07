@@ -2955,6 +2955,27 @@ export default {
       "source": "Each journey member's maximum Endurance. @actor and other roll data is available. The result is rounded down and never below 0.",
       "after": "每位旅行成员的耐力上限。可以使用 @actor 及其他掷骰数据。结果向下取整，且不会低于 0。",
       "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-423",
+      "surface": "journey",
+      "source": "Chance",
+      "after": "概率",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-424",
+      "surface": "dailies",
+      "source": "A GM must be logged in to give your allies the Not Them effect.",
+      "after": "必须有主持人在线，才能为你的盟友赋予别伤害他们效果。",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-425",
+      "surface": "dailies",
+      "source": "Ally",
+      "after": "盟友",
+      "disposition": "translated"
     }
   ]
 };

@@ -40,6 +40,30 @@
       "name": "援军！ Reinforcements!",
       "description": "<p><strong>需求</strong> 首领所处的遭遇中有死去的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-journals.JournalEntry.wKHOSd6WYx3q5L0A.JournalEntryPage.PzXX9Q2iUDEE5gEs]{杂兵}。</p><hr /><p>首领以强大的死灵魔法、神力或纯粹的意志力复活盟友。首领为60尺内至多4名在过去一分钟内生命值降至0的杂兵恢复全部生命值。此后[[/gmr 1d4 #Reinforcements! Recharge]]{1d4轮}内，首领无法再次使用“援军！”。</p><p>基础生物每有3级，首领能够恢复的杂兵数量便增加1。</p>"
     },
+    "1AM3jJgjS1MCl5I7": {
+      "name": "效果：宿主威压（天族） Effect: Vessel's Presence (Celestial)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.JUcBE8K1HxAKDYMU] 赋予。</p><p>你处于宿主威压的区域内时，每回合首次对宿主以外的生物采取敌对动作时，会受到等于此效果等级的精魂伤害；此效果等级即宿主的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。</p>",
+      "adventuresText": [
+        {
+          "path": [
+            "rules",
+            0,
+            "title"
+          ],
+          "source": "Vessel's Presence (Celestial)",
+          "translation": "宿主威压（天族）"
+        },
+        {
+          "path": [
+            "rules",
+            0,
+            "text"
+          ],
+          "source": "The first time each turn you take a hostile action against a creature other than the vessel, you take @Damage[{item|system.level.value}[spirit]] damage.",
+          "translation": "你每回合首次对宿主以外的生物采取敌对动作时，受到@Damage[{item|system.level.value}[spirit]]伤害。"
+        }
+      ]
+    },
     "1Rl9hLwaPjmWGCqf": {
       "name": "漫步天穹 Among the Heavens",
       "description": "<p>天穹本就该由超凡之人漫步。</p><p><strong>技能提升</strong> 你的运动熟练度提升至传奇</p><p><strong>技能专长</strong> @UUID[Compendium.pf2e.feats-srd.TVFfTP9fHRidwBlW]{梯云纵}</p><p><strong>狡黠伏击触发条件</strong> 你@UUID[Compendium.pf2e.actionspf2e.2HJ4yuEFY1Cast4h]{跳高}或@UUID[Compendium.pf2e.actionspf2e.JUvAvruz7yRQXfz2]{跳远}的距离超过你的速度，并在一个生物的邻接位置落地。</p><p><strong>愚弄伎俩</strong> 当你跳高或跳远时，不会触发受骗生物的反应。</p>",
@@ -209,6 +233,10 @@
     "35KUmM61w0bAVheZ": {
       "name": "困住猎物 Trap Prey",
       "description": "<p><strong>频率</strong> 每轮一次</p><p><strong>触发</strong> 首领使一个生物陷入@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}状态。</p><hr /><p>首领尝试用蛛网、藤蔓或其他手段困住敌人。目标必须进行一次@Check[reflex|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]。无论结果如何，若首领的破绽被触发，此效果便立即结束。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 首领可以立即将触发此能力的状态改为持续至某个生物花费一个@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{交互}动作结束该状态，取代通常的持续时间。以这种方式施加状态时，首领无须继续维持相应情况或需求，例如擒拿所需的空闲手。</p><p><strong>失败</strong> 如同成功，但生物无法通过交互结束该状态。被困生物可以通过@Check[athletics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]或@Check[acrobatics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]尝试@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}，其他生物则可以通过一次成功的@Check[athletics|dc:resolve(@actor.system.attributes.classDC.value)|adjustment:5]尝试解救被困生物。</p><p><strong>大失败</strong> 如同失败，但所有解救被困生物的尝试均承受–2状态减值。</p>"
+    },
+    "37iirEX0L72vnDGB": {
+      "name": "效果：别伤害他们 Effect: Not Them",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.iNOcR6GD8dRAlFnV] 赋予。</p><p>一名宿主在每日准备期间通过别伤害他们选择了你。在该宿主再次进行每日准备之前，你免疫其@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}的一切负面效果，且永远不会使其获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁}状态。</p>"
     },
     "3c2mOvxBgzevD35J": {
       "name": "垂钓 Go Fishing",
@@ -755,6 +783,10 @@
         }
       ]
     },
+    "8JV97C1aQP0BJBXM": {
+      "name": "效果：散发躁郁 Effect: Exude Frustration",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.ORrXXq5fbK2iAqJ5] 赋予。</p><p>在离开宿主威压的区域之前，你在具有专注特征的技能检定以及对抗情绪效果的豁免中承受–2状态减值。如果此效果的等级（即宿主的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值）为3或更高，减值改为–3。</p>"
+    },
     "8W4cIqSgL8WXbmj0": {
       "name": "诡异时机 Uncanny Timing",
       "description": "<p><strong>触发</strong> 一名玩家结束回合。</p><p><strong>花费</strong> 2或3点反派点</p><hr /><p>最糟的事情，可能在最出乎意料时发生。效果取决于GM花费的反派点数量。</p><hr /><p><strong>2点反派点</strong> 选择一个生物。所选生物立即执行一个单动作，即使当前不是其回合。</p><p><strong>3点反派点</strong> 选择至多2个生物。你可以将两个额外动作分配给所选生物：给一个生物2个动作，或给两个生物各1个动作。所选生物立即执行这些动作，即使当前不是它们的回合。如果分配给2个生物，它们可以按任意顺序行动。</p>"
@@ -887,6 +919,10 @@
     "8trk0zBOwoVvk3SZ": {
       "name": "无所不知 Know-it-all",
       "description": "<p><strong>先决条件</strong> 基础生物所列技能包含具有回忆知识动作的技能。</p><p><strong>频率</strong> 每回合一次</p><hr /><p>杂兵挖掘出有关对手的详尽知识，详细程度令人难以置信。杂兵使用适合的技能，进行对抗敌人等级标准DC的@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}检定。如果成功，则使盟友以该敌人为目标的攻击检定和伤害掷骰获得+1状态加值，持续至杂兵下回合开始。其他杂兵获得的这些加值翻倍。检定成功时，杂兵还会获知目标生物的免疫、抗力和弱点，并作为该检定的一部分将信息传达给盟友。</p><p>@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.JDxJUw1ALJIrNrln]{效果：无所不知}</p>"
+    },
+    "93bMT1ppprxKBiYB": {
+      "name": "效果：宿主威压（魔兽） Effect: Vessel's Presence (Beast)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.UYjXxZ8OpSZ0sFx7] 赋予。</p><p>在离开宿主威压的区域之前，你处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
     },
     "99tCZIs9rS2v3QYg": {
       "name": "幸灾乐祸 Gleeful Jeer",
@@ -1112,6 +1148,10 @@
     "CCP8476SCqZUmvDU": {
       "name": "战场呼号 Battle Caller",
       "description": "<p><strong>先决条件</strong> 基础生物列出的技能包含交涉或威吓。</p><hr /><p>杂兵在战场上表演，鼓舞盟友。@Template[emanation|distance:30]{30尺}内的所有杂兵陷入@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}，持续1轮。额外动作可用于@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{行走}、@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{打击}，或使用一个带有杂兵特征的单动作。如果该杂兵降至0生命值，迅捷状态立即结束。</p><p>@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.cY87L9uzh7SBfZ9h]{效果：战场呼号}</p>"
+    },
+    "CE8aik4tMT1FPHat": {
+      "name": "效果：宿主威压（魔族） Effect: Vessel's Presence (Fiend)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.PGgsbkIw9DVCNvJJ] 赋予。</p><p>在离开宿主威压的区域之前，你的意志豁免承受–2状态减值。</p>"
     },
     "CIJuYb1VmjUL973c": {
       "name": "导航 Navigate",
@@ -2132,6 +2172,10 @@
         }
       ]
     },
+    "O0njoJ2R3oPzuXT3": {
+      "name": "效果：宿主威压（灾厄） Effect: Vessel's Presence (Scourge)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.rNPZAa8Im4dTV7Nu] 赋予。</p><p>在离开宿主威压的区域之前，你的反射豁免承受–2状态减值。</p>"
+    },
     "O7BevAnehsiP7ikT": {
       "name": "怪物威压 Monstrous Presence",
       "description": "<p>你体内的怪物散发出威压。你不再自动受到苦痛躁郁伤害，并获得所列的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.uPInGuzLhxQuupJb]{宿主威压}。在你处于怪物形态的每个回合开始时，可以选择抑制宿主威压，直到你的下回合开始，将其区域降至0尺。如果这样做，你会在回合结束时受到@Damage[@actor.flags.pf2e.frustrated]{苦痛躁郁伤害}。</p><p><strong>宿主威压</strong> 在你的宿主威压区域内结束回合的生物陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}，直到离开该区域。</p>",
@@ -2247,6 +2291,10 @@
           "translation": "选择怪物形态的属性。"
         }
       ]
+    },
+    "PHUwxhMfGjSv1K9j": {
+      "name": "效果：怪物威压 Effect: Monstrous Presence",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.O7BevAnehsiP7ikT] 赋予。</p><p>在离开宿主威压的区域之前，你处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
     },
     "PSLbWZ2cA8gZvbf7": {
       "name": "在找这个？ Looking For This?",
@@ -2530,6 +2578,21 @@
       "name": "毁灭践踏 Kinetic Trample",
       "description": "<p>首领践踏而过，沿途留下毁灭的痕迹。选择一种适合该生物的伤害类型。此选择一经确定便无法更改。首领使用@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.UNah0bxXxkcZjxO3]{践踏}。首领在践踏过程中经过的每个空间创造困难地形和有害地形。只要有害地形仍然存在，生物在该区域内开始回合时，以及在其中每移动一格时，都会受到伤害。困难地形和有害地形持续[[/gmr 1d4 #Kinetic Trample Rounds]]{1d4轮}。伤害为基础生物@Damage[(max(1,floor(@actor.system.details.level.base/2)))[@item.flags.system.rulesSelections.damage]]{每2级1点}（伤害至少为1）。此能力根据伤害类型获得相应特征，例如伤害类型为火焰时获得火焰特征。</p>"
     },
+    "RiIHeleP7XtfHNRd": {
+      "name": "效果：宿主威压（元素） Effect: Vessel's Presence (Elemental)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.H4D8qVYfeOshhCIv] 赋予。</p><p>在离开宿主威压的区域之前，你获得对宿主元素核心伤害类型的弱点，数值等于此效果的等级，即宿主的@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值。如果你在该区域内结束回合时已具有对该伤害类型的弱点，则改为受到等于宿主躁郁状态值的该类型伤害。</p>",
+      "adventuresText": [
+        {
+          "path": [
+            "rules",
+            0,
+            "prompt"
+          ],
+          "source": "Select the damage type of the vessel's elemental core.",
+          "translation": "选择宿主元素核心的伤害类型。"
+        }
+      ]
+    },
     "RjVBD8MoaKn8v0q8": {
       "name": "惑敌脱逃师 Confounding Escapologist",
       "description": "<p>即使是最紧密的抓握，你也能轻松逃脱，令人惊叹。你可以使用欺骗来[[/act escape statistic=deception]]。当你成功逃脱一个生物创造的效果时，该生物陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.XNyElp6jUnKvXkf5]{受骗1}；如果你的逃脱大成功，则陷入@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.XNyElp6jUnKvXkf5]{受骗2}。</p>",
@@ -2698,6 +2761,10 @@
     "SZtgYH1V3805YqDF": {
       "name": "完美巧合 Perfect Coincidence",
       "description": "<p><strong>触发</strong> 你即将触发一个反应，但已用完本回合的反应。</p><p><strong>花费</strong> 1点英雄点</p><hr /><p>有时机遇来敲门，一切巧合得恰到好处。你使用被触发的反应。</p>"
+    },
+    "Sgx7SxJSg9S54QgR": {
+      "name": "效果：宿主威压（异怪） Effect: Vessel's Presence (Aberration)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.hKQiWbAU7qwqfSAF] 赋予。</p><p>在离开宿主威压的区域之前，你处于@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞1}状态。如果你在该区域内结束回合时已处于呆滞状态，则受到等于宿主@UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.CfeBcwR1XPkOlWMd]{躁郁状态}值的心灵伤害。</p>"
     },
     "SjTyIROEY5TMIi5m": {
       "name": "宿主韧性 Vessel Resiliency",
@@ -3065,6 +3132,10 @@
     "VOqVi4bjl4pBtg6A": {
       "name": "从容闪避 Nonchalant Dodge",
       "description": "<p>你能看穿那些容易受骗之人的攻击。你获得@UUID[Compendium.pf2e-team-plus-adventures.pf2e-misc.Item.Drrz0DuaWrqLZsx2]{从容闪避}嘲弄法术。</p>"
+    },
+    "VYBVkTkznVmZHEPa": {
+      "name": "效果：宿主威压（构装体） Effect: Vessel's Presence (Construct)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.b8QV3ywHjyyXxtgf] 赋予。</p><p>在离开宿主威压的区域之前，你的速度承受状态减值，数值等于此效果等级乘以5尺。每当你在该区域内结束回合时，如果你的速度已承受状态减值，该减值便增加5尺。</p>"
     },
     "VaiNW5i7qOz74sut": {
       "name": "躁郁报复 Frustrating Retribution",
@@ -4694,6 +4765,10 @@
           "translation": "你可以通过狡黠伏击进行远程打击来代替近战打击；若触发生物位于远程武器或远程无武装攻击的第一个射程增量内，它们便满足狡黠伏击的需求。"
         }
       ]
+    },
+    "ouBlsYoHNvBtmP9Q": {
+      "name": "效果：宿主威压（不死） Effect: Vessel's Presence (Undead)",
+      "description": "<p>由 @UUID[Compendium.pf2e-team-plus-adventures.pf2e-items.Item.AnbB2Ey5jJNJ8m8I] 赋予。</p><p>在离开宿主威压的区域之前，你的强韧豁免承受–2状态减值。</p>"
     },
     "oxkb0xCQjaphPk5o": {
       "name": "效果：惊吓（疑神疑鬼） Effect: Scare (Paranoia)",

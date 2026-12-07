@@ -13,5 +13,6 @@
   "TYPES.JournalEntryPage.pf2e-team-plus-adventures.approach": "行进方案",
   "PF2E.SpecificRule.VesselsProtection.BandsOfForce": "宿主防护（力场手环）",
   "PF2E.SpecificRule.VesselsProtection.ExplorersClothing": "宿主防护（探险者服装）",
-  "PF2E.SpecificRule.VesselsProtection.MageArmor": "宿主防护（法术护甲）"
+  "PF2E.SpecificRule.VesselsProtection.MageArmor": "宿主防护（法术护甲）",
+  "PF2E.SpecificRule.VesselsPresence.Suppress": "压制宿主威压"
 }

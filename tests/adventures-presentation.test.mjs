@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {adventuresSurface, adventuresText, adventuresEnabled, bossTurnName, journeyCount} from '../scripts/adventures-presentation.mjs';
 import * as presentation from '../scripts/adventures-presentation.mjs';
+import data from '../scripts/adventures-presentation-data.mjs';
 
 const MODULE = 'pf2e-team-plus-adventures';
 const ui = [
@@ -91,6 +92,26 @@ test('generated segment counts translate the units without treating arbitrary na
   assert.equal(journeyCount('1 segment', rows), '1 个路段');
   assert.equal(journeyCount('1d4 segments', rows), '1d4 个路段');
   assert.equal(journeyCount('My 3 segments story', rows), 'My 3 segments story');
+});
+
+test('the Not Them rows in the PF2e Dailies interface show the Chinese ally label', () => {
+  const label = row => ({tagName: 'LABEL', dataset: {row}, childNodes: [{nodeType: 3, data: 'Ally'}],
+    closest: () => null, matches: () => false, getAttribute: () => null});
+  const element = selects => ({nodeType: 1, querySelector: () => null,
+    querySelectorAll: selector => selector === 'select[data-dailykey="module.adventuresplus-not-them"]' ? selects : []});
+  const game = {system: {id: 'pf2e'}, i18n: {lang: 'cn'}, settings: {get: () => 'full'},
+    modules: new Map([[MODULE, {active: true}], ['pf2e-compendium-extra-cn', {active: true}]])};
+  const {application} = presentation.createAdventuresPresentation({game, data, fromUuid: null});
+  const rows = ['ally1', 'ally2', 'custom'].map(row => ({previousElementSibling: label(row)}));
+  application({id: 'pf2e-dailies-interface-Actor.abc', options: {classes: []}}, element(rows));
+  assert.deepEqual(rows.map(select => select.previousElementSibling.childNodes[0].data), ['盟友', '盟友', 'Ally']);
+  const other = [{previousElementSibling: label('ally1')}];
+  application({id: 'another-window', options: {classes: []}}, element(other));
+  assert.equal(other[0].previousElementSibling.childNodes[0].data, 'Ally');
+});
+
+test('the 1.3.0 journey table column is translated', () => {
+  assert.equal(adventuresText('Chance', 'journey', data.ui), '概率');
 });
 
 test('generated event ranges translate only the fixed event names', () => {

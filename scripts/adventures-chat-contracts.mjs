@@ -3,6 +3,7 @@
 // so builds that only rename minified names keep matching. `producer` is the enclosing
 // function's name in the reviewed build and is not checked. An id listed twice accepts
 // both shapes of a reworded call: since 1.2.0, #224 takes its pf2e/sf2e sentence from a variable.
+// #424 (the PF2e Dailies Not Them warning) first appears in 1.3.0.
 export default [
   {
     "id": 2,
@@ -111,5 +112,11 @@ export default [
     "method": "error",
     "producer": "gT",
     "shape": "cd8059cbc9ed90f1a98f317913daa0ff7b6cc7886f8e45888817633731e2fe6e"
+  },
+  {
+    "id": 424,
+    "method": "warn",
+    "producer": "LE",
+    "shape": "36fda28dd6e18b9d1145b024a2a8d8eaf01b918d5d2866ed6d1464c0f207889a"
   }
 ];
