@@ -31,6 +31,13 @@
       "name": "折叠先攻目标列表",
       "hint": "将目标列表加入先攻聊天卡时，默认折叠列表。"
     },
+    "coverProvider": {
+      "name": "掩蔽计算来源",
+      "hint": "选择由哪个模组为 PF2e Stealthy 计算掩蔽；如果不希望隐秘检定自动处理掩蔽，保持默认的“停用”。可选项会随已启用的模组变化。",
+      "toolbelt": "PF2e Toolbelt",
+      "autocover": "AutoCover - Automatic Cover Calculator",
+      "disabled": "停用"
+    },
     "showInitiative": {
       "name": "在先攻卡上显示隐秘结果",
       "hint": "战斗开始时，在先攻卡上显示目标列表，以及相对于各观察者的隐秘结果。"

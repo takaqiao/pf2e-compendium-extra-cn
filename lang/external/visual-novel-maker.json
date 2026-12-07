@@ -1,0 +1,163 @@
+{
+  "FI": {
+    "Notice": {
+      "Show": "向所有人显示",
+      "ShowHint": "「预览」只在你的屏幕上播放标题卡。「向所有人显示」会把你正在编辑的文字发送给所有已连接的人，即使尚未保存。",
+      "ShowSelfHint": "排练或剧情预览正在进行，因此无法向所有人显示标题卡。「预览」只在你的屏幕上播放。",
+      "Preview": "预览"
+    },
+    "Settings": {
+      "IntroCardStyle": {
+        "Name": "登场卡样式",
+        "Hint": "登场卡采用哪个主题的外观。「跟随对话主题」使用为当前对话主题设计的外观；「Custom」主题使用「默认」外观，请选择最接近你的对话框的一项。",
+        "FollowTheme": "跟随对话主题"
+      },
+      "IntroCardScale": {
+        "Name": "登场卡大小",
+        "Hint": "同时缩放登场卡的名字、头衔和底板。所有角色都使用此大小，名字无论长短都保持相同字号，只有长到超出屏幕的名字才会缩小。"
+      },
+      "IntroCardFont": {
+        "Name": "登场卡字体",
+        "Hint": "登场卡上名字和头衔的字体。「主题默认」是为该登场卡样式设计的字体。所选字体缺少的字符会以主题默认字体显示。",
+        "ThemeDefault": "主题默认"
+      }
+    },
+    "SettingsCenter": {
+      "sections": {
+        "general": {
+          "characters": {
+            "description": "选择角色图像来源、是否放大当前发言者，以及登场卡的样式、大小和字体。"
+          }
+        }
+      }
+    },
+    "Config": {
+      "Presets": {
+        "Label": "覆盖层预设",
+        "CurrentDraft": "当前编辑",
+        "Name": "预设名称",
+        "DefaultName": "我的覆盖层",
+        "SaveAs": "另存为…",
+        "Update": "覆写",
+        "Delete": "删除",
+        "New": "新建覆盖层",
+        "Export": "导出 JSON",
+        "Import": "导入 JSON",
+        "Hint": "预设以预览方式打开，点击下方的「保存」才会应用。「导出 JSON」会包含你的自定义图像。",
+        "Saved": "覆盖层预设已保存。",
+        "KeepCurrent": "保留当前覆盖层？",
+        "KeepCurrentHint": "当前外观尚未保存为预设。要在替换前保存一份副本吗？",
+        "SaveFirst": "保存副本",
+        "Continue": "不保存并继续",
+        "UpdateHint": "用当前编辑替换所选预设？",
+        "DeleteHint": "删除所选预设？当前外观及其图像文件会保留。",
+        "Exporting": "正在准备覆盖层及其图像…",
+        "Importing": "正在导入覆盖层图像…",
+        "Imported": "已导入为新预设。点击「保存」以应用。",
+        "Errors": {
+          "SVG_DEPENDENCY": "此 SVG 链接了其他文件。请将其中的图像嵌入 SVG，或改用 PNG 或 WebP，然后重新导出。",
+          "RESTORE_FAILED": "保存失败后，部分覆盖层设置未能恢复。请检查连接，然后重新打开编辑器查看世界当前的外观。",
+          "FAILED": "无法保存或加载覆盖层预设。",
+          "INVALID_FILE": "此文件不是有效的 Visual Novel Maker 覆盖层导出文件。",
+          "UNSUPPORTED_VERSION": "此覆盖层文件使用了更新的格式。请先更新 Visual Novel Maker 再导入。",
+          "INVALID_IMAGE": "某张覆盖层图像无效，或使用了不受支持的格式。",
+          "ASSET_READ_FAILED": "无法包含某张图像。请检查其路径和访问权限后再导出。",
+          "ASSET_WRITE_FAILED": "无法保存导入的图像。当前覆盖层未被替换。",
+          "UPLOAD_UNAVAILABLE": "导入图像需要向此世界上传文件的权限。",
+          "GM_REQUIRED": "只有 GM 可以管理共享的覆盖层预设。",
+          "PRESET_NOT_FOUND": "此预设已不存在。请选择其他预设，或另存一份新副本。",
+          "THEME_NOT_FOUND": "此预设使用的主题不可用。"
+        }
+      }
+    },
+    "JournalAction": {
+      "Title": "展示日志",
+      "Journal": "日志",
+      "Page": "展示",
+      "ChooseJournal": "选择日志…",
+      "Search": "搜索日志或文件夹名称…",
+      "WholeJournal": "整个日志",
+      "DropHint": "将日志或页面拖放到这里，或在下方选择。",
+      "Preview": "在我的屏幕上预览",
+      "PreviewHint": "只在你的屏幕上打开所选内容。",
+      "Clear": "清除",
+      "AudienceHint": "向剧情观众展示。「整个日志」会展示全部页面；选择某一页面则只展示该页面。",
+      "Missing": "找不到该日志或页面。请另选一个。",
+      "InvalidDrop": "请在此拖放日志或日志页面。",
+      "OpenFailed": "无法打开该日志。剧情将继续。"
+    },
+    "FoundrySceneAction": {
+      "Title": "切换 Foundry 场景",
+      "Scene": "场景",
+      "ChooseScene": "选择场景…",
+      "Search": "搜索场景或文件夹名称…",
+      "DropHint": "将场景拖放到这里，或在下方选择。",
+      "Mode": "移动对象",
+      "Audience": "仅剧情观众",
+      "Activate": "为所有人激活场景",
+      "AudienceHint": "将你和剧情观众移动到此场景，不更改世界当前激活的场景。剧情的下一个动作会等待加载完成。",
+      "ActivateHint": "为所有人更改世界当前激活的场景。剧情预览和排练只移动你自己的视图。",
+      "Preview": "在我的屏幕上查看",
+      "PreviewHint": "查看此场景，不移动其他用户，也不更改当前激活的场景。",
+      "Clear": "清除",
+      "Missing": "找不到该场景。请另选一个。",
+      "InvalidDrop": "请拖放此世界中的场景。合集包中的场景需先导入世界。",
+      "GMOnly": "必须由 GM 运行剧情，才能移动其他用户或激活场景。",
+      "Failed": "无法加载该场景。剧情将继续。",
+      "SomeFailed": "部分用户未能完成场景加载。剧情将继续。"
+    },
+    "Glossary": {
+      "Aliases": "别名",
+      "AliasesPlaceholder": "多个名称用逗号分隔"
+    },
+    "Live": {
+      "ShowIntroCard": "显示登场卡",
+      "SplitMode": "PC/NPC 分离模式",
+      "SplitModeHint": "PC 沿屏幕底部站立，NPC 以相框形式出现在场景中。",
+      "HideVN": "隐藏视觉小说",
+      "HideVNHint": "在所有人的屏幕上隐藏背景、角色和对话框，但不结束直播。",
+      "ShowVNHint": "在所有人的屏幕上重新显示已隐藏的背景、角色和对话框。",
+      "ShowInFrame": "以相框显示",
+      "ShowAsStanding": "以立绘显示",
+      "StageLaneHint": "在 PC/NPC 分离模式下生效，并保存在角色上。",
+      "StageLaneSaveFailed": "无法保存此角色的显示方式。"
+    },
+    "Keybind": {
+      "toggleHideVN": "隐藏或显示视觉小说",
+      "toggleHideVNHint": "直播期间，在所有人的屏幕上隐藏背景、角色和对话框，但不结束直播。再按一次即可重新显示。仅限 GM。"
+    },
+    "Portrait": {
+      "StandingLipHint": "选择以立绘说话时使用的张嘴图像。",
+      "IntroCard": "登场卡",
+      "IntroCardHint": "在舞台上显示此角色的名字和头衔，持续 4 秒。可使用视觉小说直播导演「演员」标签页 On Stage 列表中的名牌按钮，或表情弹窗中的同一按钮。显示的名字就是舞台上的名字，外观默认跟随对话主题。外观、大小和字体可在 Visual Novel Maker 设置的「登场卡样式」「登场卡大小」「登场卡字体」中更改。",
+      "IntroTitle": "头衔",
+      "IntroTitlePlaceholder": "留空则只显示名字",
+      "IntroOnEntrance": "登场时显示",
+      "ThumbnailsNoPermission": "缩略图会保存为新文件，这需要 Foundry 的「上传文件」权限。缩略图会在你的 GM 打开此窗口时生成。",
+      "ThumbnailsNeedGM": "缩略图文件保存在图像旁的 vnm-thumbs 文件夹中，而在 Foundry 中只有 GM 助手和 GM 能创建文件夹。请在其中一人在线时重试。",
+      "ThumbnailsUploadFailed": "无法保存缩略图文件。",
+      "ThumbnailsRepaired": "有 {count} 张缩略图指向缺失的文件，已清除。"
+    },
+    "Crop": {
+      "Crop": "裁剪",
+      "SaveSize": "保存尺寸",
+      "SaveSizeOriginal": "原始尺寸",
+      "SaveSizeReduced": "较小（高 2160 像素）",
+      "SaveSizeHint": "较小的文件能更快出现在舞台上。在 4K 及以下的屏幕上按正常大小显示时，它与原图看起来一样；角色或镜头放得很大时可能略显模糊。原始文件不会改变。",
+      "SaveSizeSmall": "裁剪区域的高度已不超过 2160 像素，无需缩小。"
+    },
+    "Background": {
+      "Folder": "文件夹",
+      "FolderPlaceholder": "无文件夹",
+      "FolderHint": "将地点卡片拖到列表中的文件夹上，或在此输入文件夹名称。直播导演的「场景」标签页按同样的文件夹为地点分组。",
+      "NewFolder": "新建文件夹",
+      "FolderName": "文件夹名称",
+      "CreateFolder": "创建",
+      "RenameFolder": "重命名文件夹",
+      "Rename": "重命名",
+      "DeleteFolder": "删除文件夹（其中的地点会保留，并移出该文件夹）",
+      "EmptyFolder": "将地点卡片拖到这里。",
+      "NoLocationMatches": "没有匹配的地点。"
+    }
+  }
+}

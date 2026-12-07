@@ -1,0 +1,19 @@
+{
+  "TRIGGERTROVE": {
+    "Befuddle": {
+      "Trigger": {
+        "Description": "生物对迷惑术进行豁免后，施加相应等级的笨拙、呆滞以及困惑。"
+      }
+    },
+    "Parch": {
+      "Trigger": {
+        "Description": "生物对脱水术进行豁免后，施加相应的检定与DC状态减值以及目眩。"
+      }
+    },
+    "StandMessage": {
+      "Trigger": {
+        "Description": "生物的倒地状态被移除时，根据其是否拥有鲤鱼打挺专长，向聊天发送站立或鲤鱼打挺动作。"
+      }
+    }
+  }
+}
