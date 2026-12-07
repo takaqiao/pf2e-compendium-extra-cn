@@ -5,7 +5,9 @@ import test from 'node:test';
 
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
 // Each module's file and the namespace its keys live under.
-const NAMESPACES = {sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC'};
+const NAMESPACES = {
+  sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC', 'pf2e-trigger-trove': 'TRIGGERTROVE',
+};
 const MODULES = [
   ...Object.keys(NAMESPACES),
   'bbmm', 'pf2e-dailies', 'pf2e-runesmith-assistant', 'pf2e-summons-assistant',

@@ -8,6 +8,7 @@ const MODULES = [
   'pf2e-runesmith-assistant',
   'pf2e-summons-assistant',
   'pf2e-trigger-animations-trove',
+  'pf2e-trigger-trove',
   'trigger-animations',
 ];
 
