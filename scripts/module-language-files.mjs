@@ -10,6 +10,7 @@ const MODULES = [
   'pf2e-trigger-animations-trove',
   'pf2e-trigger-trove',
   'trigger-animations',
+  'visual-novel-maker',
 ];
 
 Hooks.once('init', () => {

@@ -7,6 +7,7 @@ const EXTRA_ID = 'pf2e-compendium-extra-cn';
 // Each module's file and the namespace its keys live under.
 const NAMESPACES = {
   sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC', 'pf2e-trigger-trove': 'TRIGGERTROVE',
+  'visual-novel-maker': 'FI',
 };
 const MODULES = [
   ...Object.keys(NAMESPACES),
@@ -106,14 +107,20 @@ test('the Sundry file holds exactly the English keys that Sundry\'s own cn.json 
     english.filter(key => !chinese.has(key)).sort());
 });
 
-// The two roots name installed copies of Cinematic Cut-Ins and zzz_mod_chn.
-test('the Cinematic Cut-Ins file only holds English keys that zzz_mod_chn lacks', {
-  skip: !(process.env.CUT_INS_MODULE_ROOT && process.env.ZZZ_MOD_CHN_ROOT)
-    && 'set CUT_INS_MODULE_ROOT and ZZZ_MOD_CHN_ROOT to installed modules',
-}, async () => {
-  const english = new Set(await keys(resolve(process.env.CUT_INS_MODULE_ROOT, 'lang/en.json')));
-  const zzz = new Set(await keys(resolve(process.env.ZZZ_MOD_CHN_ROOT, 'cn.json')));
-  for (const key of await keys(new URL(languagePath('cinematic-cut-ins')))) {
-    assert.ok(english.has(key) && !zzz.has(key), key);
-  }
-});
+// zzz_mod_chn loads after Extra, so a key it also translates would hide ours. The roots name
+// installed copies of each module and of zzz_mod_chn.
+for (const [id, title, rootVariable] of [
+  ['cinematic-cut-ins', 'Cinematic Cut-Ins', 'CUT_INS_MODULE_ROOT'],
+  ['visual-novel-maker', 'Visual Novel Maker', 'VNM_MODULE_ROOT'],
+]) {
+  test(`the ${title} file only holds English keys that zzz_mod_chn lacks`, {
+    skip: !(process.env[rootVariable] && process.env.ZZZ_MOD_CHN_ROOT)
+      && `set ${rootVariable} and ZZZ_MOD_CHN_ROOT to installed modules`,
+  }, async () => {
+    const english = new Set(await keys(resolve(process.env[rootVariable], 'lang/en.json')));
+    const zzz = new Set(await keys(resolve(process.env.ZZZ_MOD_CHN_ROOT, 'cn.json')));
+    for (const key of await keys(new URL(languagePath(id)))) {
+      assert.ok(english.has(key) && !zzz.has(key), key);
+    }
+  });
+}
