@@ -33,7 +33,7 @@ function ownMethod(prototype, key) {
 
 // Plans a wrapper for an own method or, when another package has wrapped it
 // with libWrapper, for that chain. Nothing is changed until installPlans().
-function planMethod(prototype, key, libWrapper) {
+export function planMethod(prototype, key, libWrapper) {
   if (managedMethod(prototype, key)) {
     if (!hasLibWrapperApi(libWrapper)) throw new Error(`libWrapper is unavailable for the managed ${key}.`);
     return {prototype, key, lane: true};
@@ -41,7 +41,7 @@ function planMethod(prototype, key, libWrapper) {
   return {prototype, key, descriptor: ownMethod(prototype, key)};
 }
 
-function installPlans(plans, body, libWrapper) {
+export function installPlans(plans, body, libWrapper) {
   const restores = [];
   const dispose = () => { for (const restore of restores.splice(0).reverse()) restore(); };
   try {
