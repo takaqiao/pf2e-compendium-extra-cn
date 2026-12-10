@@ -16,6 +16,12 @@
 - Hero Action Deck：52 张英雄行动牌、52 张中文卡面、29 条界面文字
 - Adventures+：宿主、诡术师、旅行、首领、生物图鉴与房规
 
+## 第三方模组跟版（v1.0.86）
+
+- Adventures+ 1.3.0 为 PF2e 和 SF2e 各补齐 11 个宿主威压效果，补译压制开关、通知和每日准备选项。
+- 中文客户端现在能按英文标识匹配 Adventures+ 的宿主光环和检定选项。仅处理来自该合集且没有自设 slug 的物品，保留原有检定选项。要使用新版压制开关，已有角色还需要刷新「宿主威压」的规则。
+- 补译 Stealthy 1.8.0 的掩蔽来源、Trigger Trove 2.6 的触发器说明和 Visual Novel Maker 1.7.0 的新增界面。Stealthy 的旧开关不会自动迁移，GM 可在世界设置中重新选择掩蔽来源。
+
 ## 第三方模组跟版（v1.0.85）
 
 - Team+ 跟进 Adventures+、Magic+、Alchemists+、Archetypes+ 和 Barbarians+ 的 PF2e、SF2e 合集与界面。宿主防护补入三种装备来源，层面崩解改为反应，另补药剂的五种口味、烟火法术链接和 SF2e 的 57 个泉源涌动结果。
