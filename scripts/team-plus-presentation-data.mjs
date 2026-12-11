@@ -95,6 +95,13 @@ export default {
             "dist/index-jKSVbK61.js": "b246e75b79161b771bd38fea92595a3578febb39c0c4eebcf06efa2d4fcc23a9",
             "dist/legacy-CyetLFbX.js": "2f4baa8eb4d2ba4fad4d9646ca52170f504c47d2a42229ea2dfd121023ea38eb"
           }
+        },
+        "1.5.0": {
+          "files": {
+            "dist/pf2e-team-plus-magic.js": "59e03190a7a5128255876a38fe46f25d2b58ae8051b95a71a833c3053e6d75d0",
+            "dist/index-DQX9vgdJ.js": "7e7158edae732676658243c3e9e73671662cec0871052a7be5aa045f2190fcb1",
+            "dist/legacy-CYJwcTsK.js": "a9724702c1a0de15205b898f6193e9a271779893d3d2dceb227b46f3027add09"
+          }
         }
       }
     },

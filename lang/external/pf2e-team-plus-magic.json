@@ -4,5 +4,16 @@
       "AspectForm": "层面形态 (Magic+)",
       "AdjustAspect": "调整层面 (Magic+)"
     }
+  },
+  "pf2e-team-plus-magic": {
+    "EssenceCasting": {
+      "Enable": "启用精质施法",
+      "Disable": "停用精质施法"
+    },
+    "MalleablePreparation": {
+      "Enable": "启用可塑准备",
+      "Disable": "停用可塑准备",
+      "NotPrepared": "没有在{rank}法术位中准备{spell}。"
+    }
   }
 }
