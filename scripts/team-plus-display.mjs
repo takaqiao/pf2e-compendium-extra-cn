@@ -1,6 +1,7 @@
 /** Team+ Remastered display only; no document/settings/CONFIG writes or callback execution. */
 import data from './team-plus-presentation-data.mjs';
 import {createPresentationAdapter} from './team-plus-presentation-adapter.mjs';
+import {showLegacyHoldingGlyph} from './team-plus-journal-link.mjs';
 const KEY=Symbol.for('pf2e-compendium-extra-cn.team-plus-display');
 function install() {if(!globalThis[KEY]) {
  const adapter=createPresentationAdapter({game:globalThis.game,data});
@@ -11,6 +12,9 @@ function install() {if(!globalThis[KEY]) {
  Hooks.on('renderCharacterSheetPF2e',safe(adapter.actorSheet));
  Hooks.on('renderApplication',safe(adapter.application));
  Hooks.on('renderApplicationV2',safe(adapter.application));
+ Hooks.on('renderJournalEntryPageSheet',safe((sheet,html)=>{
+  if(sheet.isView && adapter.allowed('pf2e-team-plus-magic'))return showLegacyHoldingGlyph(sheet.page,html,game);
+ }));
  Hooks.on('renderChatMessageHTML',safe(adapter.chat));
  Hooks.once('ready',safe(async()=>{
   adapter.installNotifications();
