@@ -1,4 +1,5 @@
 import './scripts/adventures-text-register.mjs';
+import './scripts/dragon-core-register.mjs';
 import './scripts/adventures-display.mjs';
 import './scripts/adventures-chat-register.mjs';
 import './scripts/adventures-english-slug-register.mjs';
