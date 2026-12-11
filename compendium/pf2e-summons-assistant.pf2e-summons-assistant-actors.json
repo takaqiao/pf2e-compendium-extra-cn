@@ -28,6 +28,16 @@
           "description": "<p>守卫保护一个你选择的生物。每当该生物即将受到伤害时，若守卫与其邻接，守卫代替该盟友承受最初的@Damage[10[Protect Damage]]点伤害。此保护持续到你命令守卫攻击、命令它保护另一个生物，或守卫被摧毁为止。</p>"
         }
       }
+    },
+    "Containment": {
+      "name": "约束力场 Containment",
+      "prototypeToken": "约束力场 Containment",
+      "items": {
+        "urA9S8PVsIzTkbuZ": {
+          "name": "阻挡一切 Blocks All",
+          "description": "<p>力场会挡住所有试图穿过它的攻击、效应和生物，包括目标本身。</p>"
+        }
+      }
     }
   },
   "mapping": {

@@ -9355,6 +9355,7 @@
   "pf2e-summons-assistant.pf2e-summons-assistant-actors": {
     "folders": {},
     "titles": {
+      "Containment": "约束力场 Containment",
       "Ember Doppelgänger": "余烬二重身 Ember Doppelgänger",
       "Spiritual Guardian": "灵能守卫 Spiritual Guardian"
     }
@@ -9368,6 +9369,7 @@
   "pf2e-summons-assistant.sf2e-summons-assistant-actors": {
     "folders": {},
     "titles": {
+      "Containment": "约束力场 Containment",
       "Ember Doppelgänger": "余烬二重身 Ember Doppelgänger",
       "Spiritual Guardian": "灵能守卫 Spiritual Guardian"
     }
