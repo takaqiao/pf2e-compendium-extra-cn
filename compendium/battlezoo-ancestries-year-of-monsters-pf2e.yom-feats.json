@@ -177,7 +177,12 @@
     },
     "Frozen Strike": {
       "name": "冰冻打击 Frozen Strike",
-      "description": "<p><strong>频率</strong> 每小时一次</p>\n<p><strong>触发</strong> 你以一次近战打击对一名生物造成重击。</p>\n<hr />\n<p> 每当你做出一次完美打击时，你便将自身的冰霜完美驱使至更高境界，从而冻结你的敌人。触发生物必须尝试一次 @Check[fortitude|against:class-spell] 豁免，其DC等于你的职业DC或法术DC中较高者。</p>\n<p><strong>成功</strong> 该生物不受影响</p>\n<p><strong>失败</strong> 该生物获得 @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢 1} 状态，持续 1 轮。</p>\n<p><strong>大失败</strong> 该生物获得缓慢 1状态，持续 [[/br 1d4 #rounds]]{1d4 轮}。</p>\n"
+      "description": "<p><strong>频率</strong> 每小时一次</p>\n<p><strong>触发</strong> 你以一次近战打击对一名生物造成重击。</p>\n<hr />\n<p> 每当你做出一次完美打击时，你便将自身的冰霜完美驱使至更高境界，从而冻结你的敌人。触发生物必须尝试一次 @Check[fortitude|against:class-spell] 豁免，其DC等于你的职业DC或法术DC中较高者。</p>\n<p><strong>成功</strong> 该生物不受影响</p>\n<p><strong>失败</strong> 该生物获得 @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢 1} 状态，持续 1 轮。</p>\n<p><strong>大失败</strong> 该生物获得缓慢 1状态，持续 [[/br 1d4 #rounds]]{1d4 轮}。</p>\n",
+      "prerequisites": [
+        {
+          "value": "冰巨鬼传承"
+        }
+      ]
     },
     "Lampad Queen's Beauty": {
       "name": "冥灯仙女女王之美 Lampad Queen's Beauty",
@@ -583,7 +588,12 @@
     },
     "Precious Synthesis": {
       "name": "贵金属合成 Precious Synthesis",
-      "description": "<p>你要么将一种较为廉价的贵金属融入你的构成之中，要么作为一件智能武器，通过自身的神秘成长映照该贵金属的神秘特性。选择冷铁或银。为确定弱点、抗力及类似效果的效果时，你被视为所选择的贵金属类型。</p>\n"
+      "description": "<p>你要么将一种较为廉价的贵金属融入你的构成之中，要么作为一件智能武器，通过自身的神秘成长映照该贵金属的神秘特性。选择冷铁或银。为确定弱点、抗力及类似效果的效果时，你被视为所选择的贵金属类型。</p>\n",
+      "prerequisites": [
+        {
+          "value": "你是部分或完全由金属制成的武器，且并非弹射武器。"
+        }
+      ]
     },
     "Shredding Strikes": {
       "name": "撕裂打击 Shredding Strikes",
@@ -737,7 +747,7 @@
     },
     "Leanan Sidhe Confidant": {
       "name": "莉安南希德族知己 Leanan Sidhe Confidant",
-      "description": "<p>你发现自己尤其容易结交朋友并赢得人们的信任，尤其是艺术家和表演者。你在交涉中获得受训。如果你本会自动在交涉中成为受训（例如来自你的背景或职业），则你改为在你选择的一项技能中成为受训。你获得 @Compendium[pf2e.feats-srd.cc8O47KFsODReoBe]{自来熟} 专长的益处，但仅适用于艺术家和表演者。如果你拥有 自来熟 专长，当目标是艺术家或表演者时，你不再在你的即时交涉检定上承受 –5 减值。</p>\n",
+      "description": "<p>你发现自己尤其容易结交朋友并赢得人们的信任，尤其是艺术家和表演者。你在交涉中获得受训。如果你本会自动在交涉中成为受训（例如来自你的背景或职业），则你改为在你选择的一项技能中成为受训。你获得 @Compendium[pf2e.feats-srd.cc8O47KFsODReoBe]{自来熟} 专长的益处，但仅适用于艺术家和表演者。如果你拥有 自来熟 专长，当目标是艺术家或表演者时，你在立即进行交涉检定以建立印象时不再承受 –5 减值。</p>\n",
       "prerequisites": [
         {
           "value": "莉安南希德族传承"
@@ -953,7 +963,12 @@
     },
     "Adamantine Synthesis": {
       "name": "精金合成 Adamantine Synthesis",
-      "description": "<p>你将天金精金的合金或精金的部分神秘特性融入自身构成。为确定弱点、抗力等的效果时，你被视为精金。</p>\n"
+      "description": "<p>你将天金精金的合金或精金的部分神秘特性融入自身构成。为确定弱点、抗力等的效果时，你被视为精金。</p>\n",
+      "prerequisites": [
+        {
+          "value": "你是由金属制成的非弹射武器。"
+        }
+      ]
     },
     "Hindering Weapon": {
       "name": "妨碍武器 Hindering Weapon",
@@ -1091,7 +1106,7 @@
     },
     "Divine Manifestation": {
       "name": "神能显现 Divine Manifestation",
-      "description": "<p>你要么拥抱深渊之力，要么完善你叛逆者的身份以引导对立的能量，使你转化为承载阵营能量的容器。你每天可以将<em>@Compendium[pf2e.spells-srd.hiVL8qsnTJtpouw0]{神圣化身}</em>作为神术先天法术施放一次。</p>\n"
+      "description": "<p>你要么拥抱深渊之力，要么完善你叛逆者的身份以引导对立的能量，使你转化为承载阵营能量的容器。你每天可以将<em>神圣化身</em>作为神术先天法术施放一次。</p>\n"
     },
     "Fear Of The Abyss": {
       "name": "深渊恐惧 Fear Of The Abyss",
@@ -1182,7 +1197,7 @@
     },
     "Infused Criticals": {
       "name": "灌能重击 Infused Criticals",
-      "description": "<p>如果你是巨鬼，你会为自己最强力的攻击注入能量；否则，你会造成强力的放血效果。以徒手攻击造成重击时，你会造成 1d4 持续性伤害，其伤害类型取决于你的传承：火巨鬼为火焰，冰巨鬼为寒冷，水巨鬼为电击，其他传承则为流血。</p>\n"
+      "description": "<p>如果你是巨鬼，你会为自己最强力的攻击注入能量；如果你是其他类型的恶鬼，则会让目标大量流血。以徒手攻击造成重击时，你会造成 1d4 持续伤害，其类型取决于你的传承：火巨鬼为火焰，冰巨鬼为寒冷，水巨鬼为电击，风巨鬼为音波，其他传承为流血。</p>\n"
     },
     "Dungeon Vault": {
       "name": "地城宝库 Dungeon Vault",
@@ -1472,7 +1487,7 @@
     },
     "Demonic Strikes": {
       "name": "恶魔打击 Demonic Strikes",
-      "description": "<p>尽管你摒弃了你传承的罪孽，你仍获得一种你传承的深渊恶魔典型的额外徒手攻击。你的徒手攻击选项取决于你的传承。如果你是暴怖魔、怯魔或涸泽魔，你可以选择爪或颚的徒手攻击；如果你是爆燃魔，你获得蹄的徒手攻击；如果你是六臂蛇魔，你获得尾的徒手攻击；如果你是泥魔，你获得污泥触须的徒手攻击；如果你是魅魔，你获得爪的徒手攻击；如果你是鹫魔，你可以选择喙、爪或利爪的徒手攻击。无论你获得哪一种徒手攻击，它都属于搏击武器组，并具有所列的伤害与特征。</p>\n<p><strong>喙</strong> 1d6 挥砍（娴熟，无武装）</p>\n<p><strong>爪</strong> 1d4 挥砍（灵巧，娴熟，无武装，多用穿刺）</p>\n<p><strong>蹄</strong> 1d6 钝击（娴熟，无武装）</p>\n<p><strong>颚</strong> 1d6 穿刺（娴熟，无武装）</p>\n<p><strong>污泥触须</strong> 1d6 钝击（无武装，多用酸蚀）</p>\n<p><strong>尾</strong> 1d4 钝击（灵巧，娴熟，无武装）</p>\n<p><strong>利爪</strong> 1d4 挥砍（灵巧，娴熟 无武装，多用穿刺）</p>\n<hr />\n<p><strong>特殊</strong> 如果你的传承列出了多种类型的徒手攻击（例如暴怖魔、怯魔、涸泽魔或鹫魔），你可以再次选择此专长，以从你的传承中获得另一种徒手攻击。</p>\n"
+      "description": "<p>尽管你摒弃了你传承的罪孽，你仍获得一种你传承的深渊恶魔典型的额外徒手攻击。你的徒手攻击选项取决于你的传承。如果你是暴怖魔、怯魔或涸泽魔，你可以选择爪或颚的徒手攻击；如果你是爆燃魔，你获得蹄的徒手攻击；如果你是六臂蛇魔，你获得尾的徒手攻击；如果你是泥魔，你获得污泥触须的徒手攻击；如果你是魅魔，你获得爪的徒手攻击；如果你是鹫魔，你可以选择喙、爪或利爪的徒手攻击。无论你获得哪一种徒手攻击，它都属于搏击武器组，并具有所列的伤害与特征。</p>\n<p><strong>喙</strong> 1d6 穿刺（娴熟，无武装）</p>\n<p><strong>爪</strong> 1d4 挥砍（灵巧，娴熟，无武装，多用穿刺）</p>\n<p><strong>蹄</strong> 1d6 钝击（娴熟，无武装）</p>\n<p><strong>颚</strong> 1d6 穿刺（娴熟，无武装）</p>\n<p><strong>污泥触须</strong> 1d6 钝击（无武装，多用酸蚀）</p>\n<p><strong>尾</strong> 1d4 钝击（灵巧，娴熟，无武装）</p>\n<p><strong>利爪</strong> 1d4 挥砍（灵巧，娴熟 无武装，多用穿刺）</p>\n<hr />\n<p><strong>特殊</strong> 如果你的传承列出了多种类型的徒手攻击（例如暴怖魔、怯魔、涸泽魔或鹫魔），你可以再次选择此专长，以从你的传承中获得另一种徒手攻击。</p>\n"
     },
     "Viscous Choke": {
       "name": "黏水窒息 Viscous Choke",
@@ -2086,7 +2101,12 @@
     },
     "Orichalcum Synthesis": {
       "name": "山铜合成 Orichalcum Synthesis",
-      "description": "<p>你将传说中的天金山铜碎片，或其某些神秘的扭曲时间的性质，融入构成你武器躯体的材质之中。在决定弱点、抗力等的效果时，你被视为山铜。</p>\n"
+      "description": "<p>你将传说中的天金山铜碎片，或其某些神秘的扭曲时间的性质，融入构成你武器躯体的材质之中。在决定弱点、抗力等的效果时，你被视为山铜。</p>\n",
+      "prerequisites": [
+        {
+          "value": "你是部分或完全由金属制成的武器，且并非弹射武器。"
+        }
+      ]
     },
     "Dungeon Loot": {
       "name": "地城战利品 Dungeon Loot",
@@ -2119,7 +2139,7 @@
     },
     "Insubstantial Form": {
       "name": "虚体形态 Insubstantial Form",
-      "description": "<p><strong>频率</strong> 每小时一次</p>\n<hr />\n<p>你可以采取虚体形态，可能帮助你渗透或逃脱。持续 5 分钟，你变为无定形。你失去任何对 AC 的物品加值以及护甲提供的所有其他效果和加值，并且你使用你的无甲防御的熟练度调整值。你获得对物理伤害的抗力 8，并免疫精准伤害。你不能施放法术、启用物品，或使用具有攻击或操作特征的动作。你可以滑过细小的裂缝。如果你不是水巨鬼，你会变为气态并获得 10 尺的飞行速度。如果你是水巨鬼，你则变为一滩液体，并获得对你的游泳速度的 +30 尺状态加值。无论哪种方式，你都可以提前解除该效果。</p>\n"
+      "description": "<p><strong>频率</strong> 每小时一次</p>\n<hr />\n<p>你可以化为虚体，方便潜入或逃脱。这通常是气态，但若你是水巨鬼，则为液态。持续 5 分钟，你变为无定形。你失去任何对 AC 的物品加值以及护甲提供的所有其他效果和加值，并且你使用你的无甲防御的熟练度调整值。你获得对物理伤害的抗力 8，并免疫精准伤害。你不能施放法术、启用物品，或使用具有攻击或操作特征的动作。你可以滑过细小的裂缝。如果你不是水巨鬼，你会变为气态并获得 10 尺的飞行速度。如果你是水巨鬼，你则变为一滩液体，并获得对你的游泳速度的 +30 尺状态加值。无论哪种方式，你都可以提前解除该效果。</p>\n"
     },
     "Lampad's Weep": {
       "name": "冥灯仙女之泣 Lampad's Weep",
@@ -2144,7 +2164,12 @@
     },
     "Spiky Skin": {
       "name": "尖刺皮肤 Spiky Skin",
-      "description": "<p><strong>频率</strong> 每10分钟一次</p>\n<p><strong>触发</strong> 你被一次徒手打击或一次使用不具有长触及特征的近战武器打击命中。</p>\n<hr />\n<p>作为对敌人近身攻击的回应，你迅速长出石刺并将其从身体刺出，以报复的方式将敌人穿刺。你对触发生物造成 @Damage[5d10[piercing]] 伤害，其进行一次基本 @Check[reflex|against:class-spell] 豁免，对抗你的职业DC或法术DC中较高者。于第11等级以及之后每2等级，该伤害增加1d10</p>\n<hr />\n<p>当前伤害：@Damage[ceil(@actor.level/2)d10[piercing]]</p>\n"
+      "description": "<p><strong>频率</strong> 每10分钟一次</p>\n<p><strong>触发</strong> 你被一次徒手打击或一次使用不具有长触及特征的近战武器打击命中。</p>\n<hr />\n<p>作为对敌人近身攻击的回应，你迅速长出石刺并将其从身体刺出，以报复的方式将敌人穿刺。你对触发生物造成 @Damage[5d10[piercing]] 伤害，其进行一次基本 @Check[reflex|against:class-spell] 豁免，对抗你的职业DC或法术DC中较高者。于第11等级以及之后每2等级，该伤害增加1d10</p>\n<hr />\n<p>当前伤害：@Damage[ceil(@actor.level/2)d10[piercing]]</p>\n",
+      "prerequisites": [
+        {
+          "value": "土巨鬼传承"
+        }
+      ]
     },
     "Self Repair": {
       "name": "自我修复 Self Repair",
@@ -2723,7 +2748,7 @@
     },
     "Trickster's Alarm": {
       "name": "诡术师警报 Trickster's Alarm",
-      "description": "<p>你可以布置一个简单的警报法术来协助你的恶作剧和破坏。你每天可以施放一次<em>@UUID[Compendium.pf2e.spells-srd.Item.4WAib3GichxLjp5p]{警报术}</em>，作为一个原能先天法术。</p>\n"
+      "description": "<p>你可以布置一个简单的警报法术，协助你实施各种恶作剧和破坏计划，或在遭你捉弄的人前来报复时提醒你。你每天可以施放一次<em>@UUID[Compendium.pf2e.spells-srd.Item.4WAib3GichxLjp5p]{警报术}</em>，作为一个原能先天法术。</p>\n"
     },
     "Serpentine Discorporation": {
       "name": "化身蛇群 Serpentine Discorporation",
@@ -2839,7 +2864,7 @@
       "description": "<p>你与自己的地城之间日益增长的魔法联系赋予你更强大的秘术，你可以将其带入周遭世界来为你达成目的。从与你的地城魔法或陵墓或高塔传承戏法相同的法术列表中选择一个1环法术与一个2环或更低环法术。它们必须是你拥有许可的法术。你每天可以各施放一次所选法术，作为相应根源的先天法术。</p>\n",
       "prerequisites": [
         {
-          "value": "地城魔法或高塔传承"
+          "value": "地城魔法、陵墓传承或高塔传承"
         }
       ]
     },

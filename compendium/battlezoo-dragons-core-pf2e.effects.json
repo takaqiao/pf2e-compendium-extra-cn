@@ -71,7 +71,62 @@
     },
     "Effect: Bespell Claw": {
       "name": "效果：附法龙爪 Effect: Bespell Claw",
-      "description": "<p>由@UUID[Compendium.battlezoo-dragons-core-pf2e.feats.Item.J79fnSbEsn2gNs8p]{附法龙爪}赋予</p><p>你的龙族徒手攻击额外造成1d6伤害，其类型取决于你刚刚施放的法术所属的魔法传统。</p><ul><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">奥术</strong> 力场</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">神术</strong> 精魂</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">异能</strong> 心灵</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">原能</strong> 穿刺</li></ul>"
+      "description": "<p>由@UUID[Compendium.battlezoo-dragons-core-pf2e.feats.Item.J79fnSbEsn2gNs8p]{附法龙爪}赋予</p><p>你的龙族徒手攻击额外造成1d6伤害，其类型取决于你刚刚施放的法术所属的魔法传统。</p><ul><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">奥术</strong> 力场</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">神术</strong> 精魂</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">异能</strong> 心灵</li><li><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial\">原能</strong> 穿刺</li></ul>",
+      "ruleText": [
+        {
+          "path": [
+            "rules",
+            1,
+            "choices",
+            0,
+            "label"
+          ],
+          "source": "Arcane (force)",
+          "translation": "奥术（力场）"
+        },
+        {
+          "path": [
+            "rules",
+            1,
+            "choices",
+            1,
+            "label"
+          ],
+          "source": "Divine (spirit)",
+          "translation": "神术（精魂）"
+        },
+        {
+          "path": [
+            "rules",
+            1,
+            "choices",
+            2,
+            "label"
+          ],
+          "source": "Occult (mental)",
+          "translation": "异能（心灵）"
+        },
+        {
+          "path": [
+            "rules",
+            1,
+            "choices",
+            3,
+            "label"
+          ],
+          "source": "Primal (piercing)",
+          "translation": "原能（穿刺）"
+        },
+        {
+          "path": [
+            "rules",
+            1,
+            "prompt"
+          ],
+          "source": "Select the tradition of the spell you cast",
+          "translation": "选择你所施放法术的魔法传统"
+        }
+      ]
     },
     "Effect: Conductive Scales": {
       "name": "效果：导能鳞片 Effect: Conductive Scales",
@@ -84,6 +139,12 @@
     "Effect: Gleaming Armor": {
       "name": "效果：耀目宝甲 Effect: Gleaming Armor",
       "description": "<p>该生物的AC获得+2状态加值，并获得等于自身等级的所有能量伤害抗力。</p>"
+    }
+  },
+  "mapping": {
+    "ruleText": {
+      "path": "system",
+      "converter": "adventures-item-text"
     }
   }
 }

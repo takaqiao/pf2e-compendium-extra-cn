@@ -233,6 +233,10 @@
     "Effect: Doppelganger's Disguise": {
       "name": "效果：变形怪伪装 Effect: Doppelganger's Disguise",
       "description": "<p>你转变为另一种形态。</p>\n"
+    },
+    "Spell Effect: Enlarge (Huge)": {
+      "name": "法术效果：变巨术（巨型） Spell Effect: Enlarge (Huge)",
+      "description": "<p>在魔力的强化下，目标的体型变为巨型。其装备随之变大，但卸下后便恢复原本大小。该生物陷入笨拙 1。其触及增加 10 尺（若其原本为超小型，则增加 15 尺），且其近战伤害获得 +4 状态加值。</p>\n<p><em>注：本模组收录的这个变巨术效果副本升阶至 4 环，持续时间与原法术不同。</em></p>"
     }
   },
   "folders": {
