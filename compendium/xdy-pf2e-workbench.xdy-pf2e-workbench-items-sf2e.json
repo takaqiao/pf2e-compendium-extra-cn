@@ -1,0 +1,8 @@
+{
+  "entries": {
+    "dWbE9X5bsVMqiMUn": {
+      "name": "灵光：颂歌 Aura: Anthem",
+      "description": "<p>这是用于@UUID[Compendium.sf2e.spells.Item.smCC1LNhMb7Z1lrU]{颂歌}的近似灵光。该法术只影响与你结契的生物。由于系统没有记录结契关系，灵光会将效果赋予区域内的所有盟友。</p>\n<p>效果持续1轮。每次维持该法术时，重新施加效果或延长其持续时间。</p>"
+    }
+  }
+}
