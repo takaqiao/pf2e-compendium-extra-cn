@@ -11,6 +11,23 @@ const byId = {
   d3hjyhbyONclPT6X: ['Treat Wounds', '治疗伤势', TROVE],
   LITKMb5ug2jNsJJ8: ['Share Rage', '分享狂暴', TROVE],
   jAvpYRVaxsSgRa0y: ['Blur', '朦胧术', TROVE],
+  mcjI1U2IHPRz3WpH: ['Body', '躯击', TROVE],
+  wsLRT138X3GaxdRD: ['Icicle', '冰柱', TROVE],
+  PbBZKyggmIutI4e7: ['Stinger', '针刺', TROVE],
+  QtVFOznzqW7bmyv8: ['Temple Bell', '寺钟', TROVE],
+  PrrBHpKgqbztmZRQ: ['Demoralize', '挫败士气', TROVE],
+  RtcHjS6wrMiyRCfA: ['Tumble Through', '翻滚', TROVE],
+  RpnuRIMKweCRCZms: ['Rage', '狂暴', TROVE],
+  vFCIeZe6RurTVqOn: ['Disruptive Stance', '打断架势', TROVE],
+  ePuhQ7qG0smaZG2H: ['Fire Breath', '火焰吐息', TROVE],
+  ZuqswdkUKfuE2101: ['See Invisibility', '识破隐形', TROVE],
+  gxgEQtbRtp4GonRo: ['See The Unseen', '识破无形', TROVE],
+  hpyOySajzz9hUnkL: ['Dimension Door', '次元门', TROVE],
+  m8qkpx3aq9fzPO5O: ['Translocate', '次元移位', TROVE],
+  mJ0cUmISsEdGoCHc: ['Polar Ray', '极冰射线', TROVE],
+  dwll9RZINJD87nuD: ['Massacre', '大屠杀', TROVE],
+  p4v9kIY7oLmX1Fvy: ['Harmonize Self', '抱元守一', TROVE],
+  Q358f5d6YUihiI7Z: ['Wholeness of Body', '混元体', TROVE],
 };
 const troveActive = () => game.modules.get(TROVE)?.active && game.settings.menus.has(TROVE + '.force-trigger-refresh-menu');
 const animationName = ([en, zh]) => `${zh} ${en}`;
@@ -20,6 +37,9 @@ const graphLabels = {
   Slug: '标识符', 'RO Slug': '掷骰选项标识符', 'Trove Name': '动画库名称', Formatted: '格式化结果',
   Skill: '技能', Traits: '特征', arcana: '奥法', nature: '自然', religion: '宗教', occultism: '神秘',
   criticalSuccess: '大成功', success: '成功', criticalFailure: '大失败', failure: '失败', Template: '模板',
+  Source: '来源', Point: '位置点', 'Item Name': '物品名称', 'Item UUID': '物品 UUID', Persistent: '持续',
+  Crosshair: '准星', Distance: '距离', 'Position Name': '位置名称', Range: '射程', Rank: '环级',
+  Scale: '缩放比例', 'Snap Position': '吸附位置', Texture: '纹理', Width: '宽度',
 };
 
 const example = (text, keywords) => `<p>${text}</p><p><strong>Keywords:</strong> ${keywords}</p><p><em>Example Animation from Trigger Animations by @MrVauxs.</em></p>`;
@@ -29,6 +49,10 @@ const descriptions = new Map([
   [example('Animates on Fireball template placement. Has different animation quality variants.', 'fireball'),
     exampleCN('放置火球术模板时播放，可按动画质量使用不同版本。', 'fireball')],
   ['<p>Created by @Chasarooni</p>', '<p>作者为 @Chasarooni</p>'],
+  ['<p>Created by @Chasarooni</p><p></p><p>Also handles Intimidating Glare</p>', '<p>作者为 @Chasarooni</p><p></p><p>也适用于金刚怒目。</p>'],
+  ['<p>Rewritten by @Chasarooni</p><p>Original Animation from @MrVauxs</p>', '<p>由 @Chasarooni 改写</p><p>原动画作者为 @MrVauxs</p>'],
+  ['<p>Generated from Massacre (Scene.pmB2ToOT5BvoDRSH.Token.BfaDoB8iBg51Pab1.Actor.g1ms3xQfS6Ws7KGD.Item.4CEJayeml26kCcJh).</p><p><strong>Trigger: <code>trove-template:massacre</code></strong></p>',
+    '<p>根据大屠杀（Scene.pmB2ToOT5BvoDRSH.Token.BfaDoB8iBg51Pab1.Actor.g1ms3xQfS6Ws7KGD.Item.4CEJayeml26kCcJh）生成。</p><p><strong>触发器：<code>trove-template:massacre</code></strong></p>'],
 ]);
 
 const options = {
@@ -98,6 +122,19 @@ function localizeState(Node) {
 function graphTranslation(trigger) {
   const row = byId[trigger?.id];
   return trigger?.locked && row && trigger.name === row[0] && (row[2] === FRAMEWORK || troveActive()) ? row : null;
+}
+
+function localizeTeleportTarget(app) {
+  const node = app.nodes.get('cross-appearance')?.prototype;
+  const getInput = node?.getInputValue;
+  if (typeof getInput !== 'function' || typeof app.getTriggersSetting !== 'function') return;
+  node.getInputValue = async function (key, ...args) {
+    const value = await getInput.call(this, key, ...args);
+    if (key !== 'label' || value !== 'Teleport Location' || this.triggerName !== 'Translocate'
+        || this.triggerPath !== 'trigger-animations:anim-trigger:m8qkpx3aq9fzPO5O' || this.id !== 'bdjOQQpX4yR3Gkdp') return value;
+    const sources = app.getTriggersSetting()?.sources;
+    return Array.isArray(sources) && !sources.some(source => source.id === 'm8qkpx3aq9fzPO5O') ? '传送目的地' : value;
+  };
 }
 
 const basicAnimations = new Set(['ebxZUGnHWMSfzTrA','6SW915z6VBxcBUUF','aggumzuuzp85Pz16',
@@ -184,10 +221,16 @@ Hooks.once('setup', () => {
     const label = html.querySelector('[data-folder="Basic Animations"] [data-action="toggle-folder"]');
     replaceText(label, 'Basic Animations', '基础动画');
   });
-  if (troveActive()) Hooks.on('renderDialogV2', translateTroveDialog);
+  if (troveActive()) {
+    localizeTeleportTarget(app);
+    Hooks.on('renderDialogV2', translateTroveDialog);
+  }
 });
 
 const templates = {
+  'trove-teleport': ['Trove: Teleport', '动画库：传送',
+    'Prompt teleport location, then effect on Source token and quality gated effect on landing location',
+    '提示选择传送目的地，在来源指示物上播放效果，并根据动画质量设置在目的地播放相应效果。'],
   'trove-ontoken-source-to-target': ['Trove: On-Token (Source -> Target)', '动画库：来源与目标指示物',
     'Effect on the source token and on all targets; compatible with Trigger Animation Trove', '在来源指示物和所有目标上播放效果，兼容 Trigger Animation Trove。'],
   'trove-template-burst-emanation': ['Trove: Template (Burst/Cone/Emanation/Line)', '动画库：范围模板（爆发、锥形、弥漫、线形）',
@@ -228,7 +271,8 @@ function translateTroveDialog(dialog, html) {
       const header = p.querySelector('b');
       const text = p.nextSibling;
       if (!header || text?.nodeType !== 3) continue;
-      const folder = {Handlers: '处理程序', 'Basic Actions': '基本动作', Feats: '专长', Spells: '法术'}[header.textContent];
+      const folder = {Handlers: '处理程序', 'Basic Actions': '基本动作', Feats: '专长', Spells: '法术',
+        Attacks: '攻击', 'Class Features': '职业特性', 'Creature Actions': '生物动作'}[header.textContent];
       if (folder) replaceText(header, header.textContent, folder);
       const rows = Object.values(byId).filter(row => row[2] === TROVE);
       text.textContent = text.textContent.split(' • ').map(name => {

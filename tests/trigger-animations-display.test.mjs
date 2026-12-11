@@ -7,7 +7,7 @@ const script = readFileSync(new URL('../scripts/trigger-animations-display.mjs',
 const old = 'Tokens, tiles or regions the effect is masked to. Each entry adds a mask.';
 const current = 'Tokens, tiles, regions or PIXI Shapes the effect is masked to. Each entry adds a mask.';
 
-function fixture({system='pf2e', lang='cn', active=true, mask=current, motion=true} = {}) {
+function fixture({system='pf2e', lang='cn', active=true, mask=current, motion=true, trove=false, sources=[]} = {}) {
   const hooks = new Map();
   const Hooks = {on:(event, fn)=>hooks.set(event, fn), once:(event, fn)=>hooks.set(event, fn)};
   const set = new Map();
@@ -15,17 +15,36 @@ function fixture({system='pf2e', lang='cn', active=true, mask=current, motion=tr
   const definition = Object.freeze([{key:'persist',field:{options:choices}}]);
   class Motion {static get defineInputs() {return definition;}}
   class Move {get nodeName() {return '移动';} async apply(error) {throw error;}}
+  class CrossAppearance {async getInputValue(key) {return this.inputs[key];}}
   class Menu {
-    get application() {return {applicationKey:'trigger-animations:anim-trigger',nodes:new Map(motion ? [['motion', Motion],['motion-move',Move]] : [])};}
+    get application() {return {applicationKey:'trigger-animations:anim-trigger',getTriggersSetting:()=>({sources}),
+      nodes:new Map(motion ? [['motion', Motion],['motion-move',Move],['cross-appearance',CrossAppearance]] : [])};}
     async _prepareContext() {return {tags:{list:[]},variables:[]};}
   }
   const original = Menu.prototype._prepareContext;
-  const game = {system:{id:system}, modules:new Map([['trigger-animations',{active, version:'2.0.0'}]]),
+  const game = {system:{id:system}, modules:new Map([['trigger-animations',{active, version:'2.0.0'}],['pf2e-trigger-animations-trove',{active:trove}]]),
     settings:{menus:new Map([['trigger-animations.anim-trigger-menu',{type:Menu}]])}, i18n:{lang,localize:()=>mask,translations:set}};
+  if (trove) game.settings.menus.set('pf2e-trigger-animations-trove.force-trigger-refresh-menu', {});
   runInNewContext(script, {game,Hooks,foundry:{utils:{setProperty:(obj,key,value)=>obj.set(key,value)}}});
   hooks.get('setup')();
-  return {set,Menu,original,Motion,Move,definition,hooks};
+  return {set,Menu,original,Motion,Move,CrossAppearance,definition,hooks};
 }
+
+test('the teleport target keeps customized and world-owned labels', async () => {
+  const id = 'm8qkpx3aq9fzPO5O';
+  const sources = [];
+  const {CrossAppearance} = fixture({trove:true,sources});
+  const node = Object.assign(new CrossAppearance(),{id:'bdjOQQpX4yR3Gkdp',triggerName:'Translocate',
+    triggerPath:'trigger-animations:anim-trigger:'+id,inputs:{label:'Teleport Location',icon:'Teleport Location'}});
+  assert.equal(await node.getInputValue('label'), '传送目的地');
+  assert.equal(node.inputs.label, 'Teleport Location');
+  assert.equal(await node.getInputValue('icon'), 'Teleport Location');
+  node.inputs.label='Other destination';
+  assert.equal(await node.getInputValue('label'), 'Other destination');
+  node.inputs.label='Teleport Location';
+  sources.push({id});
+  assert.equal(await node.getInputValue('label'), 'Teleport Location');
+});
 
 test('mask tooltip follows the English source and preserves other translations', () => {
   const key = 'trigger-animations.anim-trigger.node.effect.visibility.io.masks.tooltip';

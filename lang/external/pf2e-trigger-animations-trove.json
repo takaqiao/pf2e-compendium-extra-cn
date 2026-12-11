@@ -5,6 +5,16 @@
         "label": "启用全部触发器",
         "hint": "重新询问是否启用全部触发器。之前关闭过提示，或希望再次启用全部触发器时，可以使用此项。"
       }
+    },
+    "notification": {
+      "no-jb2a": {
+        "header": "缺少 JB2A 动画素材",
+        "body": {
+          "issue-explained": "似乎还没有安装 JB2A。动画库中的所有动画都需要这个素材包才能播放。",
+          "versions": "请安装并启用<a href='{freeLink}'>免费版</a>或 <a href='{patreonLink}'>Patreon 版</a>。",
+          "version-diff-note": "动画库的每个动画都有免费版可以播放的替代效果。替代效果的动作或画面可能不如原效果贴切。"
+        }
+      }
     }
   }
 }
