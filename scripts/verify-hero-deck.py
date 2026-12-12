@@ -6,10 +6,10 @@ Run from any directory (Python standard library only):
     python scripts/verify-hero-deck.py --zip /path/to/module.zip
     python scripts/verify-hero-deck.py --source /path/to/pf2e-hero-deck-cn
 
-The embedded contracts come from pf2e-hero-deck-cn 1.0.0, commit b4139b2.
-They preserve the reviewed text and binding keys while allowing only the card
-image directory to change. --source additionally compares all 52 image bytes
-and the full JSON with that independently supplied original release directory.
+The card data and binding keys come from pf2e-hero-deck-cn 1.0.0, commit b4139b2.
+The i18n contract includes the revised stack settings, card dialog and hand HUD.
+--source additionally compares all 52 image bytes and the full JSON with the
+matching standalone translation.
 An intentional translation revision must update these contracts after review.
 This is a release-content gate; Foundry hook behavior needs runtime tests too.
 """
@@ -37,7 +37,7 @@ OLD_PREFIX = "modules/pf2e-hero-deck-cn/assets/cards/"
 LICENSE_PATH = "assets/hero-action-deck/LICENSE.txt"
 COMPAT_PATH = "scripts/hero-deck-compat.mjs"
 PACK_SHA256 = "55dd359238d0b38716fe1eea7294e671101122d4e00b9ffc0b0f3a6571f7f3fe"
-I18N_SHA256 = "da32676f39a874e74e666d15409c7854a91c76f499ae9fc099a33ed08eecbac7"
+I18N_SHA256 = "a7572392f6c313ceb3b68499c33c3bdf7e51225b765a5b7bcac720b5a1c29a89"
 PLACEHOLDERS = {
     "module-settings.hero-actions.max.name": [],
     "module-settings.hero-actions.max.hint": [],
@@ -178,7 +178,7 @@ def check_contents(contents, source):
         actual = sorted(re.findall(r"\{(\w+)\}", leaves[key]))
         require(actual == expected, f"{key}: placeholders {actual} != {expected}")
     require(json_digest(language) == I18N_SHA256,
-            "HAD i18n text differs from the reviewed 1.0.0 baseline")
+            "HAD i18n text differs from the reviewed translation")
 
     labels = contents.json("compendium/labels.json")
     titles = contents.json("compendium/titles.json")
@@ -231,7 +231,7 @@ def check_workflow():
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--zip", type=Path, help="also verify an actual release ZIP without extracting it")
-    parser.add_argument("--source", type=Path, help="original pf2e-hero-deck-cn 1.0.0 release directory")
+    parser.add_argument("--source", type=Path, help="matching pf2e-hero-deck-cn translation directory")
     args = parser.parse_args()
     failures = []
     source = Contents(args.source) if args.source else None
