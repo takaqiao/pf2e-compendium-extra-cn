@@ -8,7 +8,32 @@
   "pf2e-team-plus-magic": {
     "EssenceCasting": {
       "Enable": "启用精质施法",
-      "Disable": "停用精质施法"
+      "Disable": "停用精质施法",
+      "ActionPicker": {
+        "Name": "精质施法动作选择",
+        "Hint": "施放可用一至三个动作的精质法术或抽取戏法前，先选择要花费的动作数，精质会随之调整。关闭后，这类法术不会改变你的精质，需要你自行调整。",
+        "Prompt": "你要花费几个动作？当前精质为{value}点，上限为{max}点。",
+        "Manual": "施法但不改变精质",
+        "ManualWarning": "{spell}没有改变你的精质。请自行调整精质池。",
+        "Unchanged": "不变",
+        "Leak": "精质泄露",
+        "Cycle": "精质循环",
+        "DrawState": {
+          "0": "精质耗尽",
+          "2": "第二次抽取",
+          "3": "有限威能终焉"
+        }
+      },
+      "CycleCantrip": {
+        "Title": "完成精质循环",
+        "Content": "这道戏法可以使精质超过精质池上限，从而完成精质循环，让你的精质归零。要这样做吗？若选择否，你仍会施放这道戏法，但精质不变。"
+      },
+      "EncounterStart": {
+        "InitialDraw": "<strong>@UUID[Compendium.pf2e-team-plus-magic.items.Item.cYHvzy96aWk5n8yC]</strong> 你抽取{value}点精质。若你能行动，可选择少抽取一些。",
+        "UnstableDraw": "你也可以改用@UUID[Compendium.pf2e-team-plus-magic.items.Item.nWrMVX6rsQanqjlj]，尝试一次@Check[flat|dc:10|options:unstable-draw]，抽取至多{value}点精质。",
+        "Wellspring": "<strong>精质泉源魔法</strong> 魔力从你体内涌出。尝试一次@Check[flat|dc:15|options:wildessence-magic]。",
+        "WellspringUnstable": "<strong>精质泉源魔法</strong> 魔力从你体内涌出。你必须使用@UUID[Compendium.pf2e-team-plus-magic.items.Item.nWrMVX6rsQanqjlj]，抽取至多{value}点精质。尝试一次@Check[flat|dc:5|options:unstable-draw,unstabler-draw]。"
+      }
     },
     "MalleablePreparation": {
       "Enable": "启用可塑准备",

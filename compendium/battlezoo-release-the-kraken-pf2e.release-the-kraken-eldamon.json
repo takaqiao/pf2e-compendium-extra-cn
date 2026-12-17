@@ -5,8 +5,8 @@
       "name": "蹦跳跃进 Hop, Skip, and Jump",
       "description": "<p>你能轻松跃过敌人，若对方足够高大，甚至可以踩着其头顶借力弹起。当你进行垂直@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}且未使用@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}时，所能跳起的高度提高至15尺。你的跳跃水平距离增加10尺，作为跳高或@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}一部分的跳跃也同样增加（加上蛙跳，总计增加15尺）。</p><p>作为行走的一部分，你可以跳过身高不超过15尺的敌人，或踩着其头顶借力弹起，从而穿过任意数量此类敌人占据的方格。生物因这次移动触发反应而进行攻击检定时，承受–2环境减值。垂直移动的距离不计入你的移动距离，除非落点高于起点；在这种情况下，只有起点与落点之间的垂直高度差计入总移动距离。</p>"
     },
-    "Frog hop": {
-      "name": "蛙跳 Frog hop",
+    "Frog Hop": {
+      "name": "蛙跳 Frog Hop",
       "description": "<p>你强有力的后腿十分适合大胆跳跃，而且你也很擅长将黏舌附着在树枝、天花板和其他头顶物体上，将自己向前弹射。尽管你是水爱达梦，你的陆地速度仍为25尺，游泳速度为20尺。你可以用单动作使用@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}和@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}，而非花费2个动作。若如此做，你不执行最初的行走（也不会因没有先行走10尺而失败）。无需使用跳高，你就能用垂直@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}向上跳起5尺。你的跳跃水平距离也增加5尺，作为跳高或跳远一部分的跳跃同样适用。</p>"
     },
     "Leapfrog": {

@@ -90,6 +90,32 @@
         "drawings": {
           "path": "drawings",
           "converter": "textCollection"
+        },
+        "tokens": {
+          "path": "tokens",
+          "converter": "structured",
+          "cardinality": "many",
+          "container": "array",
+          "key": "_id",
+          "mapping": {
+            "_variants": [
+              {
+                "_when": {
+                  "all": [
+                    {
+                      "path": "actorId",
+                      "equals": "5zxmI4fJdDCrj8a7"
+                    },
+                    {
+                      "path": "name",
+                      "equals": "Stables"
+                    }
+                  ]
+                },
+                "name": "name"
+              }
+            ]
+          }
         }
       },
       "fallbackPolicy": [
@@ -3331,7 +3357,12 @@
           "name": "派佐 晨步桥 Paizo Dawnstep Bridge"
         },
         "E. Lumber Camp": {
-          "name": "E. 旧伐木营地 E. Lumber Camp"
+          "name": "E. 旧伐木营地 E. Lumber Camp",
+          "tokens": {
+            "uMaylyRfcNdfjW5S": {
+              "name": "马厩 Stables"
+            }
+          }
         },
         "Paizo Hand of Spring": {
           "name": "Paizo 妙手回春 Paizo Hand of Spring"
@@ -3881,7 +3912,12 @@
           "name": "唐入桥 Karahai Bridge"
         },
         "Paizo Lumber Camp": {
-          "name": "派佐旧伐木营地 Paizo Lumber Camp"
+          "name": "派佐旧伐木营地 Paizo Lumber Camp",
+          "tokens": {
+            "JE2PC5bLzOADvwYN": {
+              "name": "马厩 Stables"
+            }
+          }
         },
         "Event 2. Fiery Flower Fireworks": {
           "name": "事件2：焰花烟火 Event 2. Fiery Flower Fireworks"

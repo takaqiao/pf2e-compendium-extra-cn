@@ -319,6 +319,61 @@
       "description": "<p>这根坚固的木制权杖由活木长成，取材的树木随类型而愈发古老、愈具魔力；杖身遍布随季节变化的枝叶与花朵。权杖使你以木元素威能进行的威能攻击检定获得+1物品加值。</p><p>当你以木元素威能播种时，可以额外在一个与你已播种空间相邻的空间内播种。你可以启动权杖，以你的威能DC施放@UUID[Compendium.pf2e.spells-srd.Item.9I8mp7RkjeXbkYfx]{倒木术}戏法；若你还拥有《战斗动物园：爱达梦》中的强化法术专长，你会将权杖的物品加值加到该权杖的<em>倒木术</em>戏法伤害掷骰上。</p>",
       "unidentifiedName": "不寻常的物体 Unusual Object",
       "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Eternal Snowflake Nexus (Greater)": {
+      "name": "永恒雪花枢纽（高等） Eternal Snowflake Nexus (Greater)",
+      "description": "<p>这片硕大精巧的雪花如吊坠般悬在一条冰链上，无论周围温度如何都不会融化。若你是爱达梦训练家，当你绑定枢纽时，你的爱达梦的威能攻击检定获得+2物品加值。</p><p>只要你准备的爱达梦中有至少1只冰爱达梦，当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰爱达梦所用威能时豁免失败，或你的冰爱达梦用你的冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。只要该威能通常会造成冻结，即使敌人豁免成功或你的冰爱达梦的攻击检定失败，此效果也会生效。你的冰爱达梦每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。此外，你的非冰爱达梦在刷新后首次使用威能时，被它命中或豁免失败的敌人会陷入冻结1。若该威能造成了火焰伤害，则此效果不生效。</p><p>若你准备的爱达梦中有至少两只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}（普通命中或豁免失败时，仍只陷入冻结1）。你的冰爱达梦则获得元素化身职业的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.ceLBJbIGankbSsSH]{虹吸元素}动作。</p><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.CF2SDyYninhdJmnH]{效果：永恒雪花枢纽}</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object"
+    },
+    "Blizzard Scepter (Major)": {
+      "name": "暴风雪权杖（上等） Blizzard Scepter (Major)",
+      "description": "<p>这柄权杖由一根永不融化的冰柱制成，杖身环绕着一场微型暴风雪。权杖使你以冰元素威能进行的威能攻击检定获得+3物品加值。</p><p>当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。只要该冰威能通常会造成冻结，即使敌人对抗它的豁免成功或你的攻击检定失败，此效果也会生效。</p><p>你使用涉及豁免和攻击检定的冰威能时，只要造成伤害，就会使未冻结的敌人陷入冻结1，即使这些威能通常不会造成冻结（每个威能对每个敌人仍至多生效一次）。此外，若你的冰威能造成重击或敌人豁免大失败，权杖使冻结值额外增加2而非1。</p><p>你可以启动权杖，以你的威能DC施放@UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{冻伤术}戏法。若你还拥有《战斗动物园：爱达梦》中的强化法术专长，用这柄权杖施放的<em>冻伤术</em>戏法的伤害掷骰也会获得权杖的物品加值。</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object",
+      "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Blizzard Scepter (Greater)": {
+      "name": "暴风雪权杖（高等） Blizzard Scepter (Greater)",
+      "description": "<p>这柄权杖由一根永不融化的冰柱制成，杖身环绕着一场微型暴风雪。权杖使你以冰元素威能进行的威能攻击检定获得+2物品加值。</p><p>当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。只要该冰威能通常会造成冻结，即使敌人对抗它的豁免成功或你的攻击检定失败，此效果也会生效。</p><p>你可以启动权杖，以你的威能DC施放@UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{冻伤术}戏法。若你还拥有《战斗动物园：爱达梦》中的强化法术专长，用这柄权杖施放的<em>冻伤术</em>戏法的伤害掷骰也会获得权杖的物品加值。</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object",
+      "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Blizzard Scepter (Lesser)": {
+      "name": "暴风雪权杖（次等） Blizzard Scepter (Lesser)",
+      "description": "<p>这柄权杖由一根永不融化的冰柱制成，杖身环绕着一场微型暴风雪。权杖使你以冰元素威能进行的威能攻击检定获得+1物品加值。</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object",
+      "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Eternal Snowflake Nexus (Lesser)": {
+      "name": "永恒雪花枢纽（次等） Eternal Snowflake Nexus (Lesser)",
+      "description": "<p>这片硕大精巧的雪花如吊坠般悬在一条冰链上，无论周围温度如何都不会融化。若你是爱达梦训练家，当你绑定枢纽时，你的爱达梦的威能攻击检定获得+1物品加值。</p><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.CF2SDyYninhdJmnH]{效果：永恒雪花枢纽}</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object"
+    },
+    "Eternal Snowflake Nexus (Supreme)": {
+      "name": "永恒雪花枢纽（至高） Eternal Snowflake Nexus (Supreme)",
+      "description": "<p>这片硕大精巧的雪花如吊坠般悬在一条冰链上，无论周围温度如何都不会融化。若你是爱达梦训练家，当你绑定枢纽时，你的爱达梦的威能攻击检定获得+3物品加值。</p><p>当你绑定枢纽时，你的魅力调整值提高1，或提高至+4，取结果较高者。若你是以智力为关键属性的爱达梦研究者，你可以改为使智力获得这些益处。</p><p>只要你准备的爱达梦中有至少1只冰爱达梦，当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰爱达梦所用威能时豁免失败，或你的冰爱达梦用你的冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1（若威能造成重击或敌人豁免大失败，则多增加2）。只要该威能通常会造成冻结，即使敌人豁免成功或你的冰爱达梦的攻击检定失败，此效果也会生效。你的冰爱达梦每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。此外，你的非冰爱达梦在刷新后首次使用威能时，被它命中或豁免失败的敌人会陷入冻结1。若该威能造成了火焰伤害，则此效果不生效。</p><p>若你准备的爱达梦中有至少两只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}（普通命中或豁免失败时，仍只陷入冻结1）。你的冰爱达梦则获得元素化身职业的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.ceLBJbIGankbSsSH]{虹吸元素}动作。</p><p>若你准备的爱达梦中有至少三只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结3}。你的冰爱达梦则获得元素化身同名专长的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.3rTIjctViLuy2SOw]{强压元素}动作。</p><p>若你准备的爱达梦中有至少四只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}，普通命中或豁免失败时则陷入冻结2。你的冰爱达梦则获得元素化身同名专长的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.Wz1GI7VJ8clmkN8f]{涌动元素}动作。</p><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.CF2SDyYninhdJmnH]{效果：永恒雪花枢纽}</p><hr /><p><em>Foundry注：若你是爱达梦研究者，且关键属性为智力，你可以前往此物品的详情标签页，将其巅峰属性改为智力。</em></p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object"
+    },
+    "Blizzard Scepter (Supreme)": {
+      "name": "暴风雪权杖（至高） Blizzard Scepter (Supreme)",
+      "description": "<p>这柄权杖由一根永不融化的冰柱制成，杖身环绕着一场微型暴风雪。权杖使你以冰元素威能进行的威能攻击检定获得+3物品加值。</p><p>当你绑定权杖时，你的感知调整值提高1，或提高至+4，取结果较高者。</p><p>当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。只要该冰威能通常会造成冻结，即使敌人对抗它的豁免成功或你的攻击检定失败，此效果也会生效。</p><p>你使用涉及豁免和攻击检定的冰威能时，只要造成伤害，就会使未冻结的敌人陷入冻结1，即使这些威能通常不会造成冻结（每个威能对每个敌人仍至多生效一次）。此外，若你的冰威能造成重击或敌人豁免大失败，权杖使冻结值额外增加2而非1。即使敌人已经冻结，上述提高冻结值的效果依然适用，但每个威能对每个敌人仍至多生效一次。</p><p>你可以启动权杖，以你的威能DC施放@UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{冻伤术}戏法。若你还拥有《战斗动物园：爱达梦》中的强化法术专长，用这柄权杖施放的<em>冻伤术</em>戏法的伤害掷骰也会获得权杖的物品加值。</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object",
+      "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Eternal Snowflake Nexus (Major)": {
+      "name": "永恒雪花枢纽（上等） Eternal Snowflake Nexus (Major)",
+      "description": "<p>这片硕大精巧的雪花如吊坠般悬在一条冰链上，无论周围温度如何都不会融化。若你是爱达梦训练家，当你绑定枢纽时，你的爱达梦的威能攻击检定获得+3物品加值。</p><p>只要你准备的爱达梦中有至少1只冰爱达梦，当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰爱达梦所用威能时豁免失败，或你的冰爱达梦用你的冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1（若威能造成重击或敌人豁免大失败，则多增加2）。只要该威能通常会造成冻结，即使敌人豁免成功或你的冰爱达梦的攻击检定失败，此效果也会生效。你的冰爱达梦每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。此外，你的非冰爱达梦在刷新后首次使用威能时，被它命中或豁免失败的敌人会陷入冻结1。若该威能造成了火焰伤害，则此效果不生效。</p><p>若你准备的爱达梦中有至少两只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}（普通命中或豁免失败时，仍只陷入冻结1）。你的冰爱达梦则获得元素化身职业的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.ceLBJbIGankbSsSH]{虹吸元素}动作。</p><p>若你准备的爱达梦中有至少三只冰爱达梦，当你的非冰爱达梦在刷新后使用的第一个威能造成重击或使敌人豁免大失败时，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结3}。你的冰爱达梦则获得元素化身同名专长的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-actions.Item.3rTIjctViLuy2SOw]{强压元素}动作。</p><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.CF2SDyYninhdJmnH]{效果：永恒雪花枢纽}</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object"
+    },
+    "Blizzard Scepter (Standard)": {
+      "name": "暴风雪权杖（标准） Blizzard Scepter (Standard)",
+      "description": "<p>这柄权杖由一根永不融化的冰柱制成，杖身环绕着一场微型暴风雪。权杖使你以冰元素威能进行的威能攻击检定获得+1物品加值。</p><p>当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。</p><p>你可以启动权杖，以你的威能DC施放@UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{冻伤术}戏法。若你还拥有《战斗动物园：爱达梦》中的强化法术专长，用这柄权杖施放的<em>冻伤术</em>戏法的伤害掷骰也会获得权杖的物品加值。</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object",
+      "unidentifiedDescription": "这个物体的性质尚不明确。"
+    },
+    "Eternal Snowflake Nexus (Standard)": {
+      "name": "永恒雪花枢纽（标准） Eternal Snowflake Nexus (Standard)",
+      "description": "<p>这片硕大精巧的雪花如吊坠般悬在一条冰链上，无论周围温度如何都不会融化。若你是爱达梦训练家，当你绑定枢纽时，你的爱达梦的威能攻击检定获得+1物品加值。</p><p>只要你准备的爱达梦中有至少1只冰爱达梦，当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的冰爱达梦所用威能时豁免失败，或你的冰爱达梦用你的冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。你的冰爱达梦每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。此外，你的非冰爱达梦在刷新后首次使用威能时，被它命中或豁免失败的敌人会陷入冻结1。若该威能造成了火焰伤害，则此效果不生效。</p><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.CF2SDyYninhdJmnH]{效果：永恒雪花枢纽}</p>",
+      "unidentifiedName": "不寻常的物体 Unusual Object"
     }
   },
   "folders": {
@@ -326,7 +381,8 @@
     "Implements of Fire": "火之器具 Implements of Fire",
     "Implements of Earth": "土之器具 Implements of Earth",
     "Implements of Air": "气之器具 Implements of Air",
-    "Implements of Wood": "木之器具 Implements of Wood"
+    "Implements of Wood": "木之器具 Implements of Wood",
+    "Implements of Ice": "冰之器具 Implements of Ice"
   },
   "mapping": {
     "unidentifiedName": "system.identification.unidentified.name",

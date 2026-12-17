@@ -83,6 +83,9 @@ function displayText(rules, path) {
   if (!isRecord(rule)) return undefined;
   const key = ownValue(rule, 'key');
   const field = path[1];
+  if (key === 'ChoiceSet' && field === 'choices' && path.length === 4 && path[3] === 'label'
+      && ownValue(rule, 'flag') === 'skill' && ownValue(rule, 'label') === 'Enhanced Aid'
+      && pathValue(rule, ['choices', path[2], 'value']) === 'secrets-lore') return pathValue(rule, path.slice(1));
   if (key === 'AspectForm') {
     if (field === 'label' || field === 'choices') return pathValue(rule, path.slice(1));
     if (field === 'base') return statblockText(ownValue(rule, 'base'), path.slice(2));

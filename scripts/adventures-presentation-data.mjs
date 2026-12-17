@@ -2976,6 +2976,76 @@ export default {
       "source": "Ally",
       "after": "盟友",
       "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-426",
+      "surface": "journey",
+      "source": "Click a start segment on the map and Approach it to set out.",
+      "after": "点击地图上的一个起始路段，再选择行进至此路段，即可出发。",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-427",
+      "surface": "journey",
+      "source": "One-way path",
+      "after": "单向路线",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-428",
+      "surface": "journey",
+      "source": "Resolved",
+      "after": "已解决",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-429",
+      "surface": "journey",
+      "source": "Inaccessible",
+      "after": "无法抵达",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-430",
+      "surface": "journey",
+      "source": "Danger rules",
+      "after": "险情规则",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-431",
+      "surface": "journey",
+      "source": "Inclemency rules",
+      "after": "恶劣环境规则",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-432",
+      "surface": "journey",
+      "source": "Navigation rules",
+      "after": "导航规则",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-433",
+      "surface": "journey",
+      "source": "Discovery rules",
+      "after": "发现规则",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-434",
+      "surface": "journey",
+      "source": "Abundance rules",
+      "after": "丰饶规则",
+      "disposition": "translated"
+    },
+    {
+      "id": "adventures-ui-435",
+      "surface": "journey",
+      "source": "Special rules",
+      "after": "特殊事件规则",
+      "disposition": "translated"
     }
   ]
 };

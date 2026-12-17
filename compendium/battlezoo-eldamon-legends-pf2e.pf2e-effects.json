@@ -29,7 +29,7 @@
         "entries": [
           {
             "path": [
-              6,
+              7,
               "value",
               2,
               "text"
@@ -118,7 +118,7 @@
     },
     "Shrouded": {
       "name": "影蔽 Shrouded",
-      "description": "<p>黑暗威能和效果可能使生物获得影蔽状态。影蔽状态总是具有数值，范围为1至3。影蔽生物周围的光照会根据该状态的数值和周围的光照等级而受到遮蔽。这既影响影蔽生物的视觉，也影响其他生物看见它的能力。影蔽状态基本上会使影蔽生物的光照等级降低等于该状态数值的级数（明亮光照降为昏暗光照，昏暗光照降为黑暗，黑暗降为类似4环<em>@UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{黑暗术}</em>法术的超自然黑暗）；但昏暗光照中的影蔽1只会使生物对昏暗视觉处于隐蔽状态，而不会形成完全的黑暗。</p>\n<p>此外，该生物为躲藏和潜行进行的隐秘检定获得等于影蔽值的环境加值。处于影蔽状态时，可以融入阴影来躲藏和潜行；但在明亮区域中，笼罩你的黑暗仍可能使你的大致位置显而易见，就像带着可见灵光潜行仍可能暴露你一样；在这种情况下，你会处于藏匿而非无踪状态。</p>\n<p>若影蔽生物将要获得@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.5tWqbv3Iu1FlrOx6]{辉光}状态，则改为失去影蔽状态；反之亦然。</p>\n<p>若需了解每一种影蔽值与每一种光照等级组合下如何应用影蔽状态的完整说明，请参阅“@UUID[JournalEntry.GfmgMfxWoAkjccTQ.JournalEntryPage.7A4XisITzN9KG7Qd#shrouded-full-examples]{影蔽完整示例}”边栏。</p>"
+      "description": "<p>黑暗威能和效果可能使生物获得影蔽状态。影蔽状态总是具有数值，范围为1至3。影蔽生物周围的光照会根据该状态的数值和周围的光照等级而受到遮蔽。这既影响影蔽生物的视觉，也影响其他生物看见它的能力。影蔽状态基本上会使影蔽生物的光照等级降低等于该状态数值的级数（明亮光照降为昏暗光照，昏暗光照降为黑暗，黑暗降为类似4环<em>@UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{黑暗术}</em>法术的超自然黑暗）；但昏暗光照中的影蔽1只会使生物对昏暗视觉处于隐蔽状态，而不会形成完全的黑暗。</p>\n<p>此外，该生物为躲藏和潜行进行的隐秘检定获得等于影蔽值的环境加值。处于影蔽状态时，可以融入阴影来躲藏和潜行；但在明亮区域中，笼罩你的黑暗仍可能使你的大致位置显而易见，就像带着可见灵光潜行仍可能暴露你一样；在这种情况下，你会处于藏匿而非无踪状态。</p>\n<p>若影蔽生物将要获得@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.5tWqbv3Iu1FlrOx6]{辉光}状态，则改为失去影蔽状态；反之亦然。</p>\n<p>若需了解每一种影蔽值与每一种光照等级组合下如何应用影蔽状态的完整说明，请参阅“@UUID[Compendium.battlezoo-eldamon-pf2e.journals.JournalEntry.QsiJY2HP4WuA7Ntt.JournalEntryPage.7A4XisITzN9KG7Qd#shrouded-full-examples]{影蔽完整示例}”边栏。</p>"
     },
     "Effect: Aqua Punch": {
       "name": "效果：水之重拳 Effect: Aqua Punch",
@@ -309,7 +309,7 @@
     },
     "Effect: Living Amber Nexus": {
       "name": "效果：活琥珀枢纽 Effect: Living Amber Nexus",
-      "description": "<p>由@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.3n8yVb6xMO3Gnti5]{活琥珀枢纽（次等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.5jEwNqDW4uoxd9yy]{活琥珀枢纽（标准）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.6RI0o5cOupK4mEHB]{活琥珀枢纽（高等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.JupXMUDImxoSUwEx]{活琥珀枢纽（上等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.80rGqOyBzKkFsP87]{活琥珀枢纽（至高）}授予</p><p>你的威能攻击检定获得物品加值。若来源角色已准备至少1只木爱达梦，而你是木爱达梦，你可以额外在与你已播种空间相邻的空间内播种。若你不是木爱达梦，则改为可以在刷新后使用的第一个威能的区域或目标中，选择一个空间播种。</p><p>若来源角色已准备至少2只木爱达梦，你可以在刷新后的第一个威能中选择两个空间播种。若你是木爱达梦，你获得虹吸元素动作。</p><p>若来源角色已准备至少3只木爱达梦，你可以在刷新后的第一个威能中选择三个空间播种，并获得植物与木抗力15。若你是木爱达梦，你获得强压元素动作。</p><p>若来源角色已准备至少3只木爱达梦，你可以在刷新后的第一个威能中选择四个空间播种。若你是木爱达梦，你获得涌动元素动作。</p>"
+      "description": "<p>由@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.3n8yVb6xMO3Gnti5]{活琥珀枢纽（次等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.5jEwNqDW4uoxd9yy]{活琥珀枢纽（标准）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.6RI0o5cOupK4mEHB]{活琥珀枢纽（高等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.JupXMUDImxoSUwEx]{活琥珀枢纽（上等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.80rGqOyBzKkFsP87]{活琥珀枢纽（至高）}授予</p><p>你的威能攻击检定获得物品加值。若来源角色已准备至少1只木爱达梦，而你是木爱达梦，你可以额外在与你已播种空间相邻的空间内播种。若你不是木爱达梦，则改为可以在刷新后使用的第一个威能的区域或目标中，选择一个空间播种。</p><p>若来源角色已准备至少2只木爱达梦，且你是非木爱达梦，你可以在刷新后的第一个威能中选择两个空间播种。若你是木爱达梦，你获得虹吸元素动作。</p><p>若来源角色已准备至少3只木爱达梦，且你是非木爱达梦，你可以在刷新后的第一个威能中选择三个空间播种，并获得植物与木抗力15。若你是木爱达梦，你获得强压元素动作。</p><p>若来源角色已准备至少4只木爱达梦，且你是非木爱达梦，你可以在刷新后的第一个威能中选择四个空间播种。若你是木爱达梦，你获得涌动元素动作。</p>"
     },
     "Effect: Yggdrasil": {
       "name": "效果：世界树 Effect: Yggdrasil",
@@ -407,6 +407,138 @@
     "Effect: Gather Pollen": {
       "name": "效果：采集花粉 Effect: Gather Pollen",
       "description": "<p>目标的攻击检定、察觉检定和技能检定承受–1状态减值，持续1轮</p>"
+    },
+    "Effect: Pallid Frostbite": {
+      "name": "效果：苍白冻伤 Effect: Pallid Frostbite",
+      "description": "<p>你使一个生物冻伤，让其冻结的身体变得脆弱，更容易受到物理攻击的伤害。</p>"
+    },
+    "Effect: Eternal Snowflake Nexus": {
+      "name": "效果：永恒雪花枢纽 Effect: Eternal Snowflake Nexus",
+      "description": "<p>由@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.bqUBgEIjNHgJiIYM]{永恒雪花枢纽（次等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.trqQ1ujVLYBmw8Ub]{永恒雪花枢纽（标准）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.D3IUEY38jmIP4UtU]{永恒雪花枢纽（高等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.joocwDnc8PqtJspK]{永恒雪花枢纽（上等）}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-equipment.Item.bsUdGgs6R1HGqH0P]{永恒雪花枢纽（至高）}授予</p><p>你的威能攻击检定获得物品加值。若来源角色已准备至少1只冰爱达梦，且你是冰爱达梦，当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人在对抗你的威能时豁免失败，或你的冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。若你是非冰爱达梦，在刷新后使用威能时，被你命中或豁免失败的敌人会陷入冻结1。若该威能造成了火焰伤害，则此效果不生效。</p><p>若来源角色已准备至少2只冰爱达梦，且你是非冰爱达梦，当你刷新后使用的第一个威能造成重击或使敌人豁免大失败时，你会使该敌人陷入冻结2。若你是冰爱达梦，你获得虹吸元素动作。</p><p>若来源角色已准备至少3只冰爱达梦，且你是非冰爱达梦，当你刷新后使用的第一个威能造成重击或使敌人豁免大失败时，你会使该敌人陷入冻结3。若你是冰爱达梦，你获得强压元素动作。</p><p>若来源角色已准备至少4只冰爱达梦，且你是非冰爱达梦，当你刷新后使用的第一个威能造成重击或使敌人豁免大失败时，你会使该敌人陷入冻结4。若你是冰爱达梦，你获得涌动元素动作。</p>"
+    },
+    "Frozen (Deathly Chill)": {
+      "name": "冻结（死亡寒意） Frozen (Deathly Chill)",
+      "description": "<p>目标的每个回合结束时，它受到若干个d10的伤害，骰子数量等于当前@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}值（例如当前为冻结5，回合结束时便受到5d10伤害）。这不是持续伤害，不能以消除持续伤害的方式移除；它会一直持续至目标不再冻结，届时效果结束。</p>\n<p>@Damage[(@item.badge.value)d10[cold]]</p>",
+      "badgeLabels": {
+        "sourceId": "Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.GxeutBq3kooYKzH1",
+        "entries": [
+          {
+            "path": [
+              0
+            ],
+            "source": "Frozen 1",
+            "translation": "冻结1"
+          },
+          {
+            "path": [
+              1
+            ],
+            "source": "Frozen 2",
+            "translation": "冻结2"
+          },
+          {
+            "path": [
+              2
+            ],
+            "source": "Frozen 3",
+            "translation": "冻结3"
+          },
+          {
+            "path": [
+              3
+            ],
+            "source": "Frozen 4",
+            "translation": "冻结4"
+          },
+          {
+            "path": [
+              4
+            ],
+            "source": "Frozen 5",
+            "translation": "冻结5"
+          },
+          {
+            "path": [
+              5
+            ],
+            "source": "Frozen 6",
+            "translation": "冻结6"
+          },
+          {
+            "path": [
+              6
+            ],
+            "source": "Frozen 7",
+            "translation": "冻结7"
+          },
+          {
+            "path": [
+              7
+            ],
+            "source": "Frozen 8",
+            "translation": "冻结8"
+          },
+          {
+            "path": [
+              8
+            ],
+            "source": "Frozen 9",
+            "translation": "冻结9"
+          },
+          {
+            "path": [
+              9
+            ],
+            "source": "Frozen 10",
+            "translation": "冻结10"
+          },
+          {
+            "path": [
+              10
+            ],
+            "source": "Frozen 11",
+            "translation": "冻结11"
+          },
+          {
+            "path": [
+              11
+            ],
+            "source": "Frozen 12",
+            "translation": "冻结12"
+          }
+        ]
+      }
+    },
+    "Effect: Ice Armor": {
+      "name": "效果：冰甲 Effect: Ice Armor",
+      "description": "<p>你的AC获得+2环境加值，你还获得等于自身等级的临时生命值。</p>",
+      "badgeLabels": {
+        "sourceId": "Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.VzlrvHWxDCeWEd12",
+        "entries": [
+          {
+            "path": [
+              0
+            ],
+            "source": "Ice Armor 1",
+            "translation": "冰甲1"
+          },
+          {
+            "path": [
+              1
+            ],
+            "source": "Ice Armor 2",
+            "translation": "冰甲2"
+          }
+        ]
+      }
+    },
+    "Effect: Ice Shield": {
+      "name": "效果：冰霜护盾 Effect: Ice Shield",
+      "description": "<p>对抗该攻击检定时，你的AC获得+2环境加值，且该加值持续至当前生物的回合结束。你还获得等于自身等级的临时生命值，同样持续至当前生物的回合结束。</p>"
+    },
+    "Effect: Transform Pattern": {
+      "name": "效果：变换纹样 Effect: Transform Pattern",
+      "description": "<p>由@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-features.Item.O1TAAtBNFnn4LF38]{可控暴雪}授予</p><p>你为@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}进行的检定获得+2环境加值。</p>"
     }
   },
   "folders": {
@@ -415,7 +547,8 @@
     "Water": "水 Water",
     "Earth": "土 Earth",
     "Air": "气 Air",
-    "Wood": "木 Wood"
+    "Wood": "木 Wood",
+    "Ice": "冰 Ice"
   },
   "mapping": {
     "badgeLabels": {

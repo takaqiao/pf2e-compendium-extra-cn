@@ -27,7 +27,16 @@ export function aspectText(kind, text, context = {}) {
   else if (kind === 'issue') {
     result = source.replace(/^(?:(.+): )?No option is available\.$/, (_, name) => `${name ? `${name}：` : ''}没有可用选项。`)
       .replace(/^(?:(.+): )?Pick (\d+) \((\d+) picked\)\.$/, (_, name, count, picked) => `${name ? `${name}：` : ''}选择${count}项（已选${picked}项）。`);
-  } else if (kind === 'changed') result = source.replace(/^was (.+)$/, (_, value) => `原为${value === 'nothing' ? '无' : saves(value)}`);
+  } else if (kind === 'changed') {
+    const fused = /^was fused with (.+)$/.exec(source);
+    result = fused ? `原先与${fused[1] === 'another aspect' ? '另一个层面' : fused[1]}融合`
+      : source.replace(/^was (.+)$/, (_, value) => `原为${value === 'nothing' ? '无' : saves(value)}`);
+  } else if (kind === 'fused') result = source.replace(/^Fused aspect( \d+)?$/, '融合层面$1');
+  else if (kind === 'source') result = source.replace(/ \(other spell\)$/, '（其他法术）');
+  else if (kind === 'fusion-tooltip') {
+    result = source === "Your preset's fused aspect isn't available here" ? '此处无法使用预设中的融合层面。'
+      : source.replace(/^No uses of (.+) left$/, '$1的使用次数已耗尽。');
+  } else if (kind === 'Lower rank') result = source.replace(/^([-−]\d+) to AC and checks, counted below$/, 'AC 和检定 $1，已计入下方数值');
   else if (kind === 'save-choice' || kind === 'Saves') result = saves(source);
   else if (kind === 'size-card') {
     result = source.replace(/^reach (\d+) ft$/, '触及$1尺').replace(/^\+(\d+) ft Speed$/, '+$1尺速度')
@@ -99,10 +108,19 @@ export function presentAspect(app, root, context) {
     ['.window-title', 'title'], ['.aspect-mode', 'mode'], ['.aspect-caster', 'caster'],
     ['.aspect-field > p.hint', 'count'], ['.aspect-issue, .aspect-issues > li', 'issue'],
     ['.aspect-changed', 'changed'], ['.aspect-saves .aspect-choice > span', 'save-choice'],
+    ['.aspect-fused-header > span:first-child', 'fused'], ['.aspect-fused-header select option[value]', 'source'],
     ['.aspect-size > span, .aspect-field > p', 'size-card'],
     ['.aspect-strikes > li', 'strike'], ['.aspect-strikes .aspect-traits', 'strike-traits'],
     ['.aspect-art-bestiary > span', 'art-use'], ['.aspect-art > p.hint', 'art-missing'],
   ]) for (const element of root.querySelectorAll(selector)) count += directText(element, kind, context);
+  for (const element of root.querySelectorAll('.aspect-fusion .aspect-changed[data-tooltip]')) {
+    const before = element.dataset.tooltip, after = aspectText('fusion-tooltip', before, context);
+    if (after !== before) { element.dataset.tooltip = after; count++; }
+  }
+  for (const button of root.querySelectorAll('.aspect-fusion [data-action="removeFused"][data-tooltip="Remove"]')) {
+    button.dataset.tooltip = '移除';
+    count++;
+  }
   for (const element of root.querySelectorAll('.aspect-art-row > label[data-tooltip]')) {
     const before = element.getAttribute('data-tooltip'), after = aspectText('art-tooltip', before, context);
     if (after !== before) { element.setAttribute('data-tooltip', after); count++; }

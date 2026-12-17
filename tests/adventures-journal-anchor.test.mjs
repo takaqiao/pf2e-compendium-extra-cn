@@ -63,6 +63,20 @@ for (const system of ['pf2e', 'sf2e']) test(`${system} links resolve the transla
   assert.deepEqual(calls, [{sheet, context, options}]);
 });
 
+for (const system of ['pf2e', 'sf2e']) test(`${system} Journey rules open each event section without duplicating its heading`, async t => {
+  const {sheet} = fixture(t, system);
+  const id = 'wEU33reFF9oFHwJO';
+  const data = JSON.parse(readFileSync(new URL(`../compendium/${sourceModule}.${system}-journals.json`, import.meta.url), 'utf8'));
+  sheet.page.uuid = pageUuid(system).replace(pageId, id);
+  sheet.page.text.content = data.entries[journalId].pages[id].text;
+  const expected = {dangers: '险情', inclemencies: '恶劣环境', navigations: '导航',
+    discoveries: '发现', abundances: '丰饶', 'special-events': '特殊事件'};
+  const toc = Object.fromEntries(Object.values(expected).map(text => [text, {text, level: 2}]));
+  await sheet._onRender({toc}, {});
+  for (const [slug, name] of Object.entries(expected)) assert.equal(sheet.toc[slug], toc[name]);
+  assert.deepEqual(Object.keys(sheet.toc), Object.keys(toc));
+});
+
 test('English content retains its native heading and anchor', async t => {
   const {sheet} = fixture(t);
   sheet.page.text.content = '<h2>Never Die</h2><p>Original rules.</p>';

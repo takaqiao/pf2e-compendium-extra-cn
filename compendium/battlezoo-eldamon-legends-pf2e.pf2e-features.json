@@ -82,10 +82,6 @@
       "name": "传奇记忆 Legendary Memory",
       "description": "<p>你能记住自己曾到访过的任何地点的一切，包括按顺序完美记住一生中的所有旅程。你的传奇记忆是一种魔法效果，因此，保护某个地点使其无法被记住的魔法，或直接干扰你记忆的魔法，都可以反制或消除其效果。</p>"
     },
-    "No Match For Me": {
-      "name": "不是我的对手 No Match For Me",
-      "description": "<p>你用于[[/act demoralize]]的威吓检定获得+1环境加值。对自你上个回合开始以来，被你的打击或使用威能攻击检定的元素威能命中过的敌人，此加值提升至+2。</p>"
-    },
     "Hoard Investiture": {
       "name": "宝藏绑定 Hoard Investiture",
       "description": "<p>与你缔约的凡人可以让魔法物品与宝藏同调，使其在你相位移入凡世时成为你的一部分。每当这位凡人绑定一件穿戴物品时，都可以选择随身携带它，让它与你的宝藏同调，而非自己穿戴。如此做时，该物品仍占用其一个正常的绑定栏位，但当你相位移入时，若该物品仍由其持有，你会穿戴着它相位移入，只要没有其他因素阻止，就能正常获得它的益处并启动它。这不会让你在不符合资格时获得物品益处或启动物品；你不能从只向矮人提供益处的物品中获益，不能使用施放法术启动方式，也不能通过巅峰物品提升属性。</p>"
@@ -304,6 +300,63 @@
     "Sucker Feet": {
       "name": "吸盘足 Sucker Feet",
       "description": "<p>你的脚具有吸附力，能让你攀附在物体表面。你获得等于陆地速度一半的攀爬速度。在进化形态下，你的第二对手臂末端也长有吸盘，使你的攀爬速度提高至等于陆地速度。</p>"
+    },
+    "Polar Wrestler": {
+      "name": "极地摔跤手 Polar Wrestler",
+      "description": "<p>你的双臂强健有力，利爪随时都能擒住敌人。你为@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}进行的运动检定不受具有攻击特征的威能所产生的多重攻击减值影响（其他来源的多重攻击减值仍然适用，且这些检定仍会增加你的多重攻击减值）。擒拿处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的生物时，你的运动检定获得等于该生物冻结值的环境加值（至多+4）。</p>"
+    },
+    "Unbearable Chill": {
+      "name": "难耐严寒 Unbearable Chill",
+      "description": "<p>你的冰威能使已冻结的生物感到格外寒冷。当你用冰威能伤害冻结生物时，你对它造成的寒冷伤害获得+2状态加值。若你的威能DC熟练等级为专家，此加值提高至+4，大师时提高至+5，传奇时提高至+6。和往常一样，此加值仅适用于元素威能本身造成的寒冷伤害，不适用于持续寒冷伤害。不过，此伤害加值仍适用于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-powers.Item.X79sfGupBRbbo8Ci]{死亡寒意}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-powers.Item.c3GmizXJHeV2eLAB]{寒霜拥抱}、@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-powers.Item.1Jm8tYBAMSa4w2bb]{雪原}及其他会多次造成伤害的威能。</p>"
+    },
+    "Ice Element": {
+      "name": "冰元素 Ice Element",
+      "description": "<p>冰元素体现了冬季、冰与雪的极地寒意，因此着重于冻结和阻碍敌人的威能。冻结状态本身无法剥夺敌人的动作，但配合移动和站位，冰威能能逼迫敌人作出选择：花费一个动作除冰，或因速度降低而移动两次。使用冰元素的人借此迫使敌人进退两难，削弱其攻势。他们也能学会其他技巧，利用敌人较高的冻结值，惩罚选择留在原地的敌人。</p>\n<p><strong>积冰：</strong> 冻结状态通常不能累加，但冰爱达梦和冰元素化身可以将自身威能造成的冻结值累加，上限为5，每4级再提高1点（20级时至多10）。例如，同一个元素化身先使敌人获得冻结2，再造成冻结3，该敌人便会变为冻结5。若两个爱达梦或元素化身对同一个生物造成冻结，其数值不能累加。</p>\n<p><strong>关联伤害类型：</strong> 寒冷</p>\n<p><strong>关联特征：</strong> 寒冷</p>\n<h2>冰元素关键术语</h2>\n<p>以下术语会出现在几乎每个冰元素威能中。</p>\n<p><strong>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}：</strong> 冻结状态始终具有数值。冻结生物的身体逐渐结冰，使其各项速度承受等于–5尺×冻结值的状态减值，例如冻结4时为–20尺。冻结生物或相邻盟友可以花费一个交互动作除冰，使冻结值降低4。具有火焰特征的生物改为使自身或盟友的冻结值降低5。生物对冻结生物使用具有火焰特征或会造成火焰伤害的效果时，可以选择使后者的冻结值降低4，无论是否实际造成火焰伤害。冻结状态通常与其他状态一样不能累加，但冰爱达梦和元素化身具有特殊能力，可以累加自身威能造成的冻结值。</p>\n<h2>无手交互</h2>\n<p>没有手的生物能否使用交互动作，规则存在一定模糊之处；但另一方面，若不能使用，它们便无法移除弓的重击专精效果。无论如何，就冻结状态而言，任何生物都可以使用移除冻结所需的交互动作。</p>\n<h2>其他能力</h2>\n<p>若你的元素是冰，你从元素涌动动作、元素护盾动作，以及效果随元素变化的元素化身专长中获得以下能力与效果。</p>\n<p><strong>元素移行</strong> 你冻结脚下空气中的水分，在其融化前短暂踏空而行。这条冰径通常视为困难地形。从坚实表面开始行走时，你可以在空中移动，向上或向下的倾角至多45度。不过，行走动作结束后，若不在能支撑体重的表面上，你可以再使用一个没有移动特征的单动作，或使用一个冰威能，然后便会坠落。</p>\n<p><strong>元素操控</strong> 使用元素操控时，你可以小幅控制寒冷与冰，例如使物体降温，甚至冻结或解冻很小的物体。这可能暂时缓解环境高温，使冷却的金属略微收缩，让某些饮品更可口等。经GM裁定，你也可以作其他类似的小幅调整。</p>\n<p><strong>元素抗力</strong> 你的身体习惯了冰川般的严寒。你获得对严寒环境的防护，并获得等于自身等级一半的寒冷伤害抗力。若具有强化抗力专长，你还获得对极寒环境的防护。</p>\n<p><strong>元素塑形师</strong> 使用元素塑形师专长时，你能以比元素操控更大的幅度塑造和控制冰雪，在20尺内的冰雪中塑造粗略形状或结构，每次约一个10尺乘10尺方格，逐渐累积可形成更大的雕塑。经GM裁定，你也可以对冰、雪及魔法寒冷区域作其他类似调整。</p>\n<p><strong>元素感官</strong> 你能像看穿晴空般看穿飘落的冰雪。暴风雪、冰暴等不会妨碍你的视野，仅因这些降水获得隐蔽的生物对你不具有隐蔽。此外，你还能清晰看穿原本会遮蔽另一侧事物的半透明冰层，但无法看穿不透明的坚实冰墙或雪墙。</p>\n<p><strong>元素护盾</strong> 若敌人的近战攻击仅因元素护盾为AC提供的环境加值而未命中，护盾便会使其陷入冻结2。</p>\n<p><strong>元素涌动</strong> 选定的生物必须尝试反射豁免对抗你的威能DC。失败时，该生物陷入冻结2。成功时改为冻结1，大成功时则不会冻结。</p>\n<p><strong>强化移行</strong> 你冻结脚下空气支撑体重时，一块稳定的冰台会一直留在脚下，直至你走开。你因此能在空中行走，并任意停留在半空中。</p>"
+    },
+    "Contained Snowstorm": {
+      "name": "可控暴雪 Contained Snowstorm",
+      "description": "<p>你能精确控制冰威能的范围。使用具有区域的冰威能（例如线形、锥形或弥漫区域）时，你可以将其范围缩小到任意大小（最小5尺）。</p>"
+    },
+    "Transform Pattern": {
+      "name": "变换纹样 Transform Pattern",
+      "description": "<p>每当有东西试图将你困在原地时，你都能稍微改变自身的形态，助你摆脱束缚。你可以花费一个具有专注特征的动作变换自身的纹样，使你为@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}进行的检定获得+2环境加值，直到你的下个回合结束。</p>",
+      "selfEffectName": "效果：变换纹样 Effect: Transform Pattern"
+    },
+    "Vanishing Cryptid": {
+      "name": "隐踪异兽 Vanishing Cryptid",
+      "description": "<p>你和敌人周围的冰会响应你隐匿行踪的愿望。你获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}，对所有@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}值为3或更高的生物生效。若你自身的冻结值为3或更高，你对所有生物都处于隐蔽状态。</p>"
+    },
+    "Fractal Repetition": {
+      "name": "分形重复 Fractal Repetition",
+      "description": "<p>你接连使用相同的威能时，它们的寒意会愈发强烈。若你的某个冰威能使生物获得@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态或提高其冻结值，且你在本次遭遇中先前已经使用过该威能，则该生物此次获得的冻结值额外增加1。</p>"
+    },
+    "Marine Eldamon": {
+      "name": "海洋爱达梦 Marine Eldamon",
+      "description": "<p>虽然你可能生活在陆地上，但在极地水域中，你也能如鱼得水。你的陆地速度为35尺，游泳速度为15尺。此调整已计入数据栏。</p>"
+    },
+    "No Match for Me": {
+      "name": "不是我的对手 No Match for Me",
+      "description": "<p>你用于[[/act demoralize]]的威吓检定获得+1环境加值。对自你上个回合开始以来，被你的打击或使用威能攻击检定的元素威能命中过的敌人，此加值提升至+2。</p>"
+    },
+    "Biting Chill": {
+      "name": "寒冰噬咬 Biting Chill",
+      "description": "<p>你的冰威能会在目标身上嵌入牙齿般的细小冰棱。当目标挣脱你施加的寒气时，这些冰齿便会深深刺入其体内。若生物因你的冰威能而陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}，当它或其盟友花费一个交互动作降低其冻结值时，该冻结生物受到等于你等级一半（至少为1）的@Damage[(max(1,(floor(@actor.level/2))))[piercing]]{穿刺伤害}。</p>"
+    },
+    "Leaping Lemming": {
+      "name": "跳跃旅鼠 Leaping Lemming",
+      "description": "<p>强壮的后腿赋予你惊人的弹跳力。你可以通过垂直@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}向上跳5尺，无须进行@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}。你可以用一个动作跳高或@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{跳远}，无须助跑。你跳跃的水平距离增加5尺，作为跳高或跳远一部分的跳跃也能获得此增益。</p>"
+    },
+    "Follow Along": {
+      "name": "紧随其后 Follow Along",
+      "description": "<p>一旦决定全心信赖某人，无论对方去哪里，你都准备好紧随其后。每小时一次，当盟友移动时，你可以用反应跟上对方，沿其移动方向行走。你移动的距离不能超过该盟友移动的距离，但可以选择移动更短的距离。</p>"
+    },
+    "Chill to the Bone": {
+      "name": "寒彻骨髓 Chill to the Bone",
+      "description": "<p>只要你在近旁，冻结状态的效果就会增强。若处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的生物在与你相邻时开始一个移动动作，则在该动作期间，其各项速度因冻结状态承受的状态减值加重10尺。例如，冻结2的生物在执行受影响的移动动作时，各项速度会承受–20尺状态减值。冻结生物与你相邻时无法快步。然而，增强寒意也有代价。当你与冻结生物相邻时，你的各项速度承受–10尺状态减值。若你自身也处于冻结状态，此减值与冻结状态造成的状态减值累加。</p>"
+    },
+    "Hide in Snow": {
+      "name": "雪中藏身 Hide in Snow",
+      "description": "<p>你的隐秘检定获得+2环境加值，且@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{潜行}时能以全速移动。在严寒之地，你更擅长潜行和迅速移动。在极地环境中，你的隐秘检定获得的环境加值提高至+3。你还会无视冰雪造成的困难地形和高等困难地形。处于进化形态时，上述环境加值提高至+3（极地环境中为+4）。</p>"
     }
   },
   "folders": {
@@ -320,6 +373,7 @@
       "path": "system.rules",
       "converter": "eldamon-legends-rule-text"
     },
-    "unidentifiedName": "system.identification.unidentified.name"
+    "unidentifiedName": "system.identification.unidentified.name",
+    "selfEffectName": "system.selfEffect.name"
   }
 }

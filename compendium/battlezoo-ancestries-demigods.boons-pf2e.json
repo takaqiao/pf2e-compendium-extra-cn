@@ -25,7 +25,7 @@
     },
     "Incarnate Avatar": {
       "name": "神威化身 Incarnate Avatar",
-      "description": "<p><strong>频率</strong> 每日一次</p><hr /><p>你变为展现自身神威的化身。首次选择此专长时，与GM共同设计你的化身；你可以选用一种现有化身的数据，并酌情调整攻击的描述，使其更符合你的外观和主题，也可以与GM共同选择一个实力与这些选项相当的化身。你变为化身形态，持续1分钟，效果如同@UUID[Compendium.pf2e.spells-srd.ckUOoqOM7Kg7VqxB]{天神下凡}法术。</p>"
+      "description": "<p><strong>频率</strong> 每日一次</p><hr /><p>你变为展现自身神威的化身。首次选择此专长时，与GM共同设计你的化身；你可以选用一种现有化身的数据，并酌情调整攻击的描述，使其更符合你的外观和主题，也可以与GM共同选择一个实力与这些选项相当的化身。你变为化身形态，持续1分钟，效果如同@UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]{天神下凡}法术。</p>"
     },
     "Be Not Afraid": {
       "name": "莫要畏惧 Be Not Afraid",

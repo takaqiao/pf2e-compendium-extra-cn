@@ -1,0 +1,95 @@
+{
+  "ITEM-PILES": {
+    "Errors": {
+      "ItemsRefused": "{actor}无法存放{items}。",
+      "NoSourceDrop": "只有 GM 能添加不属于任何角色的物品。请从你的角色卡上拖出物品。",
+      "NothingToHold": "{actor}没有可存放{currency}的{holder}。",
+      "MerchantDoesntSell": "{merchant}不出售{item}。",
+      "MerchantDoesntBuy": "{merchant}不收购{item}。"
+    },
+    "Inspect": {
+      "SplitNothingToHold": "以下角色没有可存放{currency}的容器：{names}"
+    },
+    "Trade": {
+      "OfferLowered": "交易金额已调低至{actor_name}持有的金额，不含{item_name}中的钱。"
+    },
+    "Dialogs": {
+      "ItemHoldsMoney": {
+        "GiveTitle": "给予物品",
+        "DropTitle": "丢下物品",
+        "DepositTitle": "存入物品",
+        "TradeTitle": "提供交易物品",
+        "GiveQuestion": "要把{item_name}交给{target_name}吗？",
+        "DropQuestion": "要丢下{item_name}吗？",
+        "DepositQuestion": "要把{item_name}存入{target_name}吗？",
+        "TradeQuestion": "要把{item_name}作为交易物品提供给{target_name}吗？",
+        "Holds": "其中存有{money}。",
+        "ItemHolds": "{item_name}中存有{money}。",
+        "RowHolds": "存有{money}。",
+        "Give": "给予",
+        "Drop": "丢下",
+        "Deposit": "存入",
+        "Trade": "提供",
+        "Keep": "保留"
+      }
+    },
+    "Applications": {
+      "CurrenciesEditor": {
+        "Actor": "角色",
+        "ItemPath": "物品属性路径",
+        "ItemPathHint": "物品上记录该货币数量的属性路径，例如 system.currency.gp。",
+        "KeptOn": "存放位置",
+        "KeptOnExplanation": "“存放位置”列出各货币可存放的地方，包括角色身上和设为“货币容器”的物品。付款时按列表顺序扣款，收款时存入第一个能容纳该货币的位置。",
+        "ItemStacks": "堆叠物品",
+        "AddStore": "添加存放位置",
+        "Reorder": "拖动以调整顺序",
+        "RemoveStore": "移除",
+        "ErrorStoreHolderMissing": "“货币容器”中没有为{currency}指定的“{holder}”。请从“存放位置”中移除它。",
+        "ErrorStorePath": "请为{currency}指定在{holder}上的物品属性路径。",
+        "ErrorDataPath": "请为{currency}指定数据路径。",
+        "ErrorCurrencyKey": "请为{currency}指定键名。",
+        "ErrorKeyRepeated": "{currency}和{other}都使用了键名“{key}”。请修改其中一个。",
+        "ErrorStoresInvalid": "{currency}的“存放位置”无效，请重新设置。"
+      },
+      "CurrencyHoldersEditor": {
+        "Title": "Item Piles 货币容器编辑器",
+        "Explanation": "在这里设置哪些物品可以存钱，例如容器。打开“货币”编辑器，在“存放位置”列中选择各类物品可存放的货币。金额需在物品上修改。",
+        "Name": "名称",
+        "ExplanationSmallFilters": "物品必须满足每一行筛选条件才算作这一类。对每一行，指定属性路径的值必须是所列值之一。例如，属性路径填 type，筛选值填 container，即可匹配所有容器。",
+        "ItemToCreate": "要创建的物品",
+        "ItemToCreateHint": "若角色收款时没有此类物品，以下情况会为其创建这件物品的副本：由 GM 操作、与 GM 交易，或与没有任何玩家拥有的商人交易。启用“允许玩家创建”后，玩家自行操作时也会创建副本。",
+        "DropItem": "将物品拖到这里",
+        "OnlyItems": "这里只能放入物品。",
+        "StoresCurrency": "{currency}存放在此类物品中。删除前，请先在“货币”编辑器中将此类物品从“存放位置”中移除。",
+        "DeleteWhenSpent": "清空后删除",
+        "DeleteWhenSpentHint": "启用后，当物品中的钱全部花完且里面没有其他东西时，就会删除该物品。",
+        "PlayersCreate": "允许玩家创建",
+        "PlayersCreateHint": "启用后，玩家自己的角色收款时若没有此类物品，就会获得一个。",
+        "NotSoldByMerchants": "商人不出售",
+        "NotSoldByMerchantsHint": "启用后，商人不出售此类物品。商人身上的此类物品用于存放商人自己的钱。",
+        "NotBoughtByMerchants": "商人不收购",
+        "NotBoughtByMerchantsHint": "启用后，角色不能把此类物品卖给商人，即使物品放在容器里也不行。",
+        "IgnoresCurrencyItems": "忽略其中的货币物品",
+        "IgnoresCurrencyItemsHint": "启用后，放入此类物品中的货币物品不计入可用金额。",
+        "AddKind": "添加货币容器",
+        "NoKinds": "点击加号按钮添加货币容器。",
+        "ErrorNoFilter": "请至少添加一行筛选条件。",
+        "ErrorFilterIncomplete": "每行筛选条件都要填写属性路径和至少一个值。"
+      }
+    },
+    "Chat": {
+      "Split": "已将物品堆里的东西分给 {num_players} 名角色：",
+      "SplitNotSplit": "未分配的货币为{currency}。以下角色没有可存放它的容器：{names}。",
+      "CurrencyHoldersSetUp": "{holders}中的钱现在计入持有者的资金。要更改此设置，请打开 Item Piles 的“系统专门设置”，选择“货币容器”。",
+      "MerchantSold": "{name}向{merchant}出售了以下物品："
+    },
+    "Settings": {
+      "CurrencyHolders": {
+        "Title": "货币容器",
+        "Label": "配置货币容器",
+        "Hint": "在这里设置哪些物品可以存钱，例如容器。买卖、交易、拾取战利品和存款时，其中的钱都计入持有者的资金。",
+        "Containers": "容器"
+      }
+    }
+  }
+}

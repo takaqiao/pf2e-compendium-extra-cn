@@ -1,8 +1,12 @@
 import './scripts/stealthy-i18n.mjs';
 import './scripts/stylish-shop-i18n.mjs';
 import './scripts/module-language-files.mjs';
+import './scripts/calendaria-i18n.mjs';
+import './scripts/eskie-autorec-display.mjs';
 import './scripts/trigger-animations-display.mjs';
 import './scripts/animal-companions-strike.mjs';
+import './scripts/eidolon-reach.mjs';
+import './scripts/afflictioner-editor.mjs';
 
 /**
  * Inject external module i18n strings into game.i18n.translations.
@@ -71,6 +75,8 @@ const EXTERNAL_LANG_SOURCES = [
   'battlezoo-dragons-misfit-dragons-pf2e',
   'battlezoo-eldamon-pf2e',
   'battlezoo-eldamon-legends-pf2e',
+  // Item Piles 3.4 changes the drop warning and split summary already supplied by zzz_mod_chn.
+  'item-piles',
   // zzz_mod_chn carries most Stylish Shop strings and Foundry merges its cn.json after Extra's
   // own language files (game.modules order). The keys zzz lacks live in stylish-shop.json,
   // registered by scripts/stylish-shop-i18n.mjs. The few keys whose English changed in 2.1,
@@ -82,7 +88,7 @@ const EXTERNAL_LANG_SOURCES = [
 const EXTERNAL_LANG_FILES = {'stylish-shop': 'stylish-shop-overrides'};
 const PF2_CHINESE_SOURCES = new Set([
   'pf2e-team-plus-adventures', 'pf2e-team-plus-alchemists', 'pf2e-team-plus-magic',
-  'battlezoo-ancestries-year-of-mysteries-pf2e', 'stylish-shop',
+  'battlezoo-ancestries-year-of-mysteries-pf2e', 'item-piles', 'stylish-shop',
 ]);
 
 Hooks.once('i18nInit', async () => {

@@ -97,7 +97,7 @@
     },
     "Arboreal Strikes": {
       "name": "树精打击 Arboreal Strikes",
-      "description": "<p>你已经训练自己使用树枝、根须或藤蔓作为强力的攻击来痛击敌人。你获得以下一种徒手攻击，由你选择。以下三种徒手攻击都属于搏击武器组。</p><p><strong>树枝：</strong>你获得树枝徒手攻击，造成1d8钝击伤害，并具有推撞特征。你进行树枝徒手攻击时使用的是你用来握持物品的同样树枝，因此如果你的双手都被占用，你就无法使用它。</p><p><strong>根须：</strong>你获得根须徒手攻击，造成1d6钝击伤害，并具有横扫和摔绊特征。</p><p><strong>藤蔓：</strong>你获得藤蔓徒手攻击，造成1d4钝击伤害，并具有灵巧、娴熟、攫取以及多用（挥砍）特征。〔译注：原文正文与同一条目的藤蔓攻击数据所列特征不一致；此处保留原文用语，差异尚未裁定。〕</p><hr /><p><strong>特殊</strong> 你可以多次选择此专长。每次你这样做时，你从选项列表中获得一种不同的徒手攻击。</p>\n"
+      "description": "<p>你已经训练自己使用树枝、根须或藤蔓作为强力的攻击来痛击敌人。你获得以下一种徒手攻击，由你选择。以下三种徒手攻击都属于搏击武器组。</p><p><strong>树枝：</strong>你获得树枝徒手攻击，造成1d8钝击伤害，并具有推撞特征。你进行树枝徒手攻击时使用的是你用来握持物品的同样树枝，因此如果你的双手都被占用，你就无法使用它。</p><p><strong>根须：</strong>你获得根须徒手攻击，造成1d6钝击伤害，并具有横扫和摔绊特征。</p><p><strong>藤蔓：</strong>你获得藤蔓徒手攻击，造成1d4钝击伤害，并具有灵巧、娴熟、擒拿和多用（挥砍）特征。</p><hr /><p><strong>特殊</strong> 你可以多次选择此专长。每次你这样做时，你从选项列表中获得一种不同的徒手攻击。</p>\n"
     },
     "Curse of the Evil Eye": {
       "name": "邪眼诅咒 Curse of the Evil Eye",
@@ -126,7 +126,7 @@
     },
     "Connect Hearts": {
       "name": "连结心灵 Connect Hearts",
-      "description": "<p><strong>需求</strong> 你以共情为中心再集中</p><hr /><p>在物质世界中，心脏只是一个将血液泵送全身的器官；而作为情感所在的真正“心”，存在于认知世界中，共情能够弥合心与心之间的鸿沟并将其连接。你尝试进行一次交涉检定，承受 –5 的减值，以对 120 尺内一名生物的意志 DC (@Check[diplomacy|against:will]{交涉（对抗意志）}) 或欺瞒 DC (@Check[diplomacy|against:deception]{交涉（对抗欺瞒）}) 建立连接，取两者中较高者。若你成功，你会粗略感知到其在当前情境下的迫切需求、目标或欲望，这些因素正驱使其与你对立地行动。若你成功，在你下个回合结束前的一次机会中，当你进行一次 [[/act request options=\"item:slug:connect-hearts\"]] 时，你能够运用这份连接与对其所求之物的了解，恳请目标暂停冲突并进入谈判，即使其对你不友善或怀有敌意亦然。你在该次请求的交涉检定上承受 –5 的减值，且 GM 可能根据情境调整 DC。某些生物可能无论其个人欲望如何都无法停手（但在这种情况下，你在成功施展连结心灵之后便会感知到这一点，因此无需花费一个动作来尝试进行一次请求），而即便同意停战交涉者，也可能最终认为你的论点不足而重归暴力。你会消耗你的再集中状态，不过即使你不处于再集中状态，你仍会获得与以共情为中心再集中相同的、用于进行请求的交涉检定的状态加值。</p>\n",
+      "description": "<p><strong>需求</strong> 你以共情为中心再集中</p><hr /><p>在物质世界中，心脏只是一个将血液泵送全身的器官；而作为情感所在的真正“心”，存在于认知世界中，共情能够弥合心与心之间的鸿沟并将其连接。你尝试进行一次交涉检定，承受 –5 的减值，以对 120 尺内一名生物的意志 DC (@Check[diplomacy|against:will]{交涉（对抗意志）}) 或欺瞒 DC (@Check[diplomacy|against:deception]{交涉（对抗欺瞒）}) 建立连接，取两者中较高者。若你成功，你会粗略感知到其在当前情境下的迫切需求、目标或欲望，这些因素正驱使其与你对立地行动。若你成功，在你下个回合结束前进行 [[/act request options=\"item:slug:connect-hearts\"]] 时，你可以利用这份连接和对目标需求的了解一次。如此做时，你可以恳请目标暂停冲突，开始谈判，即使其对你不友善或怀有敌意亦然。你在该次请求的交涉检定上承受 –5 的减值，且 GM 可能根据情境调整 DC。某些生物可能无论其个人欲望如何都无法停手（但在这种情况下，你在成功施展连结心灵之后便会感知到这一点，因此无需花费一个动作来尝试进行一次请求），而即便同意停战交涉者，也可能最终认为你的论点不足而重归暴力。你会消耗你的再集中状态，不过即使你已不再处于再集中状态，你仍会获得与以共情为中心再集中相同的、用于进行请求的交涉检定的状态加值。</p>\n",
       "prerequisites": [
         {
           "value": "超心者入门"
@@ -228,7 +228,7 @@
     },
     "True Flight": {
       "name": "自如飞行 True Flight",
-      "description": "<p>你的双翼已恢复全部力量与活动能力，使你能够像行走一样迅捷地飞行，并开启了你在专注于飞行时所抛下的那些更细微事物的潜力，让你可以将注意力重新放回其上。若更高，你可以将从 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.3RMQBWppdUH9nhp0]{唤醒炼狱之翼} 获得的飞行速度提高至等同于你的陆地速度。此外，你获得一个额外的1级招魂者族裔专长和一个额外的5级招魂者族裔专长。</p>\n",
+      "description": "<p>你的双翼已恢复全部力量与活动能力，使你能够像行走一样迅捷地飞行，也让你有余力关注更细微的事物。若你的陆地速度更高，你可以将从 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.3RMQBWppdUH9nhp0]{唤醒炼狱之翼} 获得的飞行速度提高至等同于你的陆地速度。此外，你获得一个额外的1级招魂者族裔专长和一个额外的5级招魂者族裔专长。</p>\n",
       "prerequisites": [
         {
           "value": "唤醒炼狱之翼"
@@ -237,7 +237,12 @@
     },
     "Riddle of the Firmament": {
       "name": "苍穹之谜 Riddle of the Firmament",
-      "description": "<p>你的飞行之力超越其他斯芬克斯，使你充满潜能与苍穹的秘密。若你的陆地速度更高，你可以将你从 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.fHlFJy0resaYW9UU]{有翼斯芬克斯} 获得的飞行速度提高至与你的陆地速度相同。此外，你获得一个额外的1级斯芬克斯族裔专长和一个额外的5级斯芬克斯族裔专长。</p>\n"
+      "description": "<p>你的飞行之力超越其他斯芬克斯，使你充满潜能与苍穹的秘密。若你的陆地速度更高，你可以将你从 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.fHlFJy0resaYW9UU]{有翼斯芬克斯} 获得的飞行速度提高至与你的陆地速度相同。此外，你获得一个额外的1级斯芬克斯族裔专长和一个额外的5级斯芬克斯族裔专长。</p>\n",
+      "prerequisites": [
+        {
+          "value": "有翼斯芬克斯"
+        }
+      ]
     },
     "Last Second Repair": {
       "name": "最后一刻修复 Last Second Repair",
@@ -513,7 +518,7 @@
     },
     "Magic of the Ancients": {
       "name": "远古魔法 Magic of the Ancients",
-      "description": "<p>你已拥抱血脉中远古的魔法，获得施展强大魔法的许可。魔法在你血管中流淌，大多数巨人都会敬畏地看待你。你根据自己的传承获得以下法术。除非另有说明，你可以每天一次以指定环阶将该法术作为原能内在法术施放。</p><p><strong>云巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.Gn5deIoobHpd3SiR]{烈焰漩涡}（6环）。你每天可以施放该法术两次。该涡旋不造成火焰伤害，而是由切割之风造成挥砍伤害。</p><p><strong>火巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.XS7Wyh5YC0NWeWyB]{火焰之躯}（7环）</p><p><strong>霜巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.3puDanGfpEt6jK5k]{寒冰锥}（7环）</p><p><strong>山丘巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.e9UJoVYUd5kJWUpi]{召唤巨人}（7环）</p><p><strong>石巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]（6环）。你每天可以施放该法术两次，而非一次。</p><p><strong>风暴巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]{闪电链}（7环）</p><p><strong>多用传承：</strong> @UUID[Compendium.pf2e.spells-srd.Item.e9UJoVYUd5kJWUpi]{召唤巨人}（7环）</p>\n"
+      "description": "<p>你已拥抱血脉中远古的魔法，获得施展强大魔法的许可。魔法在你血管中流淌，大多数巨人都会敬畏地看待你。你根据自己的传承获得以下法术。除非另有说明，你可以每天一次以指定环阶将该法术作为原能内在法术施放。</p><p><strong>云巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.Gn5deIoobHpd3SiR]{烈焰漩涡}（6环）。该法术的每日施放次数从一次增加到两次。该涡旋不造成火焰伤害，而是由切割之风造成挥砍伤害。</p><p><strong>火巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.XS7Wyh5YC0NWeWyB]{火焰之躯}（7环）</p><p><strong>霜巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.3puDanGfpEt6jK5k]{寒冰锥}（7环）</p><p><strong>山丘巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.e9UJoVYUd5kJWUpi]{召唤巨人}（7环）</p><p><strong>石巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]（6环）。你每天可以施放该法术两次，而非一次。</p><p><strong>风暴巨人：</strong> @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]{闪电链}（7环）</p><p><strong>多用传承：</strong> @UUID[Compendium.pf2e.spells-srd.Item.e9UJoVYUd5kJWUpi]{召唤巨人}（7环）</p>\n"
     },
     "Memory of Heaven": {
       "name": "天堂之忆 Memory of Heaven",
@@ -639,7 +644,7 @@
     },
     "Shifting Swarm": {
       "name": "变幻虫群 Shifting Swarm",
-      "description": "<p>你已学会操纵你皮肤之下的巢群成员，使其能够显现为血肉并以不同构型在你全身汇聚，令你的外表发生剧烈变化，并协助你的类人生物伪装。你不需要化装工具包即可进行乔装，并且能在1分钟内变为任何与你体型相同的类人生物形态。你可以以单动作褪去伪装并让你的身体回到其自然形态，此动作具有虫群血统特征。当你使用变幻虫群时，你的乔装动作获得原能与变化特征，并且在将自己伪装成不同类人生物族裔的生物时，你不会因此承受环境减值。</p>\n"
+      "description": "<p>你已学会操纵皮肤下能伪装成血肉的虫群，让它们在你全身聚合，构成不同于平时的形态。这会大幅改变你的外貌，帮助你伪装成任何类人生物。借助这群变幻自如的虫子，你无需化装工具包即可进行乔装，并且能在1分钟内变为任何与你体型相同的类人生物形态。你可以以单动作褪去伪装并让你的身体回到其自然形态，此动作具有虫群血统特征。当你使用变幻虫群时，你的乔装动作获得原能与变化特征，并且在将自己伪装成不同类人生物族裔的生物时，你不会因此承受环境减值。</p>\n"
     },
     "Aura of Vitality": {
       "name": "生命灵光 Aura of Vitality",
@@ -704,7 +709,12 @@
     },
     "Eternal Fractal": {
       "name": "永恒分形 Eternal Fractal",
-      "description": "<p>你可以毫不费力地使用你的分形之翼而不会使你的虫群精疲力竭，使你能够随心所欲地飞行，无论何时想飞、想飞多久都行。你获得等同于你陆地速度的飞行速度。使用该飞行速度进行的飞行动作获得虫群血统特征，因为这需要释放你的虫群才能做到；并且如果你在以这种方式飞行时使用一个交互动作把你的虫群收回，你会移除你的翅膀并坠落。</p>\n"
+      "description": "<p>你可以毫不费力地使用你的分形之翼而不会使你的虫群精疲力竭，使你能够随心所欲地飞行，无论何时想飞、想飞多久都行。你获得等同于你陆地速度的飞行速度。使用该飞行速度进行的飞行动作获得虫群血统特征，因为这需要释放你的虫群才能做到；并且如果你在以这种方式飞行时使用一个交互动作把你的虫群收回，你会移除你的翅膀并坠落。</p>\n",
+      "prerequisites": [
+        {
+          "value": "分形之翼"
+        }
+      ]
     },
     "Accursed Growth": {
       "name": "诅咒生长 Accursed Growth",
@@ -851,7 +861,7 @@
     },
     "Elemental Strike": {
       "name": "元素打击 Elemental Strike",
-      "description": "<p>你将元素能量灌注进你的突刺打击。你可以每分钟使用一次突刺打击，而不是每 10 分钟一次。此外，你会基于你的传承获得以下好处之一。</p>\n<p><strong>云巨人：</strong>你的突刺打击从咆哮的狂风中额外造成 1d6 钝击伤害，且那些受到钝击伤害的生物会被推开 5 尺。</p>\n<p><strong>火巨人：</strong>你的突刺打击额外造成 1d6 火焰伤害以及 1d6 持续火焰伤害。</p>\n<p><strong>霜巨人：</strong>你的突刺打击额外造成 1d6 寒冷伤害，且那些受到寒冷伤害的生物在 1 轮内其速度承受 –15 尺的状态减值。</p>\n<p><strong>风暴巨人：</strong>你的突刺打击额外造成 1d6 电击伤害，且那些受到电击伤害的生物在 1 轮内会陷入 @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>\n",
+      "description": "<p>你将元素能量灌注进你的突刺打击。你可以每分钟使用一次突刺打击，而不是每 10 分钟一次。此外，你会基于你的传承获得以下好处之一。</p>\n<p><strong>云巨人：</strong>你的突刺打击掀起呼啸的狂风，额外造成 1d6 钝击伤害，并将受到钝击伤害的敌人向正后方推开 5 尺。</p>\n<p><strong>火巨人：</strong>你的突刺打击额外造成 1d6 火焰伤害以及 1d6 持续火焰伤害。</p>\n<p><strong>霜巨人：</strong>你的突刺打击额外造成 1d6 寒冷伤害，且那些受到寒冷伤害的生物在 1 轮内其速度承受 –15 尺的状态减值。</p>\n<p><strong>风暴巨人：</strong>你的突刺打击额外造成 1d6 电击伤害，且那些受到电击伤害的生物在 1 轮内会陷入 @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>\n",
       "prerequisites": [
         {
           "value": "突刺打击"
@@ -963,7 +973,7 @@
     },
     "Lion's Majesty": {
       "name": "狮之威仪 Lion's Majesty",
-      "description": "<p>斯芬克斯的成长既自然又不自然——成年斯芬克斯有狮子的体型，但在紧要关头也能缩小到更像豹子的比例。你持续获得 @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{变巨术} 的效果。你可以用一个动作解消或恢复这些效果，该动作具有专注特征。</p>\n<p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-effects.Item.OZMk7bzeFxbUfHNj]{效果：狮之威仪}</p>\n"
+      "description": "<p>斯芬克斯的成长既自然又不自然——成年斯芬克斯有狮子的体型，但在紧要关头也能缩小到豹子般大小，以便挤进狭窄的空间。你持续获得 @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{变巨术} 的效果。你可以用一个动作解消或恢复这些效果，该动作具有专注特征。</p>\n<p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-effects.Item.OZMk7bzeFxbUfHNj]{效果：狮之威仪}</p>\n"
     },
     "Extra Big": {
       "name": "特大体型 Extra Big",
@@ -1042,7 +1052,12 @@
     },
     "Improved Spirit Touch": {
       "name": "强化灵魂之触 Improved Spirit Touch",
-      "description": "<p>你的武器和徒手攻击造成额外 1 点伤害。此伤害对活体生物为虚能伤害，对不死生物为命能伤害。既非活体亦非不死的生物，例如构装体，不会受到此额外伤害。</p>\n"
+      "description": "<p>你的武器和徒手攻击造成额外 1 点伤害。此伤害对活体生物为虚能伤害，对不死生物为命能伤害。既非活体亦非不死的生物，例如构装体，不会受到此额外伤害。</p>\n",
+      "prerequisites": [
+        {
+          "value": "魂魄之触族裔能力"
+        }
+      ]
     },
     "Mediator": {
       "name": "调停者 Mediator",
@@ -1163,7 +1178,7 @@
     },
     "Celestial Magic": {
       "name": "天族魔法 Celestial Magic",
-      "description": "<p>你已恢复了一部分天界的魔法，重新获得了来自天堂的失落力量。你获得的法术取决于你的传承。</p>\n<p><strong>星界神使：</strong>你曾担任信使与使节，而你并未忘记一切。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.yhz9fF69uwRhnHix]{动物信使}（但出现的不是动物，而是一位 @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.ZzMJ7Y4qxapAVvlF]{圣盔天使} 天使前来效劳）以及 @UUID[Compendium.pf2e.spells-srd.Item.vTQvfYu2llKQedmY] 各作为神术内在法术每天施放一次。</p>\n<p><strong>科洛（圣咏天使）：</strong>你曾在天堂不可见的唱诗班中度过永恒，而你仍记得一些小把戏。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{隐形术} 和 @UUID[Compendium.pf2e.spells-srd.Item.wzLkNU3AAqOSKFPR] 各作为神术内在法术每天施放一次。</p>\n<p><strong>死亡神使：</strong>你曾守望灵魂的轮回，没有任何死亡之事能令你畏惧。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.xRgU9rrhmGAgG4Rc] 以及 @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]（仅移除 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}）各作为神术内在法术每天施放一次。</p>\n<p><strong>生命神使：</strong>你能平息盟友的恐惧，并隐匿行踪。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]（仅移除 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}）和 @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{隐形术} 各作为神术内在法术每天施放一次。</p>\n<p><strong>地律天使：</strong>曾经，你是天堂的战士。也许你仍能如此。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.mrDi3v933gsmnw25]{念动战技} 作为神术内在法术每天施放两次。</p>\n",
+      "description": "<p>你已恢复了一部分天界的魔法，重新获得了来自天堂的失落力量。你获得的法术取决于你的传承。</p>\n<p><strong>星界神使：</strong>你曾担任信使与使节，而你并未忘记一切。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.yhz9fF69uwRhnHix]{动物信使}（但出现的不是动物，而是一位 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.9qERA2jk7Yv74Hqq]{卡塞申（记录天使）}前来效劳）以及 @UUID[Compendium.pf2e.spells-srd.Item.vTQvfYu2llKQedmY] 各作为神术内在法术每天施放一次。</p>\n<p><strong>科洛（圣咏天使）：</strong>你曾在天堂不可见的唱诗班中度过永恒，而你仍记得一些小把戏。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{隐形术} 和 @UUID[Compendium.pf2e.spells-srd.Item.wzLkNU3AAqOSKFPR] 各作为神术内在法术每天施放一次。</p>\n<p><strong>死亡神使：</strong>你曾守望灵魂的轮回，没有任何死亡之事能令你畏惧。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.xRgU9rrhmGAgG4Rc] 以及 @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]（仅移除 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}）各作为神术内在法术每天施放一次。</p>\n<p><strong>生命神使：</strong>你能平息盟友的恐惧，并隐匿行踪。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]（仅移除 @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}）和 @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{隐形术} 各作为神术内在法术每天施放一次。</p>\n<p><strong>地律天使：</strong>曾经，你是天堂的战士。也许你仍能如此。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.mrDi3v933gsmnw25]{念动战技} 作为神术内在法术每天施放两次。</p>\n",
       "prerequisites": [
         {
           "value": "星界神使、科洛（圣咏天使）、死亡神使、生命神使或地律天使传承"
@@ -1426,7 +1441,7 @@
     },
     "Impenetrable Flesh": {
       "name": "坚不可摧之躯 Impenetrable Flesh",
-      "description": "<p>你的血肉变得坚硬，如钢铁般强韧。你获得10点对物理伤害的抗力。该抗力会被银制武器绕过。</p>\n"
+      "description": "<p>你的血肉变得坚硬，如钢铁般强韧。你获得物理伤害抗力8。该抗力会被银制武器绕过。</p>\n"
     },
     "Fusion Magic Adept": {
       "name": "融合魔法能手 Fusion Magic Adept",
@@ -1455,7 +1470,7 @@
     },
     "Tessellated Shield": {
       "name": "嵌合护盾 Tessellated Shield",
-      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>触发</strong> 你将要因一次物理攻击而受到伤害</p><hr /><p>你体内的子嗣离开你的身体并紧密编织成一片镶嵌状结构，在你与袭来的攻击之间形成一道屏障。你获得等于你等级两倍的抗力，适用于你将从该触发攻击中受到的所有物理伤害。</p>\n"
+      "description": "<p><strong>频率</strong> 每小时一次</p><p><strong>触发</strong> 你将要因一次物理攻击而受到伤害</p><hr /><p>你体内的子嗣离开你的身体并紧密编织成一片镶嵌状结构，在你与袭来的攻击之间形成一道屏障，保护你免受这次攻击的伤害。你获得等于你等级两倍的抗力，适用于你将从该触发攻击中受到的所有物理伤害。</p>\n"
     },
     "Giant Eye": {
       "name": "巨型邪眼 Giant Eye",
@@ -1519,7 +1534,7 @@
     },
     "Dream Drinker": {
       "name": "饮梦者 Dream Drinker",
-      "description": "<p><strong>频率</strong> 每轮一次</p>\n<p><strong>需求</strong> 一名处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}状态的生物，或自愿的生物在你的触及范围内，且你在过去1小时内没有对不同的生物使用过饮梦者</p>\n<hr />\n<p>有时，你需要从一个目标那里获知某个特定信息。有几种方式可以做到这一点，其中之一就是直接手段。你将獠牙刺入该生物体内，啜饮它的血液，或咬下几口它的血肉。若受害者处于受擒状态，则你必须进行一次@Check[type:athletics|defense:fortitude]检定，对抗受害者的强韧DC；若受害者处于其他任一状态，则该检定自动成功。若你成功，则该生物获得@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞1}状态，持续1分钟，并且必须尝试一次@Check[type:will|against:class-spell]豁免，对抗你的职业DC或法术DC（取较高者）。一旦你对某个生物使用饮梦者，你在1小时内不能对任何其他生物使用它，但在该小时内你最多可以对同一生物总共使用饮梦者13次。</p>\n<p><strong>成功</strong> 目标不受影响。</p>\n<p><strong>失败</strong> 你可以向目标提出一个问题，并尝试从它的血液中揭示答案。目标可以尝试一次@Check[type:deception|against:class-spell]检定，对抗你的DC；若目标成功，则你不会得知答案；若大成功，则目标会给出一个你相信为真实的虚假答案。一旦你向目标问过某个特定问题，再次询问会产生相同结果。</p>\n<p><strong>大失败</strong> 同失败，并且目标在针对你的问题进行欺瞒检定时承受–4环境减值。</p>\n",
+      "description": "<p><strong>频率</strong> 每轮一次</p>\n<p><strong>需求</strong> 一名处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}状态的生物，或自愿的生物在你的触及范围内，且你在过去1小时内没有对不同的生物使用过饮梦者</p>\n<hr />\n<p>有时，你需要从一个目标那里获知某个特定信息。有几种方式可以做到这一点，其中之一就是直接手段。你将獠牙刺入该生物体内，啜饮它的血液，或咬下几口它的血肉。若受害者处于受擒状态，则你必须进行一次@Check[type:athletics|defense:fortitude]检定，对抗受害者的强韧DC；若受害者处于其他任一状态，则该检定自动成功。若你成功，则该生物获得@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞1}状态，持续1分钟，并且必须尝试一次@Check[type:will|against:class-spell]豁免，对抗你的职业DC或法术DC（取较高者）。一旦你对某个生物使用饮梦者，你在1小时内不能对任何其他生物使用它，但在该小时内你最多可以对同一生物总共使用饮梦者13次。</p>\n<p><strong>成功</strong> 目标不受影响。</p>\n<p><strong>失败</strong> 你可以向目标提出一个问题，并尝试从它的血液中揭示答案。目标可以尝试一次@Check[type:deception|against:class-spell]检定，对抗饮梦者的DC。若目标成功，则你不会得知答案；若大成功，则目标会给出一个你相信为真实的虚假答案。一旦你向目标问过某个特定问题，再次询问会产生相同结果。</p>\n<p><strong>大失败</strong> 同失败，并且目标在针对你的问题进行欺瞒检定时承受–4环境减值。</p>\n",
       "prerequisites": [
         {
           "value": "秘闻渴求"
@@ -2101,7 +2116,12 @@
     },
     "Antimagic Reversal": {
       "name": "抗魔逆转 Antimagic Reversal",
-      "description": "<p><strong>频率</strong> 每天一次</p><p><strong>触发</strong> 你使用了魔像反魔法，但你仍然受到触发效果影响，且触发效果以你为目标（而非将你纳入某个区域或类似的情况）。</p><hr /><p>当你最初的反魔法不足以阻止一个魔法效果时，你可以尝试将其反转到施法者身上。你尝试反制触发效果，使用你的法术DC – 10 或你的职业DC – 10 中较高者作为你的反制调整值（@Check[class-spell|options:counteract]{反制}），并以你等级的一半（向上取整）作为你的反制阶位。若该效果将被反制，则它改为反射回施法者，由施法者成为该效果的目标，而非你。若有其他目标，则这不会改变该效果对其他目标的结果。</p>\n"
+      "description": "<p><strong>频率</strong> 每天一次</p><p><strong>触发</strong> 你使用了魔像反魔法，但你仍然受到触发效果影响，且触发效果以你为目标（而非将你纳入某个区域或类似的情况）。</p><hr /><p>当你最初的反魔法不足以阻止一个魔法效果时，你可以尝试将其反转到施法者身上。你尝试反制触发效果，使用你的法术DC – 10 或你的职业DC – 10 中较高者作为你的反制调整值（@Check[class-spell|options:counteract]{反制}），并以你等级的一半（向上取整）作为你的反制阶位。若该效果将被反制，则它改为反射回施法者，由施法者成为该效果的目标，而非你。若有其他目标，则这不会改变该效果对其他目标的结果。</p>\n",
+      "prerequisites": [
+        {
+          "value": "唤起魔像抗魔"
+        }
+      ]
     },
     "Stoneblood": {
       "name": "石之血 Stoneblood",
@@ -2236,7 +2256,7 @@
     },
     "Wrath of the Sphinx": {
       "name": "斯芬克斯之怒 Wrath of the Sphinx",
-      "description": "<p>你已磨练出一种与你的传承相对应的徒手攻击，以便更好地对付入侵者。你获得的徒手攻击取决于你的传承：</p><p><strong>人面斯芬克斯：</strong>据说暴怒的人面斯芬克斯的凝视能灼烧灵魂。这不是比喻。你获得一道能量光束的远程徒手攻击，造成1d4火焰伤害。该能量光束的射程增量为20尺。在重击时，目标受到等同于武器伤害骰数量的持续火焰伤害。这是一种重击专精效果。</p><p><strong>羊首斯芬克斯：</strong>羊首斯芬克斯盘曲的犄角绝非装饰。你获得一次顶撞的徒手攻击，造成1d6钝击伤害。你的犄角属于搏击组，并具有推撞和徒手特征。</p><p><strong>犬首斯芬克斯：</strong>犬首斯芬克斯的笑容并非用来交朋友，而作为同类的你，明白该如何正确使用它。你获得一次颚咬的徒手攻击，造成1d6穿刺伤害。你的颚咬属于搏击组，并具有多用（挥砍）和徒手特征。</p><p><strong>鹰面斯芬克斯：</strong>鹰面斯芬克斯的剃刀般尖喙在角度恰当时能造成致命打击，而你已学会了完美的角度。你获得一次喙击的徒手攻击，造成1d4挥砍伤害。你的喙击属于搏击组，并具有夺命d8、擒拿和徒手特征。</p>\n",
+      "description": "<p>你已磨练出一种与你的传承相对应的徒手攻击，以便更好地对付入侵者。你获得的徒手攻击取决于你的传承：</p><p><strong>人面斯芬克斯：</strong>据说暴怒的人面斯芬克斯的凝视能灼烧灵魂。这不是比喻。你获得一道能量光束的远程徒手攻击，造成1d4火焰伤害。该能量光束的射程增量为20尺。在重击时，目标受到等同于武器伤害骰数量的持续火焰伤害。这是一种重击专精效果。</p><p><strong>羊首斯芬克斯：</strong>羊首斯芬克斯盘曲的犄角绝非装饰。你获得角徒手攻击，造成1d6钝击伤害。你的角属于搏击组，并具有推撞和徒手特征。</p><p><strong>犬首斯芬克斯：</strong>犬首斯芬克斯的笑容并非用来交朋友，而作为同类的你，明白该如何正确使用它。你获得一次颚咬的徒手攻击，造成1d6穿刺伤害。你的颚咬属于搏击组，并具有多用（挥砍）和徒手特征。</p><p><strong>鹰面斯芬克斯：</strong>鹰面斯芬克斯的剃刀般尖喙在角度恰当时能造成致命打击，而你已学会了完美的角度。你获得一次喙击的徒手攻击，造成1d4挥砍伤害。你的喙击属于搏击组，并具有夺命d8、擒拿和徒手特征。</p>\n",
       "prerequisites": [
         {
           "value": "人面斯芬克斯、羊首斯芬克斯、犬首斯芬克斯或鹰面斯芬克斯传承"
@@ -2270,7 +2290,7 @@
       "description": "<p>你已经学会了用魔法操控战场，在无可乘之机时创造优势。你可以将 @UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm] 作为原能内在法术每天施放两次。如果你是火巨人，薄雾改为烟雾。如果你是霜巨人，薄雾改为坠落的雪。如果你是丘陵巨人，薄雾改为由一次恶臭（但无害）的打嗝形成的刺鼻云团。</p>\n",
       "prerequisites": [
         {
-          "value": "云巨人传承、火巨人传承、霜巨人传承或风暴巨人传承"
+          "value": "云巨人传承、火巨人传承、霜巨人传承、山丘巨人传承或风暴巨人传承"
         }
       ]
     },
@@ -2397,7 +2417,7 @@
     },
     "Idols of Stone": {
       "name": "石之神像 Idols of Stone",
-      "description": "<p>石头知道要服从它们的主人。你可以每天两次将 @UUID[Compendium.pf2e.spells-srd.Item.McnPlLFvKtQVXNcG]{塑石术} 作为神术内在法术施放。此外，当你使用 塑石术 时，你可以选择创造一个石制神像——一件你自己的雕塑或浮雕，并根据其所处环境适当地装饰或风化。你同时最多只能维持四个神像处于活动状态。此后创造新的神像会使最早的那个崩解成尘，而将神像从其所在位置移动也会使其崩解。</p>\n<hr />\n<p><strong>特殊</strong> 如果你拥有 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.Pa4MN9t3UMOeE0s8]{警觉斯芬克斯} 专长，该神像会表现为一尊斯芬克斯，使你能够使用来自 警觉斯芬克斯 的你的锐耳术与鹰眼术内在法术而不消耗其每日使用次数，并且只要你位于同一位面内，你就可以在无限射程内如此做。</p>\n<p>如果你拥有 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.YqmRD7LMS7a7NVNX]{守护巨像} 专长，那么只要你位于同一位面内，每小时一次，你可以专注 1 分钟将你的意识转移到任意一尊神像中；随后你会在那尊雕像中处于来自 守护巨像 的你的石形态，而你的身体处于 @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识} 且脆弱。当你退出石形态时，你的意识会返回到你原本的身体。</p>\n"
+      "description": "<p>石头天生就懂得如何服从主人。你可以每天两次将 @UUID[Compendium.pf2e.spells-srd.Item.McnPlLFvKtQVXNcG]{塑石术} 作为神术内在法术施放。此外，当你使用 塑石术 时，你可以选择创造一个石制神像——一件你自己的雕塑或浮雕，并根据其所处环境适当地装饰或风化。你同时最多只能维持四个神像处于活动状态。此后创造新的神像会使最早的那个崩解成尘，而将神像从其所在位置移动也会使其崩解。</p>\n<hr />\n<p><strong>特殊</strong> 如果你拥有 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.Pa4MN9t3UMOeE0s8]{警觉斯芬克斯} 专长，你唤出的神像都会呈现斯芬克斯的形象，使你能够使用来自 警觉斯芬克斯 的你的锐耳术与鹰眼术内在法术而不消耗其每日使用次数，并且只要你位于同一位面内，你就可以在无限射程内如此做。</p>\n<p>如果你拥有 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.YqmRD7LMS7a7NVNX]{守护巨像} 专长，那么每小时一次，你可以专注 1 分钟，将意识转移到任意一尊与你处于同一位面的自有神像中。如此做时，你会在那尊雕像中进入守护巨像赋予的石形态，而你的身体处于 @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识} 且脆弱。当你退出石形态时，你的意识会返回到你原本的身体。</p>\n"
     },
     "Infernal Wings": {
       "name": "地狱之翼 Infernal Wings",
@@ -2647,7 +2667,12 @@
     },
     "Swarmreach Spell": {
       "name": "虫群增距法术 Swarmreach Spell",
-      "description": "<p><strong>频率</strong> 每小时一次</p><hr /><p>你的育群从你体内倾泻而出，并以更远的距离传递一个法术效果。若你接下来使用的动作是施放一个具有射程且施放所需动作数为2个或更少的法术，则当你的虫群将其送达时，将该法术的射程增加30尺。按照增加法术射程的常规规则，若该法术通常的射程为接触，则你将其射程延伸至30尺。在你花费一个交互动作将你的育群收回体内之前，你无法使用带有虫群血统特征的动作。</p>\n"
+      "description": "<p><strong>频率</strong> 每小时一次</p><hr /><p>你的育群从你体内倾泻而出，并以更远的距离传递一个法术效果。若你接下来使用的动作是施放一个具有射程且施放所需动作数为2个或更少的法术，则当你的虫群将其送达时，将该法术的射程增加30尺。按照增加法术射程的常规规则，若该法术通常的射程为接触，则你将其射程延伸至30尺。在你花费一个交互动作将你的育群收回体内之前，你无法使用带有虫群血统特征的动作。</p>\n",
+      "prerequisites": [
+        {
+          "value": "能够施放法术"
+        }
+      ]
     },
     "Pinpoint Deflection": {
       "name": "精准偏转 Pinpoint Deflection",
@@ -2703,7 +2728,7 @@
     },
     "Stolen Shape": {
       "name": "窃取形貌 Stolen Shape",
-      "description": "<p>血液记得它从何而来。若你已成功对一名具有类人生物（特征）的生物使用你的进食能力，且你仍然从该 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-actions.Item.WkmevswChLkVVFkp]{进食}中处于满足状态，则当你以无碍行走进行变形时，你可以改为化作其形态并@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{乔装}成他们，而非仅仅采取人类形态。若你如此做，当你不再满足时，你会立刻变回你的拉米亚形态。当你处于另一名生物的形态时，你的变形不会自动战胜用于判定你是否为那个人的察觉DC，不过它仍会如同无碍行走的常规效果那样，战胜用于判定你是否为合适的类人生物类型的察觉DC。</p>\n",
+      "description": "<p>你吸入体内的血液记得自己从何而来。若你已成功对一名具有类人生物（特征）的生物使用你的进食能力，且你仍然从该 @UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-actions.Item.WkmevswChLkVVFkp]{进食}中处于满足状态，则当你以无碍行走进行变形时，你可以改为化作其形态并@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{乔装}成他们，而非仅仅采取人类形态。若你如此做，当你不再满足时，你会立刻变回你的拉米亚形态。当你处于另一名生物的形态时，你的变形不会自动战胜用于判定你是否为那个人的察觉DC，不过它仍会如同无碍行走的常规效果那样，战胜用于判定你是否为合适的类人生物类型的察觉DC。</p>\n",
       "prerequisites": [
         {
           "value": "无碍行走"
@@ -2960,7 +2985,12 @@
     },
     "Acidic Sap": {
       "name": "酸性树液 Acidic Sap",
-      "description": "<p>当你用你特殊的树精攻击打出沉重一击时，你可以用黏稠的酸性树液覆盖你的敌人。当你用从树精打击专长获得的徒手攻击造成重击时，你造成额外1d4持续酸蚀伤害，并且受到你重击的生物在承受该持续酸蚀伤害期间，其速度承受–5尺环境减值。</p><p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-effects.Item.csqDcDDeAZA2e65g]{效果: 酸性树液}</p>\n"
+      "description": "<p>当你用你特殊的树精攻击打出沉重一击时，你可以用黏稠的酸性树液覆盖你的敌人。当你用从树精打击专长获得的徒手攻击造成重击时，你造成额外1d4持续酸蚀伤害，并且受到你重击的生物在承受该持续酸蚀伤害期间，其速度承受–5尺环境减值。</p><p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-effects.Item.csqDcDDeAZA2e65g]{效果: 酸性树液}</p>\n",
+      "prerequisites": [
+        {
+          "value": "树精打击"
+        }
+      ]
     },
     "Vigilant Watching": {
       "name": "警觉守望 Vigilant Watching",
@@ -3130,7 +3160,12 @@
     },
     "Antique Weapon": {
       "name": "古旧武器 Antique Weapon",
-      "description": "<p>你与自己的古董武器之间有着强烈的联系，使你几乎只需一个念头就能毫不费力地将其拔出。选择你起始拥有的其中一把武器作为你的古董武器。尽管它具有与普通武器相同的耐久度与生命值，但由于其年代久远而处于破损状态且无法修复；不过，只有你在使用它时不会因此承受任何通常的惩罚。若你曾遗失它、将它落在某处，或它被偷走，它不知何故终将自己回到你身边。当你以【交互】来拔出你的古董武器时，你可以选择让该【交互】动作失去操作（特征）并改为获得专注（特征），仿佛你的武器几乎是在帮助你用意念将其拔出。若你的古董武器是一把军用武器，则在计算熟练度的目的上，你将其视为一把简易武器。到第5等级时，每当你用你的古董武器造成一次重击时，你获得其重击专精效果。</p>\n"
+      "description": "<p>你与自己的古董武器之间有着强烈的联系，使你几乎只需一个念头就能毫不费力地将其拔出。选择你起始拥有的其中一把武器作为你的古董武器。尽管它具有与普通武器相同的耐久度与生命值，但由于其年代久远而处于破损状态且无法修复；不过，只有你在使用它时不会因此承受任何通常的惩罚。若你曾遗失它、将它落在某处，或它被偷走，它不知何故终将自己回到你身边。当你以【交互】来拔出你的古董武器时，你可以选择让该【交互】动作失去操作（特征）并改为获得专注（特征），仿佛你的武器几乎是在帮助你用意念将其拔出。若你的古董武器是一把军用武器，则在计算熟练度的目的上，你将其视为一把简易武器。到第5等级时，每当你用你的古董武器造成一次重击时，你获得其重击专精效果。</p>\n",
+      "prerequisites": [
+        {
+          "value": "卡拉卡传承"
+        }
+      ]
     },
     "Fetters of Malebolge": {
       "name": "玛尔博吉的枷锁 Fetters of Malebolge",
@@ -3152,7 +3187,7 @@
     },
     "Hydrodynamic Hydra": {
       "name": "水行多头蛇 Hydrodynamic Hydra",
-      "description": "<p>先决条件 多头蛇传承 你可以控制你们共享身体的部分，使你更容易在多头蛇喜欢栖息的沼泽与湿地中游泳。你获得15尺游泳速度，且你融合的四名成员都获得两栖（特征）。</p><p><strong>特殊</strong> 如果你融合的每名成员都选择此专长，你的游泳速度提升为等同于你的陆地速度。</p><p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.inHoI9dE5u1dIQBZ]{水行多头蛇（特征）}</p>\n",
+      "description": "<p>你可以控制你们共享身体的部分，使你更容易在多头蛇喜欢栖息的沼泽与湿地中游泳。你获得15尺游泳速度，且你融合的四名成员都获得两栖（特征）。</p><p><strong>特殊</strong> 如果你融合的每名成员都选择此专长，你的游泳速度提升为等同于你的陆地速度。</p><p>@UUID[Compendium.battlezoo-ancestries-living-legends-pf2e.yol-feats.Item.inHoI9dE5u1dIQBZ]{水行多头蛇（特征）}</p>\n",
       "prerequisites": [
         {
           "value": "多头蛇传承"
@@ -3324,7 +3359,7 @@
     },
     "Omega Beam": {
       "name": "欧米伽光束 Omega Beam",
-      "description": "<p><strong>频率</strong> 每日一次</p><hr /><p>你将四个头一同使用，蓄力并发射一道难以置信的强力光束来湮灭你的敌人，造成几乎胜过任何其他魔法或效果的破坏；该光束为一条最宽 2 尺、最长可达 @Template[type:line|distance:300]{300尺长} 的直线区域。当你的融合为欧米伽光束花费其动作时，你会明显开始为光束充能；该光束会在该回合内最后一名行动的融合成员的回合发射。光束路径上的生物受到 @Damage[40d12[force]] 伤害，其结果取决于它们进行的强韧或反射豁免（取较低者），对抗融合成员中最高的职业DC或法术DC。〔译注：原文以同一回合中最后行动成员的回合描述发动时点，回合参照不清；此处未将其改为整轮或另定发动顺序。〕</p><hr /><p><strong>大成功</strong> 该生物能够在很大程度上避开并硬扛欧米伽光束，受到 @Damage[40[force]] 伤害。</p><p><strong>成功</strong> 该生物抵抗或闪避了部分光束，但仍受到一半伤害。</p><p><strong>失败</strong> 该生物承受光束的全部威力，受到全额伤害，并获得 @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩} 1 轮。</p><p><strong>大失败</strong> 该生物被光束蹂躏。其受到全额伤害，外加额外 100 点力场伤害（@Damage[(40d12 + 100)[force]]），并目眩 1 分钟且 @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑1}。</p>\n",
+      "description": "<p><strong>频率</strong> 每日一次</p><hr /><p>你将四个头一同使用，蓄力并发射一道难以置信的强力光束来湮灭你的敌人，造成几乎胜过任何其他魔法或效果的破坏；该光束为一条最宽 20 尺、最长可达 @Template[type:line|distance:300]{300尺长} 的直线区域。当你的融合为欧米伽光束花费其动作时，你会明显开始为光束充能；该光束会在该回合内最后一名行动的融合成员的回合发射。光束路径上的生物受到 @Damage[40d12[force]] 伤害，其结果取决于它们进行的强韧或反射豁免（取较低者），对抗融合成员中最高的职业DC或法术DC。〔译注：原文以同一回合中最后行动成员的回合描述发动时点，回合参照不清；此处未将其改为整轮或另定发动顺序。〕</p><hr /><p><strong>大成功</strong> 该生物能够在很大程度上避开并硬扛欧米伽光束，受到 @Damage[40[force]] 伤害。</p><p><strong>成功</strong> 该生物抵抗或闪避了部分光束，但仍受到一半伤害。</p><p><strong>失败</strong> 该生物承受光束的全部威力，受到全额伤害，并获得 @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩} 1 轮。</p><p><strong>大失败</strong> 该生物被光束蹂躏。其受到全额伤害，外加额外 100 点力场伤害（@Damage[(40d12 + 100)[force]]），并目眩 1 分钟且 @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑1}。</p>\n",
       "prerequisites": [
         {
           "value": "多头蛇传承"
@@ -3342,7 +3377,7 @@
     },
     "Walk Unhindered": {
       "name": "无碍行走 Walk Unhindered",
-      "description": "<p>你可以通过一定的努力，将你怪物般的本性收束在体内。你的下半身变为类人生物的双腿，而你看起来——就任何人所能判断的程度——就像是一个人类或其他与你上半身外观相符的类似类人生物（不过由于你的上半身并未改变，任何曾以拉米亚的身份见过你的人都能立刻认出你）。使用 无碍行走 在使用 欺瞒 来进行 @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{乔装} 时，算作创造了一个伪装，而你的变化会自动战胜用于判断你是否为正常人类的 察觉 DC；只有主动掷出 察觉 来检查你的生物才可能注意到该伪装。处于你的变形形态时，你无法使用徒手攻击或其他需要你从拉米亚形态获得的身体特征的能力——例如，你无法进行獠牙攻击或使用 进食。你可以无限期维持你的另一形态，并且可以通过再次使用该动作来变回你的拉米亚形态。</p>\n<hr />\n<p><strong>特殊</strong> 你可以选择以族裔增益获得 改变形态，而不必选择此专长，作为交换你将不再拥有昏暗视觉。若你做出此选择，你之后不能再 重训 无碍行走，但你可以通过花费一个1级专长来重新获得昏暗视觉。</p>\n"
+      "description": "<p>你可以通过一定的努力，将你怪物般的本性收束在体内。你的下半身变为类人生物的双腿，而你看起来——就任何人所能判断的程度——就像是一个人类或其他与你上半身外观相符的类似类人生物（不过由于你的上半身并未改变，任何曾以拉米亚的身份见过你的人都能立刻认出你）。使用 无碍行走 在使用 欺瞒 来进行 @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{乔装} 时，算作创造了一个伪装，而你的变化会自动战胜用于判断你是否为正常人类的 察觉 DC；只有主动掷出 察觉 来检查你的生物才可能注意到该伪装。处于你的变形形态时，你无法使用徒手攻击或其他需要你从拉米亚形态获得的身体特征的能力——例如，你无法进行獠牙攻击或使用 进食。你可以无限期维持你的另一形态，并且可以通过再次使用该动作来变回你的拉米亚形态。</p>\n<hr />\n<p><strong>特殊</strong> 你可以选择以族裔增益获得无碍行走，而不必选择此专长，作为交换你将不再拥有昏暗视觉。若你做出此选择，你之后不能再 重训 无碍行走，但你可以通过花费一个1级专长来重新获得昏暗视觉。</p>\n"
     },
     "Piercing Hymn": {
       "name": "穿心圣歌 Piercing Hymn",
@@ -3475,6 +3510,15 @@
     "Wild Might": {
       "name": "野性威能 Wild Might",
       "description": "<p>你用爪与獠牙发动的最强力攻击能将敌人击倒在地。当你用混合形态的徒手攻击进行一次打击并获得大成功时，你可以选择适用以下重击专精效果，而不是使用搏击武器组的通常重击专精效果：目标必须成功通过一次对抗你职业DC的 @Check[type:fortitude|against:class] 豁免，否则被击倒为 @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p>\n"
+    },
+    "Indomitable Oration": {
+      "name": "雄辩演讲 Indomitable Oration",
+      "description": "<p>你开口时，语言不再成为障碍。无论你说什么，任何掌握至少一种语言的生物都能听懂。你也能同时对彼此语言不通的多种生物使用具有语言特征的效果。这项能力只能让所有听者同时听懂你的话，并不能让你看懂或听懂其他语言。如果你说的某些话不想让所有人都听懂，你可以选择不使用雄辩演讲，改用你掌握的一种语言正常交谈。</p>",
+      "prerequisites": [
+        {
+          "value": "叛教魔（背教魔鬼）传承"
+        }
+      ]
     }
   },
   "folders": {

@@ -142,6 +142,16 @@ test('split builds read only the chunks belonging to the matched loader',async()
  }
 });
 
+test('ordinary spell variant names match both the spell source and the chosen overlay',()=>{
+ const {game}=fixture(),adapter=createPresentationAdapter({game,data});
+ const item={type:'spell',name:'Dynamic Telekinetic Projectile (Piercing)',variantId:'N5FMPZvqJfawF52f',
+  _stats:{compendiumSource:'Compendium.pf2e-team-plus-magic.items.Item.hu32Z4k1gep5CQYg'}};
+ assert.equal(adapter.displayedName(item),'动态念动射弹（穿刺） Dynamic Telekinetic Projectile (Piercing)');
+ assert.equal(adapter.displayedName({...item,name:'custom'}),null);
+ assert.equal(adapter.displayedName({...item,variantId:'XmrPuN5lZs980UIB'}),null);
+ assert.equal(adapter.displayedName({...item,_stats:{}}),null);
+});
+
 test('repeated source records replace the previous record',async()=>{
  let source='old source';
  const {adapter}=fixture({version:'1.4.1',fetchSource:async()=>source});

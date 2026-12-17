@@ -330,7 +330,7 @@
     },
     "Pridwen": {
       "name": "普里德温 Pridwen",
-      "description": "<p><strong>需求</strong> 你是传奇爱达梦佩特雷吉斯</p><hr><p>你唤出那面曾终结龙骑士战争的强大护盾，并以更可控的形态施展，用大地之力隔绝并保护一片区域，使其笼罩于半相位状态。受护盾保护的区域是一个半径至多60尺的散发区域。区域内的生物可以正常离开，但边界会阻挡两个方向的远程攻击和效应线；想要进入的生物必须先击破一面单侧的土石屏障，它具有硬度15和@Damage[100[healing]]生命值，打出足以让该生物钻入的缺口。在区域内，你的爱达梦训练家朋友可以选择保持进入相位的状态，从而进行动作并受到此现实中效果的影响，但仍与你共用动作池。此外，只要你处于此区域内，你与所有盟友便会从受护领域的土元素能量中获得高等掩护与硬度5。效果持续1分钟。</p>"
+      "description": "<p><strong>需求</strong> 你是传奇爱达梦佩特雷吉斯</p><hr><p>你唤出那面曾终结龙骑士战争的强大护盾，并以更可控的形态施展，用大地之力隔绝并保护一片区域，使其笼罩于半相位状态。受护盾保护的区域是一个半径至多60尺的弥漫区域。区域内的生物可以正常离开，但边界会阻挡两个方向的远程攻击和效果线；想要进入的生物必须先击破一面单侧的土石屏障，它具有硬度15和100点生命值，打出足以让该生物钻入的缺口。在区域内，你的爱达梦训练家朋友可以选择保持进入相位的状态，从而进行动作并受到此现实中效果的影响，但仍与你共用动作池。此外，只要你处于此区域内，你与所有盟友便会从受护领域的土元素能量中获得高等掩蔽与硬度5。效果持续1分钟。</p>"
     },
     "Avalanche": {
       "name": "岩崩 Avalanche",
@@ -635,6 +635,136 @@
     "Piercing Branch": {
       "name": "穿刺树枝 Piercing Branch",
       "description": "<p>你从身体或附近植物中伸出树枝，如木桩般刺穿敌人。对触及内的一个敌人进行@Check[type:eldamon-power-attack|defense:ac]{近战威能攻击检定}，造成@Damage[(2+@actor.level)d8[piercing]]伤害。</p><p>选择播种或收获。</p><ul><li><strong>播种：</strong> 你在目标所在方格或一个与其相邻的方格内播种。</li><li><strong>收获：</strong> 你收获30尺内一个空间的植物，将其化为攻击用的树枝。你改为对收获空间内或与其相邻的敌人进行此近战攻击，而非触及内的目标。</li></ul><hr /><p><strong>大成功</strong> 你造成双倍穿刺伤害。</p><p><strong>成功</strong> 你造成正常穿刺伤害。</p><p><strong>失败</strong> 你仅擦伤目标，造成@Damage[(2+@actor.level)[piercing]]伤害。</p><p><strong>大失败</strong> 树枝完全落空，目标不受伤害。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d8，失败时则增加1。</p>"
+    },
+    "Flurry": {
+      "name": "纷飞风雪 Flurry",
+      "description": "<p>你掀起阵阵飞雪与雨夹雪，让生物感受到刺骨的寒意。你造成@Damage[((1+@actor.level)d4+(ceil(@actor.level/2)))[cold]]寒冷伤害，影响@Template[type:line|distance:30]内的所有生物，具体效果取决于其@Check[reflex|against:eldamon]豁免。</p><p>5级时，使用纷飞风雪可选择将线形区域扩大至@Template[type:line|distance:40]。此后每4级，线形长度可以再增加10尺，上限为70尺，在17级时达到。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结1}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d4。</p><p><strong>等级（+2）</strong> 伤害增加1。</p>"
+    },
+    "Snowfield": {
+      "name": "雪原 Snowfield",
+      "description": "<p>你在60尺内的一个@Template[type:burst|distance:10]中唤出一小片雪原，冻结穿行其间的生物。任何在该区域内移动的生物都会受到等于你等级的寒冷伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。该生物在区域内移过1格后，便会受到这次伤害并陷入冻结，每个移动动作只会触发一次。冻结带来的速度减值会缩短该次移动动作的移动距离。雪原持续至你刷新。</p>"
+    },
+    "Icy Grasp": {
+      "name": "寒冰之握 Icy Grasp",
+      "description": "<p>你以寒冰之握攫住敌人，对其造成伤害并将其冻结。选择30尺内的一个敌人。该敌人受到@Damage[(1+@actor.level)d6[cold]]伤害，具体效果取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该敌人不受影响。</p><p><strong>成功</strong> 该敌人受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>失败</strong> 该敌人受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}。</p><p><strong>大失败</strong> 该敌人受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结6}（由于一次性施加全部冻结值，可以超出积冰的通常上限，但最多只能达到6）。</p>"
+    },
+    "Icicle": {
+      "name": "冰棱 Icicle",
+      "description": "<p>你向敌人射出一枚冰棱。对60尺内的一个敌人进行@Check[type:eldamon-power-attack|defense:ac]{远程威能攻击检定}，造成@Damage[((2+@actor.level)d4)[cold],(2+@actor.level)[piercing]]伤害。</p><hr /><p><strong>大成功</strong> 你对目标造成双倍寒冷伤害，目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p><p><strong>成功</strong> 你对目标造成正常寒冷伤害，目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>失败</strong> 冰棱从生物附近掠过，残留的寒意使目标受到@Damage[(2+@actor.level)[cold]]伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结1}。</p><p><strong>大失败</strong> 冰棱完全落空。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d4，失败时伤害增加1。</p><p><strong>等级（+2）</strong> 正常伤害增加1。</p>"
+    },
+    "Flash Freeze": {
+      "name": "瞬间冻结 Flash Freeze",
+      "description": "<p>你瞬间冻结地面，使区域内的生物冻结，并可能将其绊倒。选择一个半径至多15尺的弥漫区域。该区域内地面上的生物必须进行@Check[reflex|against:eldamon]豁免。</p><p>7级及之后每4级，可选的最大半径增加5尺，上限为35尺，在19级时达到。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>失败</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}，且你可以选择使其@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p><p><strong>大失败</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}，且你可以选择使其倒地。</p>"
+    },
+    "Jagged Ice": {
+      "name": "锯齿冰棱 Jagged Ice",
+      "description": "<p>你使周围的敌人身上长出锯齿状的冰刺，伤害试图除冰的生物。@Template[type:emanation|distance:40]内的生物陷入冻结，具体效果取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该敌人不受影响。</p><p><strong>成功</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结3}。首次有生物使用交互动作降低这一冻结值时，该生物受到@Damage[(2+floor(@actor.level/2))d6[cold]|options:area-damage]{2d6点伤害}，再加上你每两级1d6点伤害。</p><p><strong>失败</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}。首次有生物使用交互动作降低这一冻结值时，该生物受到@Damage[(4+@actor.level)d6[cold]|options:area-damage]{4d6点伤害}，再加上你每级1d6点伤害。</p><p><strong>大失败</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结6}。前两次有生物使用交互动作降低这一冻结值时，执行该动作的生物每次都受到@Damage[(6+@actor.level)d6[cold]|options:area-damage]{6d6点伤害}，再加上你每级1d6点寒冷伤害。</p>"
+    },
+    "Ice Armor": {
+      "name": "冰甲 Ice Armor",
+      "description": "<p>你刷新冰元素威能时，以一层冰覆盖自身作为防护。你陷入冻结2，AC获得+2环境加值，且你获得等于自身等级的临时生命值。你刷新威能。随后冰层迅速融化。</p><p>你的下个回合开始时，冰甲造成的冻结状态降至冻结1，AC的环境加值降至+1。再下一个回合开始时，冰甲造成的冻结状态、AC加值及任何剩余的临时生命值均结束。</p>",
+      "selfEffectName": "效果：冰甲 Effect: Ice Armor"
+    },
+    "Gelid Touch": {
+      "name": "冰寒之触 Gelid Touch",
+      "description": "<p>你探身触碰敌人，让冰霜蔓延其全身。对触及范围内的一个敌人进行@Check[type:eldamon-power-attack|defense:ac]{近战威能攻击检定}，造成@Damage[(2+@actor.level)d8[cold]]伤害。</p><hr /><p><strong>大成功</strong> 你造成双倍寒冷伤害，目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><p><strong>成功</strong> 你造成正常寒冷伤害，目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>失败</strong> 你仅擦中目标，造成@Damage[(2+@actor.level)[cold]]伤害，并使其陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>大失败</strong> 触碰完全落空，目标未受伤害。</p><hr /><p><strong>等级（+1）</strong>伤害增加1d8，失败时伤害增加1。</p>"
+    },
+    "Cold Snap": {
+      "name": "弹指碎冰 Cold Snap",
+      "description": "<p>你打个响指，击碎冻结目标的冰，造成巨大伤害。选择60尺内一个因你的冰威能而冻结的敌人。目标受到@Damage[(@actor.level)d6[cold]]伤害，以及等于2d6×其冻结值的额外伤害。额外伤害的上限为20d6，在冻结10或更高时达到。目标进行@Check[fortitude|against:eldamon|basic:true]豁免，随后其冻结状态结束。</p><p>11级时，冻结状态造成的额外伤害提高至2d8×该生物的冻结值。</p><hr /><p><strong>等级（+1）</strong>伤害增加1d6。</p>"
+    },
+    "Deep Freeze": {
+      "name": "深度冷冻 Deep Freeze",
+      "description": "<p>你将所有冰威能集中在60尺内的一个生物身上，使其深度冻结，具体效果取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物挣脱大部分效果，但仍陷入冻结1。</p><p><strong>成功</strong> 该生物部分冻结，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><p><strong>失败</strong> 该生物严重冻结，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结8}（由于一次性施加全部冻结值，可以超出积冰累加冻结值的上限，但最多只能达到8）。</p><p><strong>大失败</strong> 该生物不仅冻结，还冷得动作僵缓。它陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}，持续2轮，同时冻结8。</p>"
+    },
+    "Wintry Vortex": {
+      "name": "凛冬漩涡 Wintry Vortex",
+      "description": "<p>你以可塑形的凛冬漩涡环绕自身，雨夹雪与极寒在其中旋转。你造成@Damage[((1+@actor.level)d4 +ceil(@actor.level/2))[cold]]寒冷伤害，影响@Template[type:emanation|distance:30]内的所有敌人，具体结果取决于其@Check[reflex|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p><hr /><p><strong>等级（+1）</strong>伤害增加1d4。</p><p><strong>等级（+2）</strong>伤害增加1。</p>"
+    },
+    "Absolute Zero": {
+      "name": "绝对零度 Absolute Zero",
+      "description": "<p>你将极致寒冷注入生物全身，使其动作缓至停滞。选择90尺内的一个生物。目标受到@Damage[(1+@actor.level)d6[cold]]伤害，具体效果取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}，并@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}持续1轮。</p><p><strong>失败</strong> 该生物受到全额伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}，并缓慢2持续1轮，随后一轮缓慢1。</p><p><strong>大失败</strong> 该生物受到双倍伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}，并@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢3}持续1轮，随后一轮@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢2}，再随后一轮缓慢1。</p><hr /><p><strong>等级（+1）</strong>伤害增加1d6。</p>"
+    },
+    "Polar Rime": {
+      "name": "极地严霜 Polar Rime",
+      "description": "<p>你用严寒的极地霜雪包围目标，使其身体僵硬、动作迟钝而笨拙。选择90尺内的一个生物。目标受到@Damage[(1+@actor.level)d8[cold]]伤害，且在保持冻结期间陷入笨拙，具体效果取决于其@Check[fortitude|against:eldamon]豁免。只要其冻结状态结束，笨拙也随之结束，即使你之后再次使其冻结也不会恢复笨拙。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}，且在保持冻结期间陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}。</p><p><strong>失败</strong> 该生物受到全额伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}，且在保持冻结期间陷入笨拙，笨拙值等于冻结值的一半，上限为@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙4}，在冻结值为8或更高时达到。该生物的冻结值增减时，笨拙值也随之变化。</p><p><strong>大失败</strong> 如同失败，但该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d8。</p>"
+    },
+    "Pallid Frostbite": {
+      "name": "苍白冻伤 Pallid Frostbite",
+      "description": "<p>你使一个生物严重冻伤，让其冻结的身体变得脆弱，更易受到物理攻击的伤害。选择60尺内的一个敌人。目标受到@Damage[(1+@actor.level)[cold]]伤害，并获得等于你等级一半的物理伤害弱点，具体效果取决于其强韧豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}，并获得物理伤害弱点，持续至你下个回合结束。</p><p><strong>失败</strong> 该生物受到全额伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}，并获得物理伤害弱点，持续2轮。</p><p><strong>大失败</strong> 该生物受到双倍伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}，并获得通常数值两倍的物理伤害弱点，持续1分钟。</p><hr /><p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.4gGxZ9HGl5eqWYWq]{效果：苍白冻伤}</p><hr /><p><strong>等级（+1）</strong> 伤害增加1。</p>"
+    },
+    "Grasping Permafrost": {
+      "name": "永冻之握 Grasping Permafrost",
+      "description": "<p>你使围绕敌人的霜冻攫住并进一步侵入其身体，造成剧烈伤害。120尺内因你的冰元素威能而处于冻结状态的敌人受到@Damage[(1+@actor.level)d6[cold]]伤害，外加数量等于其冻结值的d8寒冷伤害，进行@Check[fortitude|against:eldamon|basic:true]豁免。</p>"
+    },
+    "Blizzard": {
+      "name": "暴风雪 Blizzard",
+      "description": "<p>你唤出一场彻骨的暴风雪，将其中的一切冻结。暴风雪充满你120尺内的一个@Template[type:burst|distance:20]。进入该区域或在其中开始回合的敌人受到@Damage[(ceil(@actor.level/2))d6[cold]]伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。风暴持续至你刷新。</p><p>每个生物在其每个回合中只会因暴风雪受到一次寒冷伤害并陷入冻结，即使其在区域内开始回合后又进入该区域也是如此。</p><hr /><p><strong>等级（+2）</strong> 伤害增加1d6。</p>"
+    },
+    "Chilling Breath": {
+      "name": "寒冷吐息 Chilling Breath",
+      "description": "<p>你吐出锥形的极寒气流与飞雪，冻结其路径上的生物。@Template[type:cone|distance:60]内的生物受到@Damage[(1+@actor.level)d6[cold]]伤害，具体效果取决于其@Check[reflex|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d6。</p>"
+    },
+    "Slippery Ice": {
+      "name": "湿滑冰面 Slippery Ice",
+      "description": "<p><strong>触发</strong> 60尺内具有寒冷特征或处于冻结状态的敌人行走（或以其他移动动作沿地面移动，例如爬行）</p>\n<hr />\n<p>你改变冻住生物的冰，使其融化后重新冻结，形成湿滑冰面，可能令该生物滑倒。触发此反应的生物必须进行@Check[reflex|against:eldamon]豁免，产生以下效果。</p>\n<hr />\n<p><strong>大成功</strong> 该生物不受影响。</p>\n<p><strong>成功</strong> 该生物保持平衡，但陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}，持续至其下个回合开始，除非它花费一个动作稳住自己。</p>\n<p><strong>失败</strong> 该生物在移动途中一路打滑，在移动结束时@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p>\n<p><strong>大失败</strong> 该生物立即摔倒，在移动开始时倒地，并打断该次移动。</p>"
+    },
+    "Deathly Chill": {
+      "name": "死亡寒意 Deathly Chill",
+      "description": "<p>你向围绕敌人的冰霜注入严酷而致命的寒意，使其夺走温暖与生命。选择60尺内因你的冰元素威能而处于冻结状态的一个敌人。目标在自己的每个回合结束时受到伤害，伤害骰为d10，骰数等于其当前冻结值（例如，5d10就是目标在冻结5时所受的伤害）。此伤害不属于持续伤害，无法用移除持续伤害的方式消除。目标的冻结状态结束时，此效果才会结束。</p>\n<hr />\n<p>@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.GxeutBq3kooYKzH1]{冻结（死亡寒意）}</p>"
+    },
+    "Retributive Freeze": {
+      "name": "报复冻结 Retributive Freeze",
+      "description": "<p><strong>触发</strong> 相邻生物以近战攻击命中你，或生物以近战无武装攻击命中你。</p><hr /><p>敌人以攻击命中你时，你趁机让冰与寒气顺着它的身体或武器蔓延，将它冻结。该生物必须进行@Check[fortitude|against:eldamon]豁免，产生以下效果。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>失败</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>大失败</strong> 该生物陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p>"
+    },
+    "Frigid Embrace": {
+      "name": "寒霜拥抱 Frigid Embrace",
+      "description": "<p>你以难以言喻的寒气笼罩自身，冻伤接触你的人。在你刷新之前，以近战攻击命中你的相邻生物，以及触碰你或以无武装攻击命中你的生物，都会受到@Damage[(@actor.level)[cold]]伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结2}。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1。</p>"
+    },
+    "Fimbulvetr": {
+      "name": "芬布尔之冬 Fimbulvetr",
+      "description": "<p>你以冰河时代无尽的严冬环绕自身，将世界与元素寒冷的源泉交叠，在极其广阔的区域内冻结所有对手。@Template[type:emanation|distance:500]内由你选择的所有生物受到@Damage[(1+@actor.level)d6[cold]]伤害，具体效果取决于其@Check[will|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结7}。</p><hr /><p><strong>等级（+1）</strong> 伤害增加1d6。</p>"
+    },
+    "Cocytus": {
+      "name": "科西图斯 Cocytus",
+      "description": "<p>你借助神话中冰封之河的酷寒，淹没并冰封附近所有敌人，寒意在其周围哀嚎。60尺内的所有敌人受到影响，具体取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 目标不受影响。</p><p><strong>成功</strong> 目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结1}，且只要仍因你的冰元素威能而处于冻结状态，就处于@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}状态。其冻结状态一旦结束，便不再禁足，即使你之后再次使其冻结也不会恢复禁足。</p><p><strong>失败</strong> 如同成功，但目标陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}，且只要仍因科西图斯而禁足，就只能采取用来移除冻结状态的交互动作。</p><p><strong>大失败</strong> 如同成功，但目标陷入冻结6和@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑1}，且只要仍因科西图斯而禁足，就只能采取用来移除冻结状态的交互动作。</p>"
+    },
+    "Skadi": {
+      "name": "斯卡蒂 Skadi",
+      "description": "<p><strong>需求</strong> 你是传奇爱达梦雪怪王</p><hr /><p>你唤起冬之女神的力量，掀起一场遮天蔽日的风雪，身形逐渐隐去。@Template[type:emanation|distance:120]内由你选择的所有生物都因这场风雪受到@Damage[(1+@actor.level)d6[cold]|options:area-damage]{1d6点伤害}，再加上你每级1d6点寒冷伤害，具体效果取决于其@Check[reflex|against:eldamon]豁免。此外，在接下来的1轮内，除了冰爱达梦，其他生物都无法从区域外看到里面的事物、透过区域看到另一侧，或从区域内看到外面的事物。在接下来的1分钟内，只要你留在区域内，你对处于冻结状态的生物就始终处于藏匿状态，无论它们具有何种精确感官，或能否看破隐形、看穿冰雪。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结6}。</p>"
+    },
+    "Climbing Frost": {
+      "name": "蔓延寒霜 Climbing Frost",
+      "description": "<p>你在敌人体内种下一颗不断生长的寒霜种子，霜冻随之逐渐爬满其全身。选择60尺内的一个敌人。该敌人受到@Damage[(1+@actor.level)d6[cold]]伤害，进行@Check[fortitude|against:eldamon|basic]豁免，并且可能陷入冻结（用同一次掷骰结算基础强韧豁免的效果和下列效果）。只要其@Check[Fortitude|against:eldamon]豁免未获大成功，就必须在自己的每个回合开始时再次进行强韧豁免，承受下列效果（不会再次受到伤害）。</p><hr /><p><strong>大成功</strong> 该敌人不受影响，并移除蔓延寒霜。</p><p><strong>成功</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。</p><p><strong>失败</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}。</p><p><strong>大失败</strong> 该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结3}。</p>"
+    },
+    "Contagious Chill": {
+      "name": "传染寒意 Contagious Chill",
+      "description": "<p><strong>触发</strong> 60尺内的一个生物花费一个交互动作，降低你施加在其自身或另一生物身上的冻结值。</p><hr /><p>你与附着在敌人身上的冰相连，趁他们试图除冰时让冰迅速蔓延。触发此反应的生物陷入冻结，具体效果取决于其@Check[fortitude|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物陷入冻结，冻结值等于其移除的冻结值的一半（通常至多为@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}，前提是被除冰的生物原先处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}或更高）。</p><p><strong>失败</strong> 该生物陷入冻结，冻结值等于其移除的冻结值（通常至多为冻结4，前提是被除冰的生物原先处于冻结4或更高）。</p><p><strong>大失败</strong> 如同失败，且该交互动作被打断，无法降低冻结值。</p>"
+    },
+    "Ice Shield": {
+      "name": "冰霜护盾 Ice Shield",
+      "description": "<p><strong>触发</strong> 一个生物以你为攻击目标，且你能看见攻击者。</p><hr /><p>你迅速以冰盾保护自己，也使自身冻结。对抗该攻击检定时，你的AC获得+2环境加值，且该加值持续至当前生物的回合结束。你还获得等于自身等级的临时生命值，同样持续至当前生物的回合结束。你陷入冻结1。</p>",
+      "selfEffectName": "效果：冰霜护盾 Effect: Ice Shield"
+    },
+    "Icy Tendrils": {
+      "name": "寒冰触须 Icy Tendrils",
+      "description": "<p>你让寒冰触须伸向战场各处，阻碍被冻结的敌人，并重新编排冰元素能量的纹路。40尺内所有处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人，其冻结造成的速度减值再加重20尺，持续1轮。与通常情况不同，若加重后的减值使其速度降至0尺，该敌人便会陷入@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}，直到其速度高于0尺，或此威能的效果在1轮后结束，以先发生者为准。你刷新威能。</p>"
+    },
+    "Glacier": {
+      "name": "冰川 Glacier",
+      "description": "<p>你将冰川砸向战场，重创并冻结敌人。冰川落向一个@Template[type:burst|distance:40]{半径40尺}范围内的生物，范围中心位于120尺内。冰川最初出现在中心点上方40尺处，伤害一个高40尺、半径40尺的垂直圆柱体内的生物。</p><p>区域内生物受到@Damage[(1+@actor.level)d4[cold],(1+@actor.level)[bludgeoning]]伤害，具体效果取决于其@Check[reflex|against:eldamon]豁免。</p><hr /><p><strong>大成功</strong> 该生物不受影响。</p><p><strong>成功</strong> 该生物受到一半伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结3}。</p><p><strong>失败</strong> 该生物受到全额伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结4}。</p><p><strong>大失败</strong> 该生物受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结5}。</p><hr /><p><strong>等级（+1）</strong> 寒冷伤害增加1d4，钝击伤害增加1。</p>"
+    },
+    "Intensify Cold": {
+      "name": "强化寒冷 Intensify Cold",
+      "description": "<p>你与周围的寒气和被你冻结的敌人建立联系。30尺内所有因你的冰元素威能而处于冻结状态的敌人，必须进行对抗你威能DC的@Check[fortitude|against:eldamon]豁免。若未能成功，冻结值增加3，成功时增加1，大成功时增加0。区域内尚未冻结且位于你或一个冻结敌人10尺内的敌人，必须在对抗你威能DC的强韧豁免中成功，否则陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.OyojvmEKkLrUxX1W]{冻结1}。你刷新威能。</p>"
+    },
+    "Hypothermia": {
+      "name": "失温 Hypothermia",
+      "description": "<p>你唤来刺骨的严寒，夺走敌人的力量。选择60尺内的一个敌人。该敌人受到@Damage[(1+@actor.level)d6[cold]]伤害，且在冻结期间陷入力竭，具体效果取决于其@Check[fortitude|against:eldamon]豁免。其冻结状态一旦结束，力竭也随之结束，即使之后再次冻结也不会恢复力竭。</p><hr /><p><strong>大成功</strong> 该敌人不受影响。</p><p><strong>成功</strong> 该敌人受到一半伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}，且在冻结期间陷入@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭1}。</p><p><strong>失败</strong> 该敌人受到全额伤害，陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}，且在冻结期间陷入力竭，力竭值等于冻结值的一半（上限为@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭4}，在@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结8}或更高时达到）。该生物的冻结值增减时，力竭值也随之变化。</p><p><strong>大失败</strong> 如同失败，但该敌人受到双倍伤害，并陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结5}。</p>"
+    },
+    "Rime Nexus": {
+      "name": "霜纹枢纽 Rime Nexus",
+      "description": "<p>你重新描绘并刷新冰元素能量的纹路，分形的冰纹与雪花图案在地面蔓延，使你30尺内的地面（@Template[type:emanation|distance:30]）成为困难地形，持续至你下个回合开始或再下个回合开始，由你选择。你刷新威能。</p>"
     }
   },
   "folders": {
@@ -643,7 +773,8 @@
     "Fire": "火焰 Fire",
     "Earth": "土 Earth",
     "Air": "气 Air",
-    "Wood": "木 Wood"
+    "Wood": "木 Wood",
+    "Ice": "冰 Ice"
   },
   "mapping": {
     "selfEffectName": "system.selfEffect.name",

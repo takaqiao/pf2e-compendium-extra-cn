@@ -21,7 +21,7 @@ const legend = (label, element = 'Air') => ({label, key: `EL-${element}_${label.
   source: `Eldamon Legends: ${element}`, art: art(label), tags: {ancestry: ['eldamon'], category: [element.toLowerCase()]}});
 
 function fixture({lang = 'cn', loadingMode = 'full', legendsSheet = true} = {}) {
-  const legends = [legend('Aeromight'), legend('Sundo', 'Wood'), legend('Aeromight Prime'),
+  const legends = [legend('Aeromight'), legend('Sundo', 'Wood'), legend('Aeromight Prime'), legend('Flikt', 'Ice'),
     {...legend('Pegi'), source: 'Eldamon Legends: Sky'}];
   // Another sheet reusing a Legends label, and one taking over a Legends key.
   const others = [{label: 'Pegi', key: 'other-pegi', source: 'Character Gallery', art: art('other'), tags: {}},
@@ -141,12 +141,23 @@ test('the image popout opened from the gallery gets the Chinese title', () => {
   assert.equal(popout(f, {src: 'p/other.webp'}).title, 'Pegi');
 });
 
+test('Ice forms use the same name in on-demand previews and image popouts', () => {
+  const f = fixture({loadingMode: 'ondemand'});
+  f.app.session.selected = 'EL-Ice_flikt';
+  const view = render(f);
+  assert.equal(view.captions.get(f.app.session.selected).textContent, '雪花仔');
+  assert.equal(view.name.textContent, '雪花仔');
+  assert.equal(view.info.getAttribute('data-tooltip'), 'Source<br/><em>爱达梦传奇：冰</em>');
+  assert.equal(popout(f).title, '雪花仔');
+  assert.deepEqual(f.sources, f.snapshot);
+});
+
 test('form names match the eldamon translations and the manifest loads the display', () => {
-  assert.equal(GALLERY_LABELS.size, 60);
-  assert.equal(new Set(GALLERY_LABELS.values()).size, 60);
-  assert.equal(GALLERY_SOURCES.size, 5);
+  assert.equal(GALLERY_LABELS.size, 72);
+  assert.equal(new Set(GALLERY_LABELS.values()).size, 72);
+  assert.equal(GALLERY_SOURCES.size, 6);
   const labels = [...GALLERY_LABELS], {entries} = json('../compendium/battlezoo-eldamon-legends-pf2e.pf2e-eldamon.json');
-  assert.equal(Object.keys(entries).length, 20);
+  assert.equal(Object.keys(entries).length, 24);
   for (const [base, entry] of Object.entries(entries)) {
     const start = labels.findIndex(([label]) => label === base);
     const family = /^<p><strong>([^<]+)<\/strong><\/p>/.exec(entry.description)?.[1].split(/、|与/);

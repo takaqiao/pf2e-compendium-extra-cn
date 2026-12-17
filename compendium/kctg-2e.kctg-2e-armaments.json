@@ -1,0 +1,92 @@
+{
+  "label": "军备 Armaments",
+  "folders": {
+    "Corsair's Arsenal": "私掠者军械库 Corsair's Arsenal"
+  },
+  "entries": {
+    "Backsword": {
+      "name": "厚背单刃剑 Backsword",
+      "description": "<p>这把直剑单面开刃，剑脊厚实，十字护手呈弧形。它比细剑沉，比双刃剑更易打造。海军陆战兵和登船队员用它在拥挤的甲板上贴身搏斗，在这种地方，行动灵活永远最要紧。</p><section class=\"secret\" id=\"secret-U6bluCkLFrnAohED\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Blunderbuss": {
+      "name": "喇叭枪 Blunderbuss",
+      "description": "<p>这种滑膛枪的粗大枪管形似喇叭，开火时能杀伤近处一片宽阔区域内的目标。私掠者常带上一支对付成群的害兽。在颠簸的甲板上也很容易给它装弹，可目标一旦远出几步，它就没什么用了。</p><section class=\"secret\" id=\"secret-6b3FZe5JekjFIrQn\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Boarding Pike": {
+      "name": "登船矛 Boarding Pike",
+      "description": "<p>白蜡木长杆顶端装有狭长的铁刃，平时就摆在甲板两侧的架子上，所有船员都能随手取用。水手用它将企图登船的敌人挡在舷栏外，也可以在近处投掷。登船矛造价低廉，折断了换一根就是。</p><section class=\"secret\" id=\"secret-I58szZ1JYNDsMNs6\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Boarding Poleaxe": {
+      "name": "登船长柄斧 Boarding Poleaxe",
+      "description": "<p>沉重的斧头顶端伸出一根长刺，斧柄长得足以越过敌船的舷栏。水手用它砍断缆绳，或把敌人钩倒在地。这种斧子得双手挥使，通常由船上最强壮的水手携带。</p><section class=\"secret\" id=\"secret-hadAIEiRjyUf8m0M\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Buccaneer Musket": {
+      "name": "海盗滑膛枪 Buccaneer Musket",
+      "description": "<p>这支长管燧发滑膛枪的枪托很沉。得益于那根长枪管，它比大多数滑膛枪都准。私掠船上的神枪手会爬上索具，用它狙杀敌方军官和舵手。一旦双方短兵相接，枪身就显得太长了。</p><section class=\"secret\" id=\"secret-sKUGiM2BD9SpwLEP\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Cargo Hook": {
+      "name": "搬货钩 Cargo Hook",
+      "description": "<p>这种沉重的弯铁钩在握柄上缠了绳子，码头工人用它从货舱里拖出麻袋、货包和木箱。码头上随手就能抄起一把搬货钩，难怪港口酒馆里斗殴时总能见到它。</p><section class=\"secret\" id=\"secret-6iV8wiaUEvv12U8F\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Carronade": {
+      "name": "卡隆炮 Carronade",
+      "description": "<p>这种短管铁炮口径很大，架在木制炮车上，比长管炮轻得多。商船和私掠船都看重它在近距离的强大杀伤力，但它射程太短，搭载它的船只必须先贴近敌船。</p><section class=\"secret\" id=\"secret-ZIFb7v3hsljcaE13\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Cutlass": {
+      "name": "水手弯刀 Cutlass",
+      "description": "<p>这种短刀刀身宽阔，刀刃微弯，配有保护手掌的黄铜护手。私掠者和水手都惯用它作佩刀。它足够短，在甲板下的船舱里也能挥舞自如，割起绳索、船帆和帆布来也很顺手。</p><section class=\"secret\" id=\"secret-O29xjudTRPLgp5jY\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Dragon Pistol": {
+      "name": "龙口铳 Dragon Pistol",
+      "description": "<p>这把短手枪的黄铜枪口向外张开，活像一支小到能单手发射的喇叭枪。它装填细小的霰弹，能杀伤近处锥形区域内的目标。龙口铳的名字就源于开火时枪口喷出的烈焰。</p><section class=\"secret\" id=\"secret-lNxZpDp4hlP936I6\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Dueling Pistol": {
+      "name": "决斗手枪 Dueling Pistol",
+      "description": "<p>这把手枪外形修长，枪管很长，握把配重均衡。它通常成对出售，装在压有精美浮雕纹样的木盒里。船长和军官用它们解决事关荣誉的争端，很少将它们带上战场。</p><section class=\"secret\" id=\"secret-HatGHiGLUV5073S2\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Falconet": {
+      "name": "鹰隼炮 Falconet",
+      "description": "<p>这种轻型青铜炮架在小巧的轮式炮车上，发射的炮弹约有苹果大小。两名水手就能轻松挪动一门鹰隼炮，因此商船、内河船只和贸易站凡是嫌大炮太重的地方都爱用它。它也是最常见的火炮之一。</p><section class=\"secret\" id=\"secret-2qIxEfy5EJS0bTQC\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Gilded Flintlock": {
+      "name": "镀金燧发手枪 Gilded Flintlock",
+      "description": "<p>这把华美的燧发手枪出自枪匠大师之手，专为富有的主顾打造。枪机镀金，黄铜配件上刻着花纹。船长和海盗头目佩戴这种枪，多半是为了彰显身份。拿下一艘船时，能缴获一把就再好不过了。</p><section class=\"secret\" id=\"secret-CmM0JAwacqXapqeM\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Grappling Hook": {
+      "name": "爪钩 Grappling Hook",
+      "description": "<p>铁钩有三四根弯爪和一个系绳用的圆环，可以抛到邻船上或扔上墙头。登船前，私掠者会抛出成打的爪钩，把两艘船拉拢，守方则会设法砍断钩绳。</p><section class=\"secret\" id=\"secret-sJq7GJ265vMCME5T\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Grenado": {
+      "name": "手榴弹 Grenado",
+      "description": "<p>空心铁球里装满了黑火药，开口处用一截短引信封住。使用时点燃引信，再用手掷出。私掠者和海军陆战兵会在登船前把手榴弹扔到敌船甲板上，或从舱口丢下去，驱散守军。</p><section class=\"secret\" id=\"secret-skhitNsIknLkn8K6\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Hand Mortar": {
+      "name": "手持臼炮 Hand Mortar",
+      "description": "<p>这种短火器的炮口宽大，形似杯盏，能将点燃的手榴弹发射到人力投掷所不及的远处。射手可以抵肩发射，也可以将炮身架在舷栏上。它的后坐力大得足以伤到射手。</p><section class=\"secret\" id=\"secret-pPM1HFqc33LtwHNY\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Hook Hand": {
+      "name": "铁钩假手 Hook Hand",
+      "description": "<p>弯曲的铁钩固定在带衬垫的皮套上，用皮带绑在断腕处。水手在战斗中或被索具绞去一只手后，通常会请船上的铁匠做上一副。许多人还能练就一手出色的铁钩格斗本领。</p><section class=\"secret\" id=\"secret-bUv9QAHR4FU9HJDr\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Officer's Saber": {
+      "name": "军官佩刀 Officer's Saber",
+      "description": "<p>这种弯刀专为海军和商船军官定制，配有镀金的杯形护手，握柄上缠着细金属丝。在海军中，佩刀既是武器，也是军衔的象征。军官被俘后，按惯例须交出佩刀。</p><section class=\"secret\" id=\"secret-XcAgjiXf61ibamDg\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Powder Keg": {
+      "name": "火药桶 Powder Keg",
+      "description": "<p>这只小橡木桶里装满了供火炮和滑膛枪使用的黑火药。为了避免搬运时擦出火花，桶身用铜箍箍紧。船上把这种桶存放在水线以下的弹药舱深处，远离一切明火。</p><section class=\"secret\" id=\"secret-5mIkY6EkV93gkHUR\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Sawback Cutlass": {
+      "name": "锯背水手弯刀 Sawback Cutlass",
+      "description": "<p>这把水手弯刀的刀背上排列着一行锯齿，刀柄带有黄铜护指。锯齿既能卡住对手的刀刃，也能锯断绳索和网具。许多私掠者带着它，单是看中了它在战斗中那副吓人的模样。</p><section class=\"secret\" id=\"secret-J1JzfjoudJrZNrlz\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Sea Service Pistol": {
+      "name": "海军制式手枪 Sea Service Pistol",
+      "description": "<p>这种手枪朴实坚固，配有钢制枪管和侧面的腰带钩，专为海军和商行大批量生产。水手把枪挂在腰带上，就能腾出双手攀爬。开过一枪后，沉重的枪柄还可以当棍棒用。</p><section class=\"secret\" id=\"secret-K9h59qwPUKDypOhQ\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    },
+    "Throwing Knives": {
+      "name": "投掷小刀 Throwing Knives",
+      "description": "<p>这种小匕首刀刃厚重、握柄纤细，配重得当，掷出后能笔直飞向目标。长途航行时，水手常拿桅杆当靶子练习投掷。投掷小刀通常成对出售和携带，想悄无声息地出手时尤其好用。</p><section class=\"secret\" id=\"secret-TnXGTEV9YEAUlgQ9\"><p><strong>给 GM 的备注</strong></p><p>这件物品的各项数值特意留给 GM 决定。建议 GM 根据自己的世界、背景设定和剧情调整各项数值，因此具体数值可能相差很大。</p></section>"
+    }
+  }
+}

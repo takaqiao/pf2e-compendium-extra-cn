@@ -81,6 +81,32 @@ test('a world graph with the published ID and a renamed module graph retain thei
   assert.deepEqual((await menu._prepareContext()).variables, []);
 });
 
+test('Trove attack handlers from both releases keep their IDs and trigger names', async () => {
+  const {Menu} = fixture({trove:true});
+  const menu = new Menu();
+  const ids = ['KlN1gwp9NN7DSxmW', 'ziN4nTWUHjCv9tn0'];
+  const triggers = ids.map(id => ({id, locked:true, name:'Handler: Attack Roll'}));
+  triggers.push({id:ids[1], locked:false, name:'Handler: Attack Roll'});
+  menu.blueprint = {triggers};
+  await menu._prepareContext();
+  assert.deepEqual(triggers.map(t=>t.label), ['处理攻击检定 Handler: Attack Roll', '处理攻击检定 Handler: Attack Roll', undefined]);
+  assert.deepEqual(triggers.map(t=>t.id), [...ids, ids[1]]);
+  assert.ok(triggers.every(t=>t.name==='Handler: Attack Roll'));
+});
+
+test('template suggestions keep their trigger values and third-party attribution', () => {
+  const {hooks} = fixture({trove:true});
+  const chips = ['Trigger Animations Trove', 'Other'].map(source => ({dataset:{
+    name:'spell:fireball', tooltipHtml:`<code>spell:fireball</code><br><em>Suggested by ${source}</em>`,
+  }}));
+  const other = structuredClone(chips[1]);
+  const html = {querySelector:()=>null, querySelectorAll:selector=>selector.includes('.ta-chip') ? chips : []};
+  hooks.get('renderDialogV2')({title:'Trigger Animations – New Template'}, html);
+  assert.equal(chips[0].dataset.tooltipHtml,'<code>spell:fireball</code><br><em>推荐来源为 Trigger Animations Trove</em>');
+  assert.equal(chips[0].dataset.name,'spell:fireball');
+  assert.deepEqual(chips[1],other);
+});
+
 test('motion errors retain their native identity and only known messages change', async () => {
   class MotionInputError extends Error {}
   const {Move} = fixture();

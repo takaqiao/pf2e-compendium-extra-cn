@@ -1,6 +1,8 @@
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
 
 const MODULES = [
+  '3ds-atlas',
+  'eskie-macros',
   'sundry',
   'cinematic-cut-ins',
   'bbmm',

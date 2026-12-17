@@ -362,6 +362,31 @@ export const ELDAMON_RULE_DISPLAY_BINDINGS = [
     "translation": "水三叉戟"
   },
   {
+    "sourceId": "Compendium.battlezoo-eldamon-legends-pf2e.pf2e-eldamon.Item.NyfjaAPbU7cOLKED",
+    "itemType": "ancestry",
+    "itemSlug": "flikt",
+    "ruleIndex": 14,
+    "rule": {
+      "category": "unarmed",
+      "damage": {
+        "base": {
+          "damageType": "piercing",
+          "dice": 1,
+          "die": "d4"
+        }
+      },
+      "group": "brawling",
+      "img": "icons/magic/water/projectile-icecicle.webp",
+      "key": "Strike",
+      "label": "Crystal",
+      "traits": [
+        "agile",
+        "finesse"
+      ]
+    },
+    "translation": "水晶"
+  },
+  {
     "sourceId": "Compendium.battlezoo-eldamon-legends-pf2e.pf2e-eldamon.Item.hhbCPox0bsMTGB4L",
     "itemType": "ancestry",
     "itemSlug": "blazey",

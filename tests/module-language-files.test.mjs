@@ -6,6 +6,7 @@ import test from 'node:test';
 const EXTRA_ID = 'pf2e-compendium-extra-cn';
 // Each module's file and the namespace its keys live under.
 const NAMESPACES = {
+  '3ds-atlas': 'ATLAS', 'eskie-macros': 'EMP',
   sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC', 'pf2e-trigger-trove': 'TRIGGERTROVE',
   'visual-novel-maker': 'FI',
 };
@@ -110,6 +111,7 @@ test('the Sundry file holds exactly the English keys that Sundry\'s own cn.json 
 // zzz_mod_chn loads after Extra, so a key it also translates would hide ours. The roots name
 // installed copies of each module and of zzz_mod_chn.
 for (const [id, title, rootVariable] of [
+  ['3ds-atlas', '3DS:ATLAS', 'ATLAS_MODULE_ROOT'],
   ['cinematic-cut-ins', 'Cinematic Cut-Ins', 'CUT_INS_MODULE_ROOT'],
   ['visual-novel-maker', 'Visual Novel Maker', 'VNM_MODULE_ROOT'],
 ]) {
@@ -124,3 +126,15 @@ for (const [id, title, rootVariable] of [
     }
   });
 }
+
+test('Eskie labels fill gaps in the published EMP and AA dictionaries', {
+  skip: !(process.env.ESKIE_MODULE_ROOT && process.env.AA_MODULE_ROOT && process.env.ZZZ_MOD_CHN_ROOT)
+    && 'set ESKIE_MODULE_ROOT, AA_MODULE_ROOT and ZZZ_MOD_CHN_ROOT to installed modules',
+}, async () => {
+  const emp = new Set(await keys(resolve(process.env.ESKIE_MODULE_ROOT, 'lang/en.json')));
+  const aa = new Set(await keys(resolve(process.env.AA_MODULE_ROOT, 'lang/en.json')));
+  const zzz = new Set(await keys(resolve(process.env.ZZZ_MOD_CHN_ROOT, 'cn.json')));
+  const {EMP: {database, ...labels}} = await readJson(new URL(languagePath('eskie-macros')));
+  for (const [key] of leaves({EMP: labels})) assert.ok(emp.has(key) && !zzz.has(key), key);
+  for (const [key] of leaves({autoanimations: database})) assert.ok(!aa.has(key) && !zzz.has(key), key);
+});

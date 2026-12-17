@@ -1,0 +1,119 @@
+{
+  "label": "EMP 独立宏（未经测试） EMP Standalone Macros (Untested)",
+  "entries": {
+    "Bait And Switch": {
+      "name": "移形换位 Bait And Switch"
+    },
+    "Banishing Arrow": {
+      "name": "放逐箭 Banishing Arrow"
+    },
+    "Beguiling Arrow": {
+      "name": "魅惑箭 Beguiling Arrow"
+    },
+    "Black Powder Boost": {
+      "name": "黑火药助推 Black Powder Boost"
+    },
+    "Burning Hands": {
+      "name": "燃烧之手 Burning Hands"
+    },
+    "Bursting Arrow": {
+      "name": "爆裂箭 Bursting Arrow"
+    },
+    "Cloudkill": {
+      "name": "死云术 Cloudkill"
+    },
+    "Contagion": {
+      "name": "疫病术 Contagion"
+    },
+    "Elegant Maneuvers": {
+      "name": "优雅身法 Elegant Maneuvers"
+    },
+    "Enfeebling Arrow": {
+      "name": "衰弱箭 Enfeebling Arrow"
+    },
+    "Entangled": {
+      "name": "受缠绕 Entangled"
+    },
+    "Feinting Attack": {
+      "name": "佯攻 Feinting Attack"
+    },
+    "Final Shot": {
+      "name": "终局射击 Final Shot"
+    },
+    "Fireball": {
+      "name": "火球术 Fireball"
+    },
+    "Grasping Arrow": {
+      "name": "缠绕箭 Grasping Arrow"
+    },
+    "Guidance": {
+      "name": "神导术 Guidance"
+    },
+    "Interstellar Void": {
+      "name": "星际虚空 Interstellar Void"
+    },
+    "Light": {
+      "name": "光亮术 Light"
+    },
+    "Lunging Attack": {
+      "name": "突刺攻击 Lunging Attack"
+    },
+    "Moonlight Bridge": {
+      "name": "月光之桥 Moonlight Bridge"
+    },
+    "Panache": {
+      "name": "派头 Panache"
+    },
+    "Parry": {
+      "name": "格挡 Parry"
+    },
+    "Piercing Arrow": {
+      "name": "穿透箭 Piercing Arrow"
+    },
+    "Pushing Attack": {
+      "name": "推离攻击 Pushing Attack"
+    },
+    "Ray Of Sickness": {
+      "name": "致病射线 Ray Of Sickness"
+    },
+    "Ricochet Shot": {
+      "name": "跳弹射击 Ricochet Shot"
+    },
+    "Sacred Flame": {
+      "name": "圣火术 Sacred Flame"
+    },
+    "Scorching Ray": {
+      "name": "灼热射线 Scorching Ray"
+    },
+    "Shadow Arrow": {
+      "name": "暗影箭 Shadow Arrow"
+    },
+    "Shattering Shot": {
+      "name": "弹片射击 Shattering Shot"
+    },
+    "Silvery Barbs": {
+      "name": "银光锐语 Silvery Barbs"
+    },
+    "Spray Of Stars": {
+      "name": "小星喷射 Spray Of Stars"
+    },
+    "Sweeping Attack": {
+      "name": "横扫攻击 Sweeping Attack"
+    },
+    "Tashas Hideous Laughter": {
+      "name": "塔莎狂笑术 Tashas Hideous Laughter"
+    },
+    "Toll The Dead": {
+      "name": "亡者丧钟 Toll The Dead"
+    },
+    "Trip Attack": {
+      "name": "绊摔攻击 Trip Attack"
+    },
+    "Wall Of Fire": {
+      "name": "火墙术 Wall Of Fire"
+    },
+    "Web": {
+      "name": "蛛网术 Web"
+    }
+  }
+}

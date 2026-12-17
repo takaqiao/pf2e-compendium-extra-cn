@@ -35,10 +35,13 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  const mastered=item=>dynamicCandidate(item,data.dynamic,masteryUuid(item));
  function presentationFor(item){
   if(!allowed(MAGIC))return null;
-  const row=mastered(item),p=row?.presentation;if(!p)return null;
   const id=item.variantId??item.appliedOverlays?.get?.('override')??null;
+  const ordinary=id && item.type==='spell' && item.flags?.[MAGIC]?.mastered!==true;
+  const row=ordinary?data.dynamic.find(r=>r.uuid===masteryUuid(item)):mastered(item);
+  const p=row?.presentation;if(!p)return null;
   if(id&&!Object.hasOwn(p.overlays,id))return null;
-  return {row,id,fields:{...p.base,...(id?p.overlays[id].fields:{})}};
+  const variant=id?p.overlays[id]:null;
+  return {row,id,fields:{...p.base,...variant?.fields,...(ordinary?variant.standardFields:{})}};
  }
  function metadataIn(root,item,{inputs=false,blocks=false,variants=false}={}){
   const context=presentationFor(item);if(!root||!context)return;
@@ -51,7 +54,7 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
     if(span.querySelector(':scope > strong')?.textContent.trim()!==game.i18n.localize(labels[field]))continue;
     // PF2e's description prepend emits source text and an optional line separator.
     // Exact complete text nodes only; the underlying document and inputs stay raw.
-    replaceText(span,p.source,p.after);replaceText(span,`${p.source};`,`${p.after};`);
+    for(const separator of ['', ';', '；'])replaceText(span,p.source+separator,p.after+separator);
    }
   }
   if(variants)for(const[oid,p]of Object.entries(row.presentation.overlays)){
@@ -101,10 +104,11 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
   if(!item)return null;
   if(allowed(MAGIC)){
    if(item.name===unit(4).source&&masteryUuid(item)===`Compendium.${MAGIC}.items.Item.4ryvly84IUf6HZaO`)return unit(4).after;
+   const context=presentationFor(item);
+   const variant=context?.id?context.row.presentation.overlays[context.id]?.name:null;
+   if(variant&&item.name===variant.source)return variant.after;
    const row=mastered(item);
    if(row){
-    const context=presentationFor(item),variant=context?.id?row.presentation.overlays[context.id]?.name:null;
-    if(variant&&item.name===variant.source)return variant.after;
     const en=`${row.englishName} (Mastered)`,bilingual=`${row.chineseName} ${en}`;
     if([en,bilingual].includes(item.name))return `${row.chineseName}${unit(3).after} ${en}`;
    }
@@ -120,7 +124,10 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
   if(root.matches('[contenteditable="true"],.ProseMirror')||root.closest('.prosemirror'))return false;
   const before=item.system.description.value,opts={secrets:item.isOwner,rollData:item.getRollData?.()??{},relativeTo:item};
   const enrich=game.pf2e?.TextEditor?.enrichHTML;if(typeof enrich!=='function')return false;
-  const [en,cn]=await Promise.all([enrich.call(game.pf2e.TextEditor,before,opts),enrich.call(game.pf2e.TextEditor,row.after,opts)]);
+  const id=item.variantId??item.appliedOverlays?.get?.('override');
+  const variant=id && row.presentation?.overlays?.[id]?.description;
+  const after=variant && [variant.sha256,variant.nativeSha256].includes(sha256(before))?variant.after:row.after;
+  const [en,cn]=await Promise.all([enrich.call(game.pf2e.TextEditor,before,opts),enrich.call(game.pf2e.TextEditor,after,opts)]);
   if(!allowed(MAGIC)||mastered(item)!==row)return false;
   if(patchFragment(root,en,cn)){diagnostics.dynamicApplied++;return true;}return false;
  }
@@ -194,6 +201,14 @@ export function createPresentationAdapter({game,data,fetchSource=path=>fetch(pat
  async function dialog(app,html){
   const root=rootOf(html);if(!root)return;
   const title=app.title??app.options?.window?.title??app.data?.title;
+  if(allowed(MAGIC)&&root.matches('.essence-action-picker')&&root.querySelector('.form-footer button[data-action="manual"]')){
+   for(const button of root.querySelectorAll('.form-footer button[data-action]')){
+    const id=/^([A-Za-z0-9]{16})-[123]$/.exec(button.dataset.action)?.[1];
+    if(!id)continue;
+    const name=data.dynamic.find(row=>row.presentation?.overlays?.[id]?.name)?.presentation.overlays[id].name;
+    if(name)diagnostics.uiApplied+=replaceText(button,name.source,name.after);
+   }
+  }
   if(allowed(MAGIC)&&title===unit(5).source&&await rich(root,6))plain(root.querySelector('.window-title'),5);
   for(const [heading,body]of [[22,31],[24,32],[26,33],[28,34]])if(allowed(SUMMONERS)&&title===unit(heading).source){
    if(await rich(root,body))plain(root.querySelector('.window-title'),heading);

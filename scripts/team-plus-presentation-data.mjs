@@ -102,6 +102,13 @@ export default {
             "dist/index-DQX9vgdJ.js": "7e7158edae732676658243c3e9e73671662cec0871052a7be5aa045f2190fcb1",
             "dist/legacy-CYJwcTsK.js": "a9724702c1a0de15205b898f6193e9a271779893d3d2dceb227b46f3027add09"
           }
+        },
+        "1.5.2": {
+          "files": {
+            "dist/pf2e-team-plus-magic.js": "d06b9e8965c9fffcf9da90e8870a958475d70f0a8acb69f04581beda9616d960",
+            "dist/index-YJ3Fd3p7.js": "1c4b050924d5baea334d2d5990896c7af21b198806fe10052e80ccb39d249bed",
+            "dist/legacy-ZSccTLEu.js": "32d3eda3ac1ca4e91a73a0c08fcd92490b237b0b2362200a86c649cff3b55ec8"
+          }
         }
       }
     },
@@ -167,7 +174,12 @@ export default {
             "fields": {}
           },
           "UzUtZ3byuQLED6b1": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "ca6b4657d8cdcf30c1172cc34df822112fe0dfcfd3882cd7d88b4fcc233d1a49",
+              "nativeSha256": "4ae0df01b6529b55fe2dd49ca390bbc57d645dbec9a76136fed6f386f959c8ba",
+              "after": "<p>一团火焰从你口中喷出。你对区域内的生物造成火焰伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">2</span> 你在 @Template[distance:15|type:cone] 内造成 2d6 火焰伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1d6，二动作和三动作版本的伤害增加 2d6。</p>"
+            }
           },
           "62FFlMvw646XP8J7": {
             "fields": {}
@@ -205,6 +217,11 @@ export default {
                 "source": "20 feet",
                 "after": "20 尺"
               }
+            },
+            "description": {
+              "sha256": "c29db729076940ef8a6782b209a9069f2c663ff773e3bf00accced9b657d51c2",
+              "nativeSha256": "1bd62a02f7d3c15d88b537b41a2ead88a32bae13ee5095b8452d41596c1c709b",
+              "after": "<p>你掷出一大团酸液，酸液随即爆开。</p><p><span class=\"action-glyph\">1</span> 以 20 尺内一名具有硬度的生物为目标，用酸液覆盖它，暂时削弱其防御。该生物必须进行强韧豁免。除大成功外，在你下一回合结束前，该生物下次应用硬度时，其硬度降低：豁免成功时降低 1，失败时降低 3，大失败时降低 6。</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的硬度降低值在豁免成功时增加 1，失败时增加 3，大失败时增加 6。二动作和三动作版本的初始伤害增加 1d8，持续伤害增加 1。三动作版本的溅射伤害增加 2。</p>"
             }
           },
           "UGKbe95mlWjWfLPJ": {
@@ -212,6 +229,17 @@ export default {
               "range": {
                 "source": "30 feet",
                 "after": "30 尺"
+              }
+            },
+            "description": {
+              "sha256": "cc271189ff1e6c4c8b2052ff2dbf6060c8c548760346ee3c61c2f893c2516bcb",
+              "nativeSha256": "f4e524496b51519f945d7d161f54fffe3565d6918d1fc5cd482328149eb98e59",
+              "after": "<p>你掷出一大团酸液，酸液随即爆开。</p><p><span class=\"action-glyph\">2</span> 酸液团在 30 尺内形成 5 尺爆发。区域内的生物受到 1d8 酸蚀伤害，受基础反射豁免影响；大失败的生物还受到 @Damage[(floor((@item.rank + 1)/ 2))[persistent,acid]] 伤害。</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的硬度降低值在豁免成功时增加 1，失败时增加 3，大失败时增加 6。二动作和三动作版本的初始伤害增加 1d8，持续伤害增加 1。三动作版本的溅射伤害增加 2。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
               }
             }
           },
@@ -225,6 +253,11 @@ export default {
             "name": {
               "source": "Dynamic Caustic Blast (Splash)",
               "after": "动态酸液喷溅（溅射） Dynamic Caustic Blast (Splash)"
+            },
+            "description": {
+              "sha256": "a5e47ed62323861e7b287f27f9a22a028f1869aec7b486708273333359fac45e",
+              "nativeSha256": "8aa4ff43a6a836d26d3fddebb953fc0418f398df3662daf5666355ef94a335bf",
+              "after": "<p>你掷出一大团酸液，酸液随即爆开。</p><p><span class=\"action-glyph\">2</span> 酸液团在 30 尺内形成 5 尺爆发。区域内的生物受到 1d8 酸蚀伤害，受基础反射豁免影响；大失败的生物还受到 @Damage[(floor((@item.rank + 1)/ 2))[persistent,acid]] 伤害。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺，且所有位于爆发区域 10 尺内、但不在爆发区域中的生物受到 2 点溅射伤害。</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的硬度降低值在豁免成功时增加 1，失败时增加 3，大失败时增加 6。二动作和三动作版本的初始伤害增加 1d8，持续伤害增加 1。三动作版本的溅射伤害增加 2。</p>"
             }
           },
           "2zKE73D6VQ9ufbsp": {
@@ -237,6 +270,11 @@ export default {
             "name": {
               "source": "Dynamic Caustic Blast (Blast)",
               "after": "动态酸液喷溅（爆破） Dynamic Caustic Blast (Blast)"
+            },
+            "description": {
+              "sha256": "a5e47ed62323861e7b287f27f9a22a028f1869aec7b486708273333359fac45e",
+              "nativeSha256": "8aa4ff43a6a836d26d3fddebb953fc0418f398df3662daf5666355ef94a335bf",
+              "after": "<p>你掷出一大团酸液，酸液随即爆开。</p><p><span class=\"action-glyph\">2</span> 酸液团在 30 尺内形成 5 尺爆发。区域内的生物受到 1d8 酸蚀伤害，受基础反射豁免影响；大失败的生物还受到 @Damage[(floor((@item.rank + 1)/ 2))[persistent,acid]] 伤害。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺，且所有位于爆发区域 10 尺内、但不在爆发区域中的生物受到 2 点溅射伤害。</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的硬度降低值在豁免成功时增加 1，失败时增加 3，大失败时增加 6。二动作和三动作版本的初始伤害增加 1d8，持续伤害增加 1。三动作版本的溅射伤害增加 2。</p>"
             }
           }
         }
@@ -272,6 +310,11 @@ export default {
                 "source": "30 feet",
                 "after": "30 尺"
               }
+            },
+            "description": {
+              "sha256": "4c3e693476340c776aff02f411e511659da9fe0a64fea57833d88865e1770fe7",
+              "nativeSha256": "b9241806eb181548e9e9d84eacbf3d6183130e02e05c20b7d8e019ec77517638",
+              "after": "<p>你侵入目标的心智，以心灵冲击使其晕眩。</p><p><span class=\"action-glyph\">1</span> 法术射程为 30 尺。豁免失败时，目标对你在当前回合结束前对其进行的下一次攻击处于 @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{措手不及} 状态。随后，该生物对单动作版本的动态晕眩术暂时免疫 1 分钟。</p><hr /><p><strong>升阶（+2）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
             }
           },
           "YKK0sSCXydMuxLAG": {
@@ -280,6 +323,11 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "8ef7e6c94ef3a13229a57a376abc7cc180153f3d0df37a673da97ff6e3550763",
+              "nativeSha256": "46c7853025ae0370a51e1735ead91f885abbff29a0906e050a08d61aed4ca83e",
+              "after": "<p>你侵入目标的心智，以心灵冲击使其晕眩。</p><p><span class=\"action-glyph\">2</span> 法术射程为 60 尺。冲击造成 1d6 心灵伤害，受基础意志豁免影响。如果目标豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.dfCMdR4wnpbYNTix]{震慑1}。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺。此外，如果目标豁免失败，它还会措手不及，直至你下一回合结束。</p><hr /><p><strong>升阶（+2）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
             }
           },
           "JjU8nto2FgCE7Ej0": {
@@ -287,6 +335,17 @@ export default {
               "range": {
                 "source": "60 feet",
                 "after": "60 尺"
+              }
+            },
+            "description": {
+              "sha256": "e86aab7f5c390ab50ccb437f3aa147e4f2b299c2e6f8b3b1216fc615763a42e0",
+              "nativeSha256": "a723394cea7d5f9b78b91e71ce1717155a734ecf10d0bbbb4f5bebcfe0bef587",
+              "after": "<p>你侵入目标的心智，以心灵冲击使其晕眩。</p><p><span class=\"action-glyph\">2</span> 法术射程为 60 尺。冲击造成 1d6 心灵伤害，受基础意志豁免影响。如果目标豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.dfCMdR4wnpbYNTix]{震慑1}。</p><hr /><p><strong>升阶（+2）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
               }
             }
           }
@@ -323,6 +382,17 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "1c6dc861d373a07c8d5acde24e8df72ec6bf1af37ca3c7c5b4f0a6c9260fb37c",
+              "nativeSha256": "7fff179065516814e69d7ec8009e11c05c83212a3eac1a1c8aae7faf00ccc579",
+              "after": "<p>你释放一道神圣能量光束。对 60 尺内一名目标的 AC 进行一次远程法术攻击。</p><p><span class=\"action-glyph\">1</span> 命中时，该生物被一层受祝能量包裹（若你接受圣洁祝佑，则为圣洁；若你接受邪秽祝佑，则为邪秽）。该生物在 1 分钟内下次受到尚不具有圣洁或邪秽特征的精魂伤害时，该伤害获得与你的圣枪术对应的特征。@UUID[Compendium.pf2e-team-plus-magic.misc.DnVO9aTKJOZFnNrg]{效果：圣枪术标记}</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
+              }
             }
           },
           "Ks7okGI7ARQMjqlc": {
@@ -331,6 +401,11 @@ export default {
                 "source": "90 feet",
                 "after": "90 尺"
               }
+            },
+            "description": {
+              "sha256": "270f68ed10e99abf8a7c51eba5bea6860f937aafdcc55cd48bb36124e7d9ce2e",
+              "nativeSha256": "9ddf9fc183a4a205a250511e608cf4770670ee99db844cdaa3867bcce4715dbb",
+              "after": "<p>你释放一道神圣能量光束。对 60 尺内一名目标的 AC 进行一次远程法术攻击。</p><p><span class=\"action-glyph\">2</span> 命中时，目标受到 2d4 精魂伤害（重击时伤害翻倍）。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 90 尺。此外，如果你重击，目标会 @UUID[Compendium.pf2e.conditionitems.TkIyaNPgTZFBCCuh]{目眩}，直至你下一回合结束。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4。</p>"
             }
           },
           "YUUVjo3YEbivzSO1": {
@@ -338,6 +413,17 @@ export default {
               "range": {
                 "source": "60 feet",
                 "after": "60 尺"
+              }
+            },
+            "description": {
+              "sha256": "d185381096ce7ec90bae45ed24381ce6fb8562ca01072978ed34623e8cb95566",
+              "nativeSha256": "0e89dce6cf50b4429cab3ad5ec9ac6c3b68ec29e7f4d63e01757dcc48bf422e9",
+              "after": "<p>你释放一道神圣能量光束。对 60 尺内一名目标的 AC 进行一次远程法术攻击。</p><p><span class=\"action-glyph\">2</span> 命中时，目标受到 2d4 精魂伤害（重击时伤害翻倍）。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
               }
             }
           }
@@ -390,6 +476,17 @@ export default {
                 "source": "1 or 2 creatures",
                 "after": "1 或 2 个生物"
               }
+            },
+            "description": {
+              "sha256": "671b50210e1be79ceeeb1846e992f579c4bec978f3afdc7e8c10d50f90fbe448",
+              "nativeSha256": "9b92a96b185b6151ad2aeba2704af3bbdf24eeab1ae8ced751fafa7bcadd4a6e",
+              "after": "<p>你唤出电流，让目标带电，或以跳跃的闪电电击它们。</p><p><span class=\"action-glyph\">2</span> 选择 30 尺内的一名或两名目标。每个目标受到 2d4 电击伤害，受基础反射豁免影响。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1。二动作和三动作版本的伤害增加 1d4。</p><p></p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "15 feet",
+                "after": "15 尺"
+              }
             }
           },
           "VMFx90yTTjOJ51Kt": {
@@ -402,6 +499,11 @@ export default {
                 "source": "1 or 2 creatures",
                 "after": "1 或 2 个生物"
               }
+            },
+            "description": {
+              "sha256": "2e8a100b215350d7d114c8a6d5e14252a7934f474727231752bd66a51e645316",
+              "nativeSha256": "813efb05fd633a692386a6b710043a54e8256f768e2e3c56a76eade394e17854",
+              "after": "<p>你唤出电流，让目标带电，或以跳跃的闪电电击它们。</p><p><span class=\"action-glyph\">2</span> 选择 30 尺内的一名或两名目标。每个目标受到 2d4 电击伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">3</span> 法术射程为 30 尺。你可以让闪电从第一个目标跳向第二个目标，使第二个目标能够位于第一个目标 30 尺内的任何位置，即使超出法术射程也可以。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1。二动作和三动作版本的伤害增加 1d4。</p><p></p>"
             }
           }
         }
@@ -445,6 +547,17 @@ export default {
                 "source": "500 feet",
                 "after": "500 尺"
               }
+            },
+            "description": {
+              "sha256": "0f3bf469c97961a3ea90e62c0a7a350d43198e5b5d6b44face9c26d45398ba42",
+              "nativeSha256": "a11f091bc569a5e8d85b89f924dee3349b91cccf6e704acc14459234326e4eb2",
+              "after": "<p>咆哮的烈焰在你指定的位置炸开，造成火焰伤害；伤害量、射程与区域取决于你花费的动作数。</p><p><span class=\"action-glyph\">2</span> 法术射程为 500 尺，在 20 尺爆发内造成 6d6 伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的火焰伤害增加 1d4，二动作和三动作版本的火焰伤害增加 2d6。对三动作版本豁免失败的生物额外受到 1 点持续火焰伤害。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "120 feet",
+                "after": "120 尺"
+              }
             }
           },
           "XTVCqltSpyQUwPNi": {
@@ -453,6 +566,11 @@ export default {
                 "source": "500 feet",
                 "after": "500 尺"
               }
+            },
+            "description": {
+              "sha256": "d6d5fe1dd5fb4ab117ddc2b461b2987da9aed194f9f3c0479b0bc1c87dc5c23e",
+              "nativeSha256": "69d3fd6cf5e38314eab01c153251ef7a9847224faffd10abea8dacf3cf0ca5ca",
+              "after": "<p>咆哮的烈焰在你指定的位置炸开，造成火焰伤害；伤害量、射程与区域取决于你花费的动作数。</p><p><span class=\"action-glyph\">3</span> 法术射程为 500 尺，在 30 尺爆发内造成 6d6 火焰伤害。豁免失败的生物还受到 @Damage[@item.rank[persistent,fire]] 伤害。如果火球区域内只有一名生物，其受到的持续伤害翻倍。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的火焰伤害增加 1d4，二动作和三动作版本的火焰伤害增加 2d6。对三动作版本豁免失败的生物额外受到 1 点持续火焰伤害。</p>"
             }
           }
         }
@@ -512,6 +630,17 @@ export default {
                 "source": "5 minutes",
                 "after": "5 分钟"
               }
+            },
+            "description": {
+              "sha256": "dd996f4847a78fbb70b2e2192368d26d2b2e9b471d3fc425a95b9485de9e67df",
+              "nativeSha256": "1f5cc3c339b56b1c30c747747dc12ac2392fe0b1d1510b29e6eace61447bf488",
+              "after": "<p>你的目标飞上天空，获得等同于其速度或 20 尺的飞行速度，取较高者。</p><p><span class=\"action-glyph\">2</span> 法术射程为接触，持续时间为 5 分钟。</p><p>@UUID[Compendium.pf2e.spell-effects.MuRBCiZn5IKeaoxi]{法术效果：飞行术}</p><hr /><p><strong>升阶（7环）</strong> 单动作和三动作版本还使所有目标的飞行速度获得 +20 尺状态加值，直至你下一回合结束。二动作版本的持续时间增加至 30 分钟。</p>"
+            },
+            "standardFields": {
+              "duration": {
+                "source": "1 minute",
+                "after": "1 分钟"
+              }
             }
           },
           "Cj0qcMPIFfZ97Sgn": {
@@ -563,6 +692,11 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "8909869ba7e22d0af8e630594ebfad64a5e8a962420a9bd6e890cf22903dae9d",
+              "nativeSha256": "737f3f83f50a1febc123d7b5f09a3142a313a36c874e6514b891e6fb5b0adfce",
+              "after": "<p>刺骨寒气在目标周围凝成球体，冻结其身体。</p><p><span class=\"action-glyph\">2</span> 法术射程为 60 尺。目标受到 2d4 寒冷伤害，受基础强韧豁免影响。大失败时，目标还获得钝击弱点 1，直至你下一回合开始。@UUID[Compendium.pf2e.spell-effects.DdqWMj7cuf4S1bgr]{法术效果：冻伤术}</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但射程为 60 尺。此外，豁免失败时，目标会笨拙1，直至你下一回合结束。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4，大失败时的弱点增加 1。</p>"
             }
           },
           "JPeQIQyhdz7mDyvx": {
@@ -570,6 +704,17 @@ export default {
               "range": {
                 "source": "60 feet",
                 "after": "60 尺"
+              }
+            },
+            "description": {
+              "sha256": "32ea556f76983e98681b41d0b15ef49aeb587cfe415d6b0a3f341381faa8d142",
+              "nativeSha256": "40647789c6f4aa8f85dccb69fdb3a7599063fa2a6029779ccce5e95779fd0768",
+              "after": "<p>刺骨寒气在目标周围凝成球体，冻结其身体。</p><p><span class=\"action-glyph\">2</span> 法术射程为 60 尺。目标受到 2d4 寒冷伤害，受基础强韧豁免影响。大失败时，目标还获得钝击弱点 1，直至你下一回合开始。@UUID[Compendium.pf2e.spell-effects.DdqWMj7cuf4S1bgr]{法术效果：冻伤术}</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4，大失败时的弱点增加 1。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
               }
             }
           },
@@ -579,6 +724,11 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "dcefcaca43779dfb2d76e418acf51ab012a10d436dd16c332e50d64b75898fe4",
+              "nativeSha256": "ba88c61e9cc36639943a9e6bf54c5c143e80d70fc16ac92825ab457ec2415b90",
+              "after": "<p>刺骨寒气在目标周围凝成球体，冻结其身体。</p><p><span class=\"action-glyph\">1</span> 60 尺内的一名目标豁免失败时，其所有速度承受 -5 尺状态减值，直至你下一回合开始；大失败时则承受 -10 尺状态减值。随后，它对单动作版本的动态冻伤术暂时免疫 1 分钟。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4，大失败时的弱点增加 1。</p>"
             }
           }
         }
@@ -634,6 +784,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "f977e198e6d5a79d49a1267e9c18f8dc355d58bf0db01cf570ff152627862e88",
+              "nativeSha256": "d72018f44902d603e27d36f21a5b7fe97deda9616c533bab7d2f60359f9f2028",
+              "after": "<p>你暂时将肢体化为带爪的附肢。</p><p><span class=\"action-glyph\">2</span> 你的化形强大却转瞬即逝。对你近战触及内一名目标的 AC 进行一次近战法术攻击掷骰。命中时，你自选造成 2d6 挥砍伤害或 2d6 穿刺伤害，并附加 2 点持续流血伤害。大成功时，伤害和流血伤害均翻倍。</p><hr /><p><strong>升阶（+1）</strong> 法术攻击的伤害增加 1d6，二动作和三动作版本的持续流血伤害增加 1。</p>"
             }
           },
           "C31jMS4DbMusysgu": {
@@ -646,6 +801,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "5875f926867a54fd0af476f6bf5daabd4ede1749ef85a67d50a74394b1b65e60",
+              "nativeSha256": "2ec2457910e12596b524af35842737d9ae4f5020c9a23f20711d6a0faa84bf45",
+              "after": "<p>你暂时将肢体化为带爪的附肢。</p><p><span class=\"action-glyph\">1</span> 你获得爪击打击，持续 1 分钟。爪造成 1d6 挥砍伤害，具有灵巧和娴熟特征，属于短刃武器组。你获得该爪的重击专精效果。随后，你暂时免疫通过此法术获得爪击打击，持续 10 分钟。@UUID[Compendium.pf2e-team-plus-magic.misc.aOmuJ22sbAVA8w1T]{法术效果：动态凿爪术}</p><p><span class=\"action-glyph\">3</span> 你获得单动作版本所述的爪击打击。直至你下一回合结束，该爪击打击的触及增加 10 尺。对你触及内一名目标的 AC 进行一次近战法术攻击掷骰。对此次攻击，你的触及改为增加 20 尺，而非 10 尺。命中时，你自选造成 2d6 挥砍伤害或 2d6 穿刺伤害，并附加 2 点持续流血伤害。大成功时，伤害和流血伤害均翻倍。@UUID[Compendium.pf2e-team-plus-magic.misc.aOmuJ22sbAVA8w1T]{法术效果：动态凿爪术}</p><hr /><p><strong>升阶（+1）</strong> 法术攻击的伤害增加 1d6，二动作和三动作版本的持续流血伤害增加 1。</p>"
             }
           }
         }
@@ -685,6 +845,17 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "a4f8fe5c3b24a5ba85b249b35f7192c8364705e9f2a1092be3d5132d276c59b0",
+              "nativeSha256": "a4f8fe5c3b24a5ba85b249b35f7192c8364705e9f2a1092be3d5132d276c59b0",
+              "after": "<p>你向超自然存在寻求指引。</p><p><span class=\"action-glyph\">1</span> 你给予 30 尺内一名目标 +1 状态加值，应用于目标在持续时间结束前进行的一次攻击掷骰、察觉检定、豁免或技能检定。目标在掷骰前选择将加值用于哪次掷骰。如果目标使用该加值，法术结束。无论是否使用加值，目标随后都暂时免疫 1 小时。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{法术效果：神导术}</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{效果：神导术免疫}</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           },
           "fyQl4D7CNyvC3mKR": {
@@ -693,6 +864,11 @@ export default {
                 "source": "up to 6 creatures",
                 "after": "至多 6 个生物"
               }
+            },
+            "description": {
+              "sha256": "5aec485e82ac86f0dce0f9dc65db0e81e8ce3d357467dd468448ce9a7d4d60f2",
+              "nativeSha256": "5aec485e82ac86f0dce0f9dc65db0e81e8ce3d357467dd468448ce9a7d4d60f2",
+              "after": "<p>你向超自然存在寻求指引。</p><p><span class=\"action-glyph\">1</span> 你给予 30 尺内一名目标 +1 状态加值，应用于目标在持续时间结束前进行的一次攻击掷骰、察觉检定、豁免或技能检定。目标在掷骰前选择将加值用于哪次掷骰。如果目标使用该加值，法术结束。无论是否使用加值，目标随后都暂时免疫 1 小时。</p><p><span class=\"action-glyph\">2</span> 同单动作版本，但法术影响 30 尺内至多 6 名生物。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{法术效果：神导术}</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{效果：神导术免疫}</p>"
             }
           },
           "rHhzzOT1ObyKBLgn": {
@@ -701,6 +877,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "386aa354b145c40aa90b98f8d733fa83e86d7b5f2dc07822dbebd4077a58bcb0",
+              "nativeSha256": "386aa354b145c40aa90b98f8d733fa83e86d7b5f2dc07822dbebd4077a58bcb0",
+              "after": "<p>你向超自然存在寻求指引。</p><p><span class=\"action-glyph\">1</span> 你给予 30 尺内一名目标 +1 状态加值，应用于目标在持续时间结束前进行的一次攻击掷骰、察觉检定、豁免或技能检定。目标在掷骰前选择将加值用于哪次掷骰。如果目标使用该加值，法术结束。无论是否使用加值，目标随后都暂时免疫 1 小时。</p><p><span class=\"action-glyph\">3</span> 同单动作版本，但法术射程为 30 尺，且目标在持续时间结束前进行上述类型的所有检定时均获得该状态加值。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{法术效果：神导术}</p><p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{效果：神导术免疫}</p>"
             }
           }
         }
@@ -740,6 +921,11 @@ export default {
                 "source": "1 minute",
                 "after": "1 分钟"
               }
+            },
+            "description": {
+              "sha256": "aa4e77380f4d9a38fa02144e8fdd076c0962aec4d4dfc00f4601a287814e6808",
+              "nativeSha256": "8d58f20cdf786d2e8188468a4bafce52d8c90ff286b06fe053bb0dac1d3078db",
+              "after": "<p>魔法使目标行动更加迅速。它获得 @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl]{迅捷} 状态，每轮的额外动作仅能用于打击和行走。</p><p><span class=\"action-glyph\">3</span> 法术射程为 60 尺，持续 1 分钟。</p><hr /><p><strong>升阶（7环）</strong> 你可以以至多 6 名生物为目标。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.ElkXovNrHB0Doi6O]{法术效果：加速术}</p>"
             }
           },
           "egcFwhetOi8HOrXh": {
@@ -751,6 +937,17 @@ export default {
               "duration": {
                 "source": "1 minute",
                 "after": "1 分钟"
+              }
+            },
+            "description": {
+              "sha256": "475dfe108584d4f71d09fa64f16ca451e77ea4a84f69f4ff46c602f895155e6d",
+              "nativeSha256": "1826fd3d12b0bbc5b4d81a39ad380ed5e6dd4ecf312d49ff6b943c261c96a4d7",
+              "after": "<p>魔法使目标行动更加迅速。它获得 @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl]{迅捷} 状态，每轮的额外动作仅能用于打击和行走。</p><p><span class=\"action-glyph\">2</span> 法术射程为 30 尺，持续 1 分钟。</p><hr /><p><strong>升阶（7环）</strong> 你可以以至多 6 名生物为目标。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.ElkXovNrHB0Doi6O]{法术效果：加速术}</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
               }
             }
           },
@@ -764,6 +961,11 @@ export default {
                 "source": "until the end of your next turn",
                 "after": "直到你的下一回合结束"
               }
+            },
+            "description": {
+              "sha256": "2039ae118eaf958cf84a153b313ec7301f9c0950b998310bd608f73b35f570e0",
+              "nativeSha256": "f987abedfc8596db89f58a98f03752422b6db8405ce89c3f4473fb1427875c81",
+              "after": "<p>魔法使目标行动更加迅速。它获得 @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl]{迅捷} 状态，每轮的额外动作仅能用于打击和行走。</p><p><span class=\"action-glyph\">1</span> 法术射程为接触，持续至你下一回合结束。</p><hr /><p><strong>升阶（7环）</strong> 你可以以至多 6 名生物为目标。</p><p>@UUID[Compendium.pf2e.spell-effects.Item.ElkXovNrHB0Doi6O]{法术效果：加速术}</p>"
             }
           }
         }
@@ -802,10 +1004,20 @@ export default {
             }
           },
           "r05AInbnMy4bcVU7": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "e2d7fda1a533ccf6cc60ca6d911f8935853d98c07775e6526af06c315be8b1a3",
+              "nativeSha256": "a3a53dcb34d2a73c6435d648668b7e3abbbb3e7ba75f35f3e616a5cd50ad09ca",
+              "after": "<p>你唱响刺耳的颂歌，只有区域内的生物能听见。</p><p><span class=\"action-glyph\">2</span> 颂歌在 @Template[distance:15|type:cone] 内造成 1d8 音波伤害，受基础强韧豁免影响。如果目标豁免大失败，它还会耳聋 1 分钟。</p><hr /><p><strong>升阶（+2）</strong> 二动作和三动作版本的伤害增加 1d8。</p>"
+            }
           },
           "Y5D5qzlNAXEnCloM": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "f9e2341ca56ea4b3c755dd39f8e9951e93a725f7c8e95a0dcc8947ea2e0b2916",
+              "nativeSha256": "f871ea7a1e92b1bfc237ae8c325be1eb7b61e2515eb212287c5e38dc1d682912",
+              "after": "<p>你唱响刺耳的颂歌，只有区域内的生物能听见。</p><p><span class=\"action-glyph\">2</span> 颂歌在 @Template[distance:15|type:cone] 内造成 1d8 音波伤害，受基础强韧豁免影响。如果目标豁免大失败，它还会耳聋 1 分钟。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术区域为 @Template[distance:15|type:emanation]。</p><hr /><p><strong>升阶（+2）</strong> 二动作和三动作版本的伤害增加 1d8。</p>"
+            }
           }
         }
       }
@@ -844,6 +1056,11 @@ export default {
                 "source": "",
                 "after": ""
               }
+            },
+            "description": {
+              "sha256": "5ab7afb02666cc2037a710a8f900eb5e3a891eea7cdbcb609a90c3fa36bff190",
+              "nativeSha256": "43f33d267e393355cc47d2c601dbcb6104da22a4bb57f2803278244d4f73d0b5",
+              "after": "<p>你打响指并指向一名目标，目标开始阴燃。</p><p><span class=\"action-glyph\">1</span> 你以 20 尺内一个未被占据的方格为目标。火焰在该方格中燃起，使其成为有害地形，对进入该区域或在其中结束回合的生物造成 @Damage[(1+@item.rank)[fire]] 伤害。火焰持续 [[/r 1d4]] 轮。如果你再次施放此法术的单动作版本，之前施放的效果会自动结束。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的有害地形伤害增加 1。二动作和三动作版本的初始伤害与持续火焰伤害增加 1d4。</p><p></p>"
             }
           },
           "LtsxDUtoIzrGmAGI": {
@@ -855,6 +1072,17 @@ export default {
               "target": {
                 "source": "1 creature",
                 "after": "1 个生物"
+              }
+            },
+            "description": {
+              "sha256": "1f964b0339956f5681b25cc02e2a73e2182a3393e5a4b39f0b00dbe07f4da2e3",
+              "nativeSha256": "e77f536cf6595114eb274d44434d62d4ed3cbf6fac6c64ffc749fbb81a0b096d",
+              "after": "<p>你打响指并指向一名目标，目标开始阴燃。</p><p><span class=\"action-glyph\">2</span> 你以 30 尺内一名生物为目标，对其 AC 进行一次法术攻击掷骰，命中时造成 2d4 火焰伤害；法术攻击掷骰大成功时，伤害翻倍，并额外造成 1d4 持续火焰伤害。如果目标在你的近战触及内，你可以选择以火焰进行近战法术攻击，而非远程法术攻击，这会使法术的所有伤害骰增至 d6。</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d4[persistent,fire]]{随环级增长的持续火焰伤害}</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d6[persistent,fire]]{随环级增长的持续火焰伤害（近战）}</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的有害地形伤害增加 1。二动作和三动作版本的初始伤害与持续火焰伤害增加 1d4。</p><p></p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
               }
             }
           },
@@ -872,6 +1100,11 @@ export default {
             "name": {
               "source": "Dynamic Ignition (Melee)",
               "after": "动态引火术（近战） Dynamic Ignition (Melee)"
+            },
+            "description": {
+              "sha256": "1f964b0339956f5681b25cc02e2a73e2182a3393e5a4b39f0b00dbe07f4da2e3",
+              "nativeSha256": "e77f536cf6595114eb274d44434d62d4ed3cbf6fac6c64ffc749fbb81a0b096d",
+              "after": "<p>你打响指并指向一名目标，目标开始阴燃。</p><p><span class=\"action-glyph\">2</span> 你以 30 尺内一名生物为目标，对其 AC 进行一次法术攻击掷骰，命中时造成 2d4 火焰伤害；法术攻击掷骰大成功时，伤害翻倍，并额外造成 1d4 持续火焰伤害。如果目标在你的近战触及内，你可以选择以火焰进行近战法术攻击，而非远程法术攻击，这会使法术的所有伤害骰增至 d6。</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d4[persistent,fire]]{随环级增长的持续火焰伤害}</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d6[persistent,fire]]{随环级增长的持续火焰伤害（近战）}</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的有害地形伤害增加 1。二动作和三动作版本的初始伤害与持续火焰伤害增加 1d4。</p><p></p>"
             }
           },
           "WrJPSe7Rdqt8e40w": {
@@ -884,6 +1117,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "7dac528996eb5ec4caa07df49eb70ad962b39fe8f0b647980930db7255bec1af",
+              "nativeSha256": "6be95b771ef953f1092e7837a504907b816815cef519fd129a978a78ba55c255",
+              "after": "<p>你打响指并指向一名目标，目标开始阴燃。</p><p><span class=\"action-glyph\">2</span> 你以 30 尺内一名生物为目标，对其 AC 进行一次法术攻击掷骰，命中时造成 2d4 火焰伤害；法术攻击掷骰大成功时，伤害翻倍，并额外造成 1d4 持续火焰伤害。如果目标在你的近战触及内，你可以选择以火焰进行近战法术攻击，而非远程法术攻击，这会使法术的所有伤害骰增至 d6。</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d4[persistent,fire]]{随环级增长的持续火焰伤害}</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d6[persistent,fire]]{随环级增长的持续火焰伤害（近战）}</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺。此外，如果法术攻击掷骰成功，目标受到 1d4 持续火焰伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的有害地形伤害增加 1。二动作和三动作版本的初始伤害与持续火焰伤害增加 1d4。</p><p></p>"
             }
           },
           "aGGhz7Io1BDEsKe9": {
@@ -900,6 +1138,11 @@ export default {
             "name": {
               "source": "Dynamic Ignition (Melee)",
               "after": "动态引火术（近战） Dynamic Ignition (Melee)"
+            },
+            "description": {
+              "sha256": "7dac528996eb5ec4caa07df49eb70ad962b39fe8f0b647980930db7255bec1af",
+              "nativeSha256": "6be95b771ef953f1092e7837a504907b816815cef519fd129a978a78ba55c255",
+              "after": "<p>你打响指并指向一名目标，目标开始阴燃。</p><p><span class=\"action-glyph\">2</span> 你以 30 尺内一名生物为目标，对其 AC 进行一次法术攻击掷骰，命中时造成 2d4 火焰伤害；法术攻击掷骰大成功时，伤害翻倍，并额外造成 1d4 持续火焰伤害。如果目标在你的近战触及内，你可以选择以火焰进行近战法术攻击，而非远程法术攻击，这会使法术的所有伤害骰增至 d6。</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d4[persistent,fire]]{随环级增长的持续火焰伤害}</p><p style=\"padding-left:1rem\">@Damage[(@item.rank)d6[persistent,fire]]{随环级增长的持续火焰伤害（近战）}</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺。此外，如果法术攻击掷骰成功，目标受到 1d4 持续火焰伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的有害地形伤害增加 1。二动作和三动作版本的初始伤害与持续火焰伤害增加 1d4。</p><p></p>"
             }
           }
         }
@@ -943,6 +1186,11 @@ export default {
                 "source": "until the end of your next turn",
                 "after": "直到你的下一回合结束"
               }
+            },
+            "description": {
+              "sha256": "13e0f66c84a257011f7be47208044a960c9e4e105f0085a8668d5f4eb4a98eaf",
+              "nativeSha256": "b5908e5a9f04570d6abd520d0d646ca153003407e0ae07aa82d159fd3ace43f6",
+              "after": "<p>幻象使光线绕过目标，使其 @UUID[Compendium.pf2e.conditionitems.zJxUflt9np0q4yML]{隐形}。这使目标对所有生物处于 @UUID[Compendium.pf2e.conditionitems.VRSef5y1LmL2Hkjf]{无踪} 状态，不过其他生物可以尝试寻找目标，使其对自己改为 @UUID[Compendium.pf2e.conditionitems.iU0fEDdBp3rXpTMC]{藏匿}。如果目标使用敌对动作，法术会在该敌对动作完成后结束。</p><p><span class=\"action-glyph\">1</span> 你只能以自己为目标，法术持续至你下一回合结束。</p><hr /><p><strong>升阶（4环）</strong> 二动作版本的持续时间缩短为 3 轮，但目标使用敌对动作不会使法术结束。</p>"
             }
           },
           "ki25pMMsMyDEPGo2": {
@@ -958,6 +1206,17 @@ export default {
               "duration": {
                 "source": "10 minutes",
                 "after": "10 分钟"
+              }
+            },
+            "description": {
+              "sha256": "38ac994c76269864841d0f7c340109497f7be8f4a285dd28437b5646f26b3f8a",
+              "nativeSha256": "d22a8a8f3740d08973a7ffd436be3e1520ea1b05e726228e56fd851bdab0e1d7",
+              "after": "<p>幻象使光线绕过目标，使其 @UUID[Compendium.pf2e.conditionitems.zJxUflt9np0q4yML]{隐形}。这使目标对所有生物处于 @UUID[Compendium.pf2e.conditionitems.VRSef5y1LmL2Hkjf]{无踪} 状态，不过其他生物可以尝试寻找目标，使其对自己改为 @UUID[Compendium.pf2e.conditionitems.iU0fEDdBp3rXpTMC]{藏匿}。如果目标使用敌对动作，法术会在该敌对动作完成后结束。</p><p><span class=\"action-glyph\">2</span> 法术射程为接触，持续 10 分钟。</p><hr /><p><strong>升阶（4环）</strong> 二动作版本的持续时间缩短为 3 轮，但目标使用敌对动作不会使法术结束。</p>"
+            },
+            "standardFields": {
+              "duration": {
+                "source": "1 minute",
+                "after": "1 分钟"
               }
             }
           },
@@ -975,6 +1234,11 @@ export default {
                 "source": "1 minute",
                 "after": "1 分钟"
               }
+            },
+            "description": {
+              "sha256": "f6575ad6309b08dae0ea18b7a955bd52b2d497f45cc2f5de07a9d1887982f4c2",
+              "nativeSha256": "85ac6baa6f9a168fb0059f9316b74cb27f3e645a9711f60030c85633cd29ef9b",
+              "after": "<p>幻象使光线绕过目标，使其 @UUID[Compendium.pf2e.conditionitems.zJxUflt9np0q4yML]{隐形}。这使目标对所有生物处于 @UUID[Compendium.pf2e.conditionitems.VRSef5y1LmL2Hkjf]{无踪} 状态，不过其他生物可以尝试寻找目标，使其对自己改为 @UUID[Compendium.pf2e.conditionitems.iU0fEDdBp3rXpTMC]{藏匿}。如果目标使用敌对动作，法术会在该敌对动作完成后结束。</p><p><span class=\"action-glyph\">3</span> 法术射程为接触，持续 1 分钟。目标首次使用敌对动作时，会部分显形，而非完全可见。目标在剩余持续时间内处于隐蔽状态，或直至其再次使用敌对动作。</p><hr /><p><strong>升阶（4环）</strong> 二动作版本的持续时间缩短为 3 轮，但目标使用敌对动作不会使法术结束。</p>"
             }
           }
         }
@@ -1008,10 +1272,20 @@ export default {
             "fields": {}
           },
           "6HZzhLTpW6wAZzQk": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "d27ef7e8fb9d296574a7482ec95a771dd8f3239d6721da7bf7e2d3e7ec50dc96",
+              "nativeSha256": "c4f5f9f2415a631725908ea80d985bc8394288984fb6b8c6eab1ceda471a26c5",
+              "after": "<p>一道闪电从你手中射出，造成电击伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">2</span> 你的闪电束形成 120 尺线形，造成 4d12 电击伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1d4，二动作和三动作版本的伤害增加 1d12。</p>"
+            }
           },
           "xsSeBIl6jSrDRXou": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "9d96d5c1788d1a4c9cdd9eb05d9f6e21515f617ca247a4fd07fd5dbc106034f6",
+              "nativeSha256": "500b77dcb4b41f0632ce9eba813aa77fc14be244f08917d98cbd6bae70cd3d04",
+              "after": "<p>一道闪电从你手中射出，造成电击伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">3</span> 你的闪电束形成 120 尺线形，造成 4d12 电击伤害，并曲折转向以击中更多目标。选择线形上的一个方格，从该处改变线形的方向。这不能使同一生物多次受到此法术的伤害。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1d4，二动作和三动作版本的伤害增加 1d12。</p>"
+            }
           }
         }
       }
@@ -1039,7 +1313,32 @@ export default {
             "after": "直到你的下一回合开始"
           }
         },
-        "overlays": {}
+        "overlays": {
+          "tIe3nH8iqGkyDHMB": {
+            "fields": {},
+            "description": {
+              "sha256": "e8a601315a98e233ce4bdef8f263c1bf8bc60fff8a0a99bcaf560374ad060fe5",
+              "nativeSha256": "33096f5c0aa417f3e42a918e5371ef95ba8a95e517b8565a3e3ee7ee9576baf1",
+              "after": "<p>你举起一面由力场构成的魔法盾牌，其大小与坚固程度取决于你施放法术时花费的动作数。这视为使用举盾动作，使你的 AC 获得环境加值，直至你下一回合开始，但不需要用手持握。</p><p>法术生效期间，你可以用这面魔法盾牌使用 @UUID[Compendium.pf2e.feats-srd.jM72TjJ965jocBV8]{盾牌格挡} 反应。你可以用该法术的反应减少来自任何法术或魔法效果的伤害，即使其并非物理伤害。使用盾牌格挡后，法术结束，且你在 10 分钟内无法再次施放它。</p><p><span class=\"action-glyph\">1</span> AC 的环境加值为 +1，盾牌硬度为 5。@UUID[Compendium.pf2e.spell-effects.Jemq5UknGdMO7b73]{法术效果：护盾术}</p><p>@UUID[Compendium.pf2e.spell-effects.QF6RDlCoTvkVHRo4]{效果：护盾术免疫}</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的盾牌硬度增加 5，二动作版本增加 7，三动作版本增加 9。</p>"
+            }
+          },
+          "Iq1ZNluddgyzhsE3": {
+            "fields": {},
+            "description": {
+              "sha256": "c3d634d8210d3c3d09959c41c4a04c1e29e003790460a269edddb0c0460e1070",
+              "nativeSha256": "c77a46a04e7f67788911607f562b14796006d150dfd393deac5d20ccf489ec3f",
+              "after": "<p>你举起一面由力场构成的魔法盾牌，其大小与坚固程度取决于你施放法术时花费的动作数。这视为使用举盾动作，使你的 AC 获得环境加值，直至你下一回合开始，但不需要用手持握。</p><p>法术生效期间，你可以用这面魔法盾牌使用 @UUID[Compendium.pf2e.feats-srd.jM72TjJ965jocBV8]{盾牌格挡} 反应。你可以用该法术的反应减少来自任何法术或魔法效果的伤害，即使其并非物理伤害。使用盾牌格挡后，法术结束，且你在 10 分钟内无法再次施放它。</p><p><span class=\"action-glyph\">2</span> AC 的环境加值为 +2，盾牌硬度为 7。@UUID[Compendium.pf2e-team-plus-magic.misc.Item.eS7pZNCRasZ4DsQy]{法术效果：动态护盾术2}</p><p>@UUID[Compendium.pf2e.spell-effects.QF6RDlCoTvkVHRo4]{效果：护盾术免疫}</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的盾牌硬度增加 5，二动作版本增加 7，三动作版本增加 9。</p>"
+            }
+          },
+          "uZPuo0Tvyn0VyCzN": {
+            "fields": {},
+            "description": {
+              "sha256": "c5f182a1e752e68b3e5c25abc3a9bc884e8e57ab10a3ac607f01d9566544ec82",
+              "nativeSha256": "1b07ed1ced65a20e62a4c266408d322a4d9d6320c001c881fcaf65cf27e56151",
+              "after": "<p>你举起一面由力场构成的魔法盾牌，其大小与坚固程度取决于你施放法术时花费的动作数。这视为使用举盾动作，使你的 AC 获得环境加值，直至你下一回合开始，但不需要用手持握。</p><p>法术生效期间，你可以用这面魔法盾牌使用 @UUID[Compendium.pf2e.feats-srd.jM72TjJ965jocBV8]{盾牌格挡} 反应。你可以用该法术的反应减少来自任何法术或魔法效果的伤害，即使其并非物理伤害。使用盾牌格挡后，法术结束，且你在 10 分钟内无法再次施放它。</p><p><span class=\"action-glyph\">3</span> AC 的环境加值为 +4，盾牌硬度为 9。@UUID[Compendium.pf2e-team-plus-magic.misc.Item.P73ulk5252swrJEB]{法术效果：动态护盾术3}</p><p>@UUID[Compendium.pf2e.spell-effects.QF6RDlCoTvkVHRo4]{效果：护盾术免疫}</p><hr /><p><strong>升阶（+2）</strong> 单动作版本的盾牌硬度增加 5，二动作版本增加 7，三动作版本增加 9。</p>"
+            }
+          }
+        }
       }
     },
     {
@@ -1092,6 +1391,17 @@ export default {
             "name": {
               "source": "Dynamic Telekinetic Projectile (Piercing)",
               "after": "动态念动射弹（穿刺） Dynamic Telekinetic Projectile (Piercing)"
+            },
+            "description": {
+              "sha256": "54869ab11371fa3988a03faddb849df19993fa8cd7c0b8cee90da678b0fe8a6b",
+              "nativeSha256": "399e192aa762cd97f7ad260b8fafc598c317fa72c21a38ce0de0308b1c94d05d",
+              "after": "<p>你向一个物体注入动能，使其蓄势待发，准备迅速袭击敌人。</p><p><span class=\"action-glyph\">2</span>（攻击）你将射程内一个未固定、无人持用且负载不超过 1 的物体掷向一名目标。物体和目标都必须在你 30 尺内。对目标的 AC 进行一次法术攻击掷骰。命中时，你造成 2d6 钝击、穿刺或挥砍伤害，类型取决于所掷物体。该物品的特定特征或魔法性质均不影响此次攻击或伤害。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你造成双倍伤害。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 你造成全额伤害。</p><p><span class=\"action-glyph\">3</span>（攻击）同二动作版本，但你可以用念动能力让物体绕过转角或避开掩蔽。物体必须在你 30 尺内，而生物必须在该物体 30 尺内。只要物体所在方格与该生物之间存在效果线，你就无须与该生物之间存在效果线。以物体所在方格为基准确定该生物的掩蔽。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           },
           "D8H5xa7UfO9D0tCb": {
@@ -1108,6 +1418,17 @@ export default {
             "name": {
               "source": "Dynamic Telekinetic Projectile (Slashing)",
               "after": "动态念动射弹（挥砍） Dynamic Telekinetic Projectile (Slashing)"
+            },
+            "description": {
+              "sha256": "54869ab11371fa3988a03faddb849df19993fa8cd7c0b8cee90da678b0fe8a6b",
+              "nativeSha256": "399e192aa762cd97f7ad260b8fafc598c317fa72c21a38ce0de0308b1c94d05d",
+              "after": "<p>你向一个物体注入动能，使其蓄势待发，准备迅速袭击敌人。</p><p><span class=\"action-glyph\">2</span>（攻击）你将射程内一个未固定、无人持用且负载不超过 1 的物体掷向一名目标。物体和目标都必须在你 30 尺内。对目标的 AC 进行一次法术攻击掷骰。命中时，你造成 2d6 钝击、穿刺或挥砍伤害，类型取决于所掷物体。该物品的特定特征或魔法性质均不影响此次攻击或伤害。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你造成双倍伤害。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 你造成全额伤害。</p><p><span class=\"action-glyph\">3</span>（攻击）同二动作版本，但你可以用念动能力让物体绕过转角或避开掩蔽。物体必须在你 30 尺内，而生物必须在该物体 30 尺内。只要物体所在方格与该生物之间存在效果线，你就无须与该生物之间存在效果线。以物体所在方格为基准确定该生物的掩蔽。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           },
           "XmrPuN5lZs980UIB": {
@@ -1124,6 +1445,17 @@ export default {
             "name": {
               "source": "Dynamic Telekinetic Projectile (Bludgeoning)",
               "after": "动态念动射弹（钝击） Dynamic Telekinetic Projectile (Bludgeoning)"
+            },
+            "description": {
+              "sha256": "54869ab11371fa3988a03faddb849df19993fa8cd7c0b8cee90da678b0fe8a6b",
+              "nativeSha256": "399e192aa762cd97f7ad260b8fafc598c317fa72c21a38ce0de0308b1c94d05d",
+              "after": "<p>你向一个物体注入动能，使其蓄势待发，准备迅速袭击敌人。</p><p><span class=\"action-glyph\">2</span>（攻击）你将射程内一个未固定、无人持用且负载不超过 1 的物体掷向一名目标。物体和目标都必须在你 30 尺内。对目标的 AC 进行一次法术攻击掷骰。命中时，你造成 2d6 钝击、穿刺或挥砍伤害，类型取决于所掷物体。该物品的特定特征或魔法性质均不影响此次攻击或伤害。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你造成双倍伤害。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 你造成全额伤害。</p><p><span class=\"action-glyph\">3</span>（攻击）同二动作版本，但你可以用念动能力让物体绕过转角或避开掩蔽。物体必须在你 30 尺内，而生物必须在该物体 30 尺内。只要物体所在方格与该生物之间存在效果线，你就无须与该生物之间存在效果线。以物体所在方格为基准确定该生物的掩蔽。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d6。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           }
         }
@@ -1163,6 +1495,11 @@ export default {
                 "source": "",
                 "after": ""
               }
+            },
+            "description": {
+              "sha256": "35d36617a634d8cfbd82d5734c9dd3b645ae69e074381ac45c2fccc62756fd1d",
+              "nativeSha256": "5f8923dd46424a5bcfc3ab1fc059ba341269978d8beb94677f58f38cad616545",
+              "after": "<p>你将自己以及穿戴和持握的所有物品，从当前占据的空间瞬间传送至射程内一个你能看见的、未被占据的空间。如果这会带上另一名生物，即使你将其装在异次元容器中，法术也会被白白消耗。</p><p><span class=\"action-glyph\">1</span> 法术射程为 30 尺。</p><hr /><p><strong>升阶（5环）</strong> 二动作版本的射程增加至 1 英里。你无须能够看见目的地，只要你过去曾到过那里，且知道其相对于你的位置与距离即可。随后，你暂时免疫 1 小时。</p><p><strong>升阶（8环）</strong> 三动作版本的射程增加至 1 英里。你无须能够看见其目的地，只要你过去曾到过那里，且知道其相对于你的位置与距离即可。随后，该自愿生物暂时免疫 1 小时。</p>"
             }
           },
           "80B64S5iFYtf1O1P": {
@@ -1174,6 +1511,17 @@ export default {
               "target": {
                 "source": "",
                 "after": ""
+              }
+            },
+            "description": {
+              "sha256": "65a73300c0aa4830b8402afa4050d8dcefbcb205d357b5627d3c5ef6d91ee0ae",
+              "nativeSha256": "82b25ae580f1b85a8826807b7cd41da9cb831df01f854128e1d0c784715ee883",
+              "after": "<p>你将自己以及穿戴和持握的所有物品，从当前占据的空间瞬间传送至射程内一个你能看见的、未被占据的空间。如果这会带上另一名生物，即使你将其装在异次元容器中，法术也会被白白消耗。</p><p><span class=\"action-glyph\">2</span> 法术射程为 120 尺。</p><hr /><p><strong>升阶（5环）</strong> 二动作版本的射程增加至 1 英里。你无须能够看见目的地，只要你过去曾到过那里，且知道其相对于你的位置与距离即可。随后，你暂时免疫 1 小时。</p><p><strong>升阶（8环）</strong> 三动作版本的射程增加至 1 英里。你无须能够看见其目的地，只要你过去曾到过那里，且知道其相对于你的位置与距离即可。随后，该自愿生物暂时免疫 1 小时。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "100 feet",
+                "after": "100 尺"
               }
             }
           },
@@ -1226,6 +1574,11 @@ export default {
                 "source": "",
                 "after": ""
               }
+            },
+            "description": {
+              "sha256": "a1c0439013626c8739cbb6374d089fb55ce9cb2a83a619206e22afca4b78f2d0",
+              "nativeSha256": "178eb47b2005601f92e97b752214e0d961cb8478f07b62cdef6f0dd0ddef9e01",
+              "after": "<p>你的魔法从目标身上汲取生命之血，强化自身。</p><p><span class=\"action-glyph\">1</span> 你将虚能汇聚于手中，准备用吸血之力增强下一道法术。你在下一回合结束前下次施放法术时，获得等同于一名生物受到该法术伤害一半的临时生命值；以受到伤害最多的生物计算这些临时生命值（上限为 [[5*@item.rank]] 点）。3 轮后，你失去剩余的临时生命值。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本能够获得的临时生命值上限增加 5。二动作和三动作版本的伤害增加 2d6。</p>"
             }
           },
           "q9m3w4jgjMYkZ8SK": {
@@ -1238,6 +1591,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "e9ebb516f2f2ab340f7c21fbd7fa638f65d63d1a772310e2a2c882de0a208c2d",
+              "nativeSha256": "4f8c800c22ba4f98e6f6ffff10ca944bac1d0e2746b5a5011d341e8f68edd989",
+              "after": "<p>你的魔法从目标身上汲取生命之血，强化自身。</p><p><span class=\"action-glyph\">2</span> 你接触一名目标，对其造成 6d6 虚能伤害。你获得等同于目标受到虚能伤害一半的临时生命值（在应用抗力等调整后计算）。1 分钟后，你失去剩余的临时生命值。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本能够获得的临时生命值上限增加 5。二动作和三动作版本的伤害增加 2d6。</p>"
             }
           },
           "3aTpgKSNnkielUw1": {
@@ -1250,6 +1608,11 @@ export default {
                 "source": "1 creature",
                 "after": "1 个生物"
               }
+            },
+            "description": {
+              "sha256": "0df38eaf28d5f0872421c4dd5e247ad6f929fda09cc97048f2a166ae0feb99e7",
+              "nativeSha256": "1ffabb787e9e459c72a5aa3e0322d6fa571521f287cc5a26ea609ecc49fcf65c",
+              "after": "<p>你的魔法从目标身上汲取生命之血，强化自身。</p><p><span class=\"action-glyph\">2</span> 你接触一名目标，对其造成 6d6 虚能伤害。你获得等同于目标受到虚能伤害一半的临时生命值（在应用抗力等调整后计算）。1 分钟后，你失去剩余的临时生命值。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但射程从接触增加至 60 尺，且临时生命值可以持续至多 1 分钟。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本能够获得的临时生命值上限增加 5。二动作和三动作版本的伤害增加 2d6。</p>"
             }
           }
         }
@@ -1293,6 +1656,17 @@ export default {
                 "source": "30 feet",
                 "after": "30 尺"
               }
+            },
+            "description": {
+              "sha256": "36d5af95419bf6c48251b7b1131b9fa68ce1976da5fb67780e494acb594b310e",
+              "nativeSha256": "489ef9144e31742c94529c715ee32f4094487f5d25255b6b81218227522a025b",
+              "after": "<p>你以创生熔炉的能量摧毁目标腐化的本质。</p><p><span class=\"action-glyph\">2</span> 你对 30 尺内一名生物造成 2d6 命能伤害，受基础强韧豁免影响。如果该生物豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭1}，直至你下一回合开始。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d6，三动作版本给予的临时生命值增加 3。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           },
           "b51l9pRyNbQs28m2": {
@@ -1301,6 +1675,11 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "5c57f058a29685f5315c3286205ac5e8640d2e365a138600602706862b919b3c",
+              "nativeSha256": "48de1112821d159c94fd8d02633d234b65e1383dbb5c2a89f36a87c99bef1978",
+              "after": "<p>你以创生熔炉的能量摧毁目标腐化的本质。</p><p><span class=\"action-glyph\">2</span> 你对 30 尺内一名生物造成 2d6 命能伤害，受基础强韧豁免影响。如果该生物豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭1}，直至你下一回合开始。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺。此外，残留的命能给予你 3 点临时生命值，持续至你下一回合结束。@UUID[Compendium.pf2e-team-plus-magic.misc.JKseCzuJR9F5ZN9q]{法术效果：命能袭临时生命值}</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d6，三动作版本给予的临时生命值增加 3。</p>"
             }
           }
         }
@@ -1336,6 +1715,17 @@ export default {
                 "source": "30 feet",
                 "after": "30 尺"
               }
+            },
+            "description": {
+              "sha256": "a729101ef35a5bd487c94ac6448c4f313f3904a67a0de8c43b8bbc7efda3e27a",
+              "nativeSha256": "320d0dd3c55057e93061c336eab09d5b46ce0392ab1bda011b16d6e875d501f2",
+              "after": "<p>你召来大虚空之力，伤害生命力。</p><p><span class=\"action-glyph\">2</span> 你对 30 尺内一名生物造成 2d4 虚能伤害，受基础强韧豁免影响。如果该生物豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭1}，直至你下一回合开始。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "20 feet",
+                "after": "20 尺"
+              }
             }
           },
           "g2KuA9pYf6agLoe6": {
@@ -1344,6 +1734,11 @@ export default {
                 "source": "60 feet",
                 "after": "60 尺"
               }
+            },
+            "description": {
+              "sha256": "33d2a2577ec0f95f733c7777bfc143f3088b68f0b43205ea7c67edd1170efe42",
+              "nativeSha256": "c83b388a8fed2b45095b70f73315e6823a6f94c3f5fb88318854e7ea1a38af12",
+              "after": "<p>你召来大虚空之力，伤害生命力。</p><p><span class=\"action-glyph\">2</span> 你对 30 尺内一名生物造成 2d4 虚能伤害，受基础强韧豁免影响。如果该生物豁免大失败，它还会 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭1}，直至你下一回合开始。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但法术射程为 60 尺。目标也更容易力竭。豁免失败时，目标会 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭1}，直至你下一回合开始（大失败时为 @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{力竭2}）。</p><hr /><p><strong>升阶（+1）</strong> 二动作和三动作版本的伤害增加 1d4。</p>"
             }
           },
           "Vjb7qHfjiCoqypoj": {
@@ -1751,6 +2146,11 @@ export default {
             "name": {
               "source": "Boom-a-rang (Return)",
               "after": "回旋爆裂（返回） Boom-a-rang (Return)"
+            },
+            "description": {
+              "sha256": "6c16b4e5013f840b67396bf9a3010846030d97dc864278914a8cf8620de130ad",
+              "nativeSha256": "e46bcf4592d47d6b8ed0b60cef264e535bf86c1c13c2c143c7620c588f353d0f",
+              "after": "<p>你唤出一枚由呼啸狂风构成的回旋镖，将其掷向敌人。回旋镖从你手中飞向线形的末端。</p><p><span class=\"action-glyph\">1</span> 回旋镖首次掷出时不造成伤害。在你的下一回合，你可以维持此法术，让回旋镖返回你的位置。回程线形中的所有生物受到 2d8 音波伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">2</span> 同单动作版本，但音波伤害增加至 3d8，且回旋镖在掷出时也会伤害生物。掷出回旋镖时，线形内的生物还会受到 2d8 挥砍伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但回旋镖会在你下一回合开始时自动返回你的位置，无须你维持法术，且返回时的音波伤害增加至 @Damage[(@item.rank)d10[sonic]]。</p><hr /><p><strong>升阶（+1）</strong> 单动作和二动作版本的回程音波伤害增加 1d8，三动作版本增加 1d10。二动作和三动作版本的挥砍伤害增加 1d8。</p>"
             }
           },
           "FX8pIwsuKvrd9Ebb": {
@@ -1765,6 +2165,11 @@ export default {
             "name": {
               "source": "Boom-a-rang (Throw)",
               "after": "回旋爆裂（投掷） Boom-a-rang (Throw)"
+            },
+            "description": {
+              "sha256": "2a173fbf7bcbc72a8f6ac416fce57c4ac98a3043974a8b02edc8e186741d8e1b",
+              "nativeSha256": "e72438225a1ca5608d33d126ceb7042e67e1189bfceb43fe706fb318fce0b4a0",
+              "after": "<p>你唤出一枚由呼啸狂风构成的回旋镖，将其掷向敌人。回旋镖从你手中飞向线形的末端。</p><p><span class=\"action-glyph\">1</span> 回旋镖首次掷出时不造成伤害。在你的下一回合，你可以维持此法术，让回旋镖返回你的位置。回程线形中的所有生物受到 2d8 音波伤害，受基础反射豁免影响。</p><p><span class=\"action-glyph\">2</span> 同单动作版本，但音波伤害增加至 @Damage[(@item.rank + 1)d8[sonic]]，且回旋镖在掷出时也会伤害生物。掷出回旋镖时，线形内的生物还会受到 2d8 挥砍伤害，受基础反射豁免影响。</p><hr /><p><strong>升阶（+1）</strong> 单动作和二动作版本的回程音波伤害增加 1d8，三动作版本增加 1d10。二动作和三动作版本的挥砍伤害增加 1d8。</p>"
             }
           }
         }
@@ -1803,7 +2208,12 @@ export default {
             }
           },
           "vexzfdvmIk9Ae6My": {
-            "fields": {}
+            "fields": {},
+            "description": {
+              "sha256": "f9b9a08fb55629c0514ee4e88d3e680fe9968b16f9821ed2920617ca42e1ec97",
+              "nativeSha256": "361757bdac82e8c4008dc1cc5cfeba89c4b63d3f2dff457b0fd0d647c9957e9b",
+              "after": "<p>你短暂唤出大群奔腾的生物冲击敌人，效果取决于花费的动作数。受影响的生物受到钝击伤害，还可能根据反射豁免的结果而阵脚大乱或被撞倒。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 该生物不受影响。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 该生物受到一半伤害。</p><p style=\"padding-left:1rem\"><strong>失败</strong> 该生物受到全额伤害，并措手不及 1 轮。</p><p style=\"padding-left:1rem\"><strong>大失败</strong> 该生物受到双倍伤害，并被撞至倒地。</p><p><span class=\"action-glyph\">2</span> 奔群影响你自选的 20 至 40 尺爆发内的所有生物，造成 10d6 钝击伤害。</p><p><span class=\"action-glyph\">3</span> 你在每名盟友身下唤出一只奔腾的生物，让他们若能驾驭这股危险的奔流，便可移至安全之处。同二动作版本，但区域内对此法术豁免成功的盟友不受伤害，并沿自选方向移动至法术区域的边缘。豁免失败的盟友承受法术的正常效果。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本的伤害增加 1d6，二动作和三动作版本的伤害增加 2d6。</p><p><strong>Foundry 注记</strong> <span class=\"action-glyph\">2</span> 动作版本的模板：@Template[distance:20|type:burst] @Template[distance:25|type:burst] @Template[distance:30|type:burst] @Template[distance:35|type:burst] @Template[distance:40|type:burst]</p>"
+            }
           }
         }
       }
@@ -1831,7 +2241,32 @@ export default {
             "after": "1 分钟"
           }
         },
-        "overlays": {}
+        "overlays": {
+          "XoB1cjN2qcEdyQqn": {
+            "fields": {},
+            "description": {
+              "sha256": "e1e2f47b000a77f8d58a070398ab84b3f8a27895330c3201fba17f57195477a3",
+              "nativeSha256": "28c0c6e682829c893d0863679bf870b2f0bd75c64038f66b55fd118bf1cf5775",
+              "after": "<p>你唤出一面固定不动、由守护精魂构成的屏障，削弱穿过边界的危险力量。精魂不阻碍视线、移动或效果线。造成伤害的效果穿过精魂屏障时，将其伤害降低列明的数值；屏障受到等同于所减免伤害的伤害。如果穿过屏障的效果对多个生物造成伤害，屏障只受一次伤害。屏障的生命值降至 0 时便被摧毁。屏障的大小、减免的伤害量与耐久程度取决于施法时花费的动作数。</p><p><span class=\"action-glyph\">1</span> 屏障的半径为 @Template[type:burst|distance:10]{10 尺}，具有 [[(1 + @item.level) * 4]] 生命值。它将穿过屏障的伤害降低 [[(1 + @item.level)]]。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本减免的伤害增加 1，屏障生命值增加 4。二动作和三动作版本减免的伤害增加 2，屏障生命值增加 12。</p>"
+            }
+          },
+          "ptq5w3GaATi8RLBl": {
+            "fields": {},
+            "description": {
+              "sha256": "0eb7c82a7b5bd33b2460791cfc8397354627ba7e8a6a477ae9dcabe4b901fc13",
+              "nativeSha256": "7394ee23e8e57ff0255d6970c57add74fab8f26a38a78fd20a63299001f83eeb",
+              "after": "<p>你唤出一面固定不动、由守护精魂构成的屏障，削弱穿过边界的危险力量。精魂不阻碍视线、移动或效果线。造成伤害的效果穿过精魂屏障时，将其伤害降低列明的数值；屏障受到等同于所减免伤害的伤害。如果穿过屏障的效果对多个生物造成伤害，屏障只受一次伤害。屏障的生命值降至 0 时便被摧毁。屏障的大小、减免的伤害量与耐久程度取决于施法时花费的动作数。</p><p><span class=\"action-glyph\">2</span> 屏障的半径为 5 至 30 尺，具有 [[2 + (@item.level) * 12]] 生命值。它将穿过屏障的伤害降低 [[(1 + @item.level) * 2]]。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本减免的伤害增加 1，屏障生命值增加 4。二动作和三动作版本减免的伤害增加 2，屏障生命值增加 12。</p><hr /><p><strong>Foundry 注记</strong> <span class=\"action-glyph\">2</span> 动作版本的模板：@Template[distance:5|type:burst] @Template[distance:10|type:burst] @Template[distance:15|type:burst] @Template[distance:20|type:burst] @Template[distance:25|type:burst] @Template[distance:30|type:burst]</p>"
+            }
+          },
+          "dkjkTcsQiu9t1eUy": {
+            "fields": {},
+            "description": {
+              "sha256": "13ec30ebddc7231bdbfaeb9aaee486287e6b2e7310bb343c90a520ffe8d61ae4",
+              "nativeSha256": "694e4acc286e7990725abc9f2ef0f8b487c4eaeaae2c7b432e0c5b254a66ead0",
+              "after": "<p>你唤出一面固定不动、由守护精魂构成的屏障，削弱穿过边界的危险力量。精魂不阻碍视线、移动或效果线。造成伤害的效果穿过精魂屏障时，将其伤害降低列明的数值；屏障受到等同于所减免伤害的伤害。如果穿过屏障的效果对多个生物造成伤害，屏障只受一次伤害。屏障的生命值降至 0 时便被摧毁。屏障的大小、减免的伤害量与耐久程度取决于施法时花费的动作数。</p><p><span class=\"action-glyph\">3</span> 你可以为屏障选择 @Template[type:burst|distance:5]{5 尺}至 @Template[type:burst|distance:30]{30 尺}之间的任意半径。屏障具有 [[2 + (@item.level) * 12]] 生命值，将穿过屏障的伤害降低 [[(1 + @item.level) * 2]]。你可以用一个反应解消此法术，触发为一个造成伤害的效果穿过屏障。</p><hr /><p><strong>升阶（+1）</strong> 单动作版本减免的伤害增加 1，屏障生命值增加 4。二动作和三动作版本减免的伤害增加 2，屏障生命值增加 12。</p>"
+            }
+          }
+        }
       }
     },
     {
@@ -1857,7 +2292,53 @@ export default {
             "after": "4 轮"
           }
         },
-        "overlays": {}
+        "overlays": {
+          "OzdSM3S4hXhcf9OE": {
+            "fields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
+              }
+            },
+            "description": {
+              "sha256": "a88f355ef00ae11cf9f7a4ea9c34478650576bc9b4dc282d79fb75ccd0939313",
+              "nativeSha256": "61eb9b0dc04ecd6b76a0e2df3ad2140909897a5c4c686cc86925d97ab97b8d6c",
+              "after": "<p>你针对特定敌人准备防御，以占卜魔法笼罩对手，使你能应对其过去的动作、紧盯其当前的动作，或稍稍窥见其未来。根据对手意志豁免的结果，你选择 AC、强韧豁免、反射豁免或意志豁免其中一项，在对抗该对手时获得状态加值。花费的动作数决定加值何时适用。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你不获得加值。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 状态加值为 +1。</p><p style=\"padding-left:1rem\"><strong>失败</strong> 状态加值为 +2。</p><p style=\"padding-left:1rem\"><strong>大失败</strong> 状态加值为 +3。</p><p><span class=\"action-glyph\">1</span> 射程为 30 尺。你专注于对手过去使用过的某个特定动作，例如吐息武器或打击。加值仅在对手对你使用同一动作时适用。</p><hr /><p><strong>升阶（5环）</strong> 每种结果给予的状态加值增加 1（包括大成功时也给予 +1 状态加值）。</p>"
+            }
+          },
+          "c9onNKqSAcQWwrNO": {
+            "fields": {
+              "range": {
+                "source": "60 feet",
+                "after": "60 尺"
+              }
+            },
+            "description": {
+              "sha256": "245de43442a4a67454f4e113731782c435166d15925d0eb5cd078ebf71784917",
+              "nativeSha256": "03ef10c32df1b4d66d6bdd6faacd3181999880fcdfdbf71456e7d2d41e414ca0",
+              "after": "<p>你针对特定敌人准备防御，以占卜魔法笼罩对手，使你能应对其过去的动作、紧盯其当前的动作，或稍稍窥见其未来。根据对手意志豁免的结果，你选择 AC、强韧豁免、反射豁免或意志豁免其中一项，在对抗该对手时获得状态加值。花费的动作数决定加值何时适用。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你不获得加值。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 状态加值为 +1。</p><p style=\"padding-left:1rem\"><strong>失败</strong> 状态加值为 +2。</p><p style=\"padding-left:1rem\"><strong>大失败</strong> 状态加值为 +3。</p><p><span class=\"action-glyph\">2</span> 射程为 60 尺。该对手每次针对你所选的防御时，加值都适用。</p><hr /><p><strong>升阶（5环）</strong> 每种结果给予的状态加值增加 1（包括大成功时也给予 +1 状态加值）。</p>"
+            },
+            "standardFields": {
+              "range": {
+                "source": "30 feet",
+                "after": "30 尺"
+              }
+            }
+          },
+          "w0iHFmmgOn0If4HA": {
+            "fields": {
+              "range": {
+                "source": "60 feet",
+                "after": "60 尺"
+              }
+            },
+            "description": {
+              "sha256": "06b89f8e1d5146334f03e3740b38a61cbee3e38a8d976c19601470b3d20a601e",
+              "nativeSha256": "5992133849f446b1d68670dc0b15c8e7ca380e34a3175e08bfdb59cd03c6956c",
+              "after": "<p>你针对特定敌人准备防御，以占卜魔法笼罩对手，使你能应对其过去的动作、紧盯其当前的动作，或稍稍窥见其未来。根据对手意志豁免的结果，你选择 AC、强韧豁免、反射豁免或意志豁免其中一项，在对抗该对手时获得状态加值。花费的动作数决定加值何时适用。</p><p style=\"padding-left:1rem\"><strong>大成功</strong> 你不获得加值。</p><p style=\"padding-left:1rem\"><strong>成功</strong> 状态加值为 +1。</p><p style=\"padding-left:1rem\"><strong>失败</strong> 状态加值为 +2。</p><p style=\"padding-left:1rem\"><strong>大失败</strong> 状态加值为 +3。</p><p><span class=\"action-glyph\">2</span> 射程为 60 尺。该对手每次针对你所选的防御时，加值都适用。</p><p><span class=\"action-glyph\">3</span> 同二动作版本，但射程为 60 尺。此外，当对手对你使用针对另一项防御的攻击性能力时（例如你选择获得强韧豁免状态加值后，它转而攻击你的 AC），你可以用一个自由动作更换所选的防御，使其匹配当前来袭的攻击。更换一次防御类型后，在此次定向守护持续期间，你无法再次更换。</p><hr /><p><strong>升阶（5环）</strong> 每种结果给予的状态加值增加 1（包括大成功时也给予 +1 状态加值）。</p>"
+            }
+          }
+        }
       }
     }
   ],

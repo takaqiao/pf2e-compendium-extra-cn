@@ -7,6 +7,9 @@ const byId = {
   '6SW915z6VBxcBUUF': ['Damaged Shake', '受伤震动', FRAMEWORK],
   aggumzuuzp85Pz16: ['Fireball', '火球术', FRAMEWORK],
   KlN1gwp9NN7DSxmW: ['Handler: Attack Roll', '处理攻击检定', TROVE],
+  ziN4nTWUHjCv9tn0: ['Handler: Attack Roll', '处理攻击检定', TROVE],
+  tz4iXaZWW4zGNqj6: ['Critical Hit', '重击', TROVE],
+  ZyJnR8lWbwgC4Bfo: ['Balance', '保持平衡', TROVE],
   ZMIL56jdqhOX8Fog: ['Identify Magic', '辨识魔法', TROVE],
   d3hjyhbyONclPT6X: ['Treat Wounds', '治疗伤势', TROVE],
   LITKMb5ug2jNsJJ8: ['Share Rage', '分享狂暴', TROVE],
@@ -245,6 +248,15 @@ const triggerNames = {
 
 function translateTroveDialog(dialog, html) {
   if (dialog.title === 'Trigger Animations – New Template') {
+    const help = html.querySelector('.trigger-anims-template .ta-help');
+    replaceText(help, 'Click a suggestion to add or remove it. Comma-separated.', '点击推荐名称即可添加或移除。多个名称用逗号分隔。');
+    replaceText(help, 'marks names from other modules.', '表示该名称来自其他模组。');
+    for (const chip of html.querySelectorAll('.trigger-anims-template .ta-chip[data-tooltip-html]')) {
+      const source = '<em>Suggested by Trigger Animations Trove</em>';
+      if (chip.dataset.tooltipHtml.endsWith(source)) {
+        chip.dataset.tooltipHtml = chip.dataset.tooltipHtml.slice(0, -source.length) + '<em>推荐来源为 Trigger Animations Trove</em>';
+      }
+    }
     for (const option of html.querySelectorAll('.trigger-anims-template select[name="template"] option')) {
       const row = templates[option.value];
       if (!row) continue;

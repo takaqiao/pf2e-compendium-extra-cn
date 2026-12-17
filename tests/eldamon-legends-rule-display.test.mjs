@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {installEldamonRuleDisplay} from '../scripts/eldamon-legends-rule-display-core.mjs';
+import {ELDAMON_RULE_DISPLAY_BINDINGS} from '../scripts/eldamon-legends-rule-display-data.mjs';
+import {installStrikeRuleSlug} from '../scripts/npc-english-slug-core.mjs';
 
 const clone = structuredClone;
 const slug = text => text.toLowerCase().replaceAll(' ', '-');
@@ -96,6 +98,42 @@ function host(kind = 'Strike', raw = kind === 'Strike' ? strikeSource : modifier
     prepare() {item.prepareRuleElements(); rule.beforePrepareData(); return this.factory()();},
   };
 }
+
+test('Flikt keeps its English strike slug when the NPC adapter installs at i18nInit', async () => {
+  const binding = ELDAMON_RULE_DISPLAY_BINDINGS.find(row => row.itemSlug === 'flikt');
+  const h = host('Strike', binding.rule);
+  h.installation.dispose();
+  h.item._source._stats.compendiumSource = binding.sourceId;
+  h.item.system.slug = h.item._source.system.slug = binding.itemSlug;
+  h.item._source.system.rules = Array(binding.ruleIndex).fill(null).concat(clone(binding.rule));
+  h.rule.sourceIndex = binding.ruleIndex;
+  const hooks = {init: [], i18nInit: []};
+  const globals = {Hooks: globalThis.Hooks, game: globalThis.game, CONFIG: globalThis.CONFIG};
+  let dispose;
+  try {
+    globalThis.Hooks = {once: (event, fn) => hooks[event].push(fn)};
+    globalThis.game = {system: {id: 'pf2e'}, i18n: {lang: 'cn'}, modules: {get: () => ({active: true})},
+      pf2e: {RuleElements: {all: h.classes}}};
+    globalThis.CONFIG = {Item: {documentClass: h.Item}};
+    await import('../scripts/eldamon-legends-rule-display.mjs');
+    Hooks.once('i18nInit', () => {
+      dispose = installStrikeRuleSlug({StrikeClass: h.classes.Strike, sluggify: slug, isEnabled: () => true,
+        englishText: () => null});
+    });
+    hooks.init.forEach(fn => fn());
+    hooks.i18nInit.forEach(fn => fn());
+    const weapon = h.prepare();
+    assert.equal(weapon.name, '水晶');
+    assert.equal(weapon._source.name, 'Crystal');
+    assert.equal(weapon.system.slug, 'crystal');
+  } finally {
+    dispose?.();
+    for (const [name, value] of Object.entries(globals)) {
+      if (value === undefined) delete globalThis[name];
+      else globalThis[name] = value;
+    }
+  }
+});
 
 test('unrelated receiver rules retain the exact native beforePrepareData method', () => {
   const h = host('FlatModifier');

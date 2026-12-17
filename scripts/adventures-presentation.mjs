@@ -66,8 +66,18 @@ export function journeySegmentTooltip(segment, rows) {
   const before = parts.join(', ');
   const after = [segment.label, segment.start && text('Start'), segment.end && text('End')].filter(Boolean).join(', ');
   if (segment.tooltip === before) return after;
+  if (typeof segment.tooltip !== 'string') return segment.tooltip;
+  const state = /(?:^| )\((Resolved(?:, Inaccessible)?|Inaccessible)\)$/.exec(segment.tooltip);
+  if (state && state.index >= before.length) {
+    const labels = state[1].split(', ');
+    if ((labels.includes('Resolved') && !segment.worn)
+        || (labels.includes('Inaccessible') && (segment.current || segment.reachable !== false))) return segment.tooltip;
+    const core = segment.tooltip.slice(0, state.index);
+    const translated = journeySegmentTooltip({...segment, tooltip: core}, rows);
+    return [translated, `（${labels.map(text).join('，')}）`].filter(Boolean).join(' ');
+  }
   const prefix = before ? `${before} — ` : '';
-  if (typeof segment.tooltip !== 'string' || !segment.tooltip.startsWith(prefix)) return segment.tooltip;
+  if (!segment.tooltip.startsWith(prefix)) return segment.tooltip;
   const event = segment.tooltip.slice(prefix.length);
   const match = /^(Danger|Inclemency|Navigation|Discovery|Abundance|Special|Peaceful|Missing event|Rolled on the events table)(: [\s\S]*)?$/.exec(event);
   if (!match) return segment.tooltip;
@@ -87,7 +97,7 @@ const journeySelectors = [
   '.journey-row > strong', '.journey-company h4', '.journey-inclemencies h4',
   '.journey-company-actions button', '.journey-delete', '.journey-primary', '.journey-speed > span',
   '.journey-fatigued', '.journey-hint', '.journey-location', '.journey-count', '.journey-cost',
-  '.journey-pool-kind', '.journey-missing', '.journey-traits .tag', '.journey-table-row > span',
+  '.journey-pool-kind', '.journey-missing', '.journey-traits .tag', '.journey-table-row > span', '.journey-kind',
 ].join(',');
 const creatureSelectors = [
   '.creaturedex-known th', '.creaturedex-note', '.creaturedex-warning', '.creaturedex-hint',
@@ -279,6 +289,9 @@ export function createAdventuresPresentation({game, data, fromUuid = globalThis.
       : '.creaturedex-known [aria-label],.creaturedex-known [data-tooltip],.creaturedex-count,.creaturedex-characters,.creaturedex-field button,.creaturedex-choice';
     for (const el of root.querySelectorAll(attrs)) present(el, surface, {content: false});
     if (surface === 'journey') {
+      for (const el of root.querySelectorAll('.journey-kind a[data-link][data-hash],.svelte-flow__edge[data-tooltip="One-way path"]')) {
+        present(el, surface, {content: false});
+      }
       const segments = app.$state?.map?.segments ?? app.$state?.edit?.path?.map?.segments ?? [];
       for (const element of root.querySelectorAll('.svelte-flow__node[data-id] > .journey-segment')) {
         const segment = segments.find(segment => segment.id === element.parentElement.dataset.id);

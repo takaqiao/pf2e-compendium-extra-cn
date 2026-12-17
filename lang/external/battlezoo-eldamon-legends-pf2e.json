@@ -294,6 +294,28 @@
           "One": "当你以木元素威能播种时，可以额外在一个与你已播种空间相邻的空间内播种。",
           "Two": "当你以木元素威能播种时，可以额外在两个与你已播种空间相邻的空间内播种。"
         }
+      },
+      "BlizzardScepter": {
+        "Greater": "只要该冰威能通常会造成冻结，即使敌人对抗它的豁免成功或你的攻击检定失败，此效果也会生效。",
+        "Major": "你使用的涉及豁免和攻击检定的冰威能只要造成伤害，就会使未冻结的敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}，即使这些威能通常不会造成冻结（每个威能对每个敌人仍至多生效一次）。此外，若你的冰威能造成重击或敌人豁免大失败，权杖使冻结值额外增加2而非1。",
+        "Supreme": {
+          "Major": "你使用的涉及豁免和攻击检定的冰威能只要造成伤害，就会使敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}，即使这些威能通常不会造成冻结（每个威能对每个敌人仍至多生效一次）。此外，若你的冰威能造成重击或敌人豁免大失败，权杖使冻结值额外增加2而非1。",
+          "Standard": "当敌人对抗你的冰威能时豁免失败，或你用冰威能命中敌人时，该敌人的@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。"
+        },
+        "Standard": "当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。"
+      },
+      "EternalSnowflakeNexus": {
+        "IceEldamon": {
+          "Greater": "只要该威能通常会造成冻结，即使敌人豁免成功或你的攻击检定失败，你也会使其冻结值增加1。",
+          "Major": "若你的冰威能造成重击或敌人对抗该威能的豁免大失败，冻结值改为增加2而非1。",
+          "Standard": "当未处于@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结}状态的敌人对抗你的冰威能时豁免失败，或你用冰威能命中未冻结的敌人时，该敌人的冻结值比平常多增加1。每次使用威能时，此效果对每个敌人仅生效一次，即使该威能多次影响同一个敌人也是如此。"
+        },
+        "NonIceEldamon": {
+          "Four": "若你在刷新后使用威能，被你命中或豁免失败的敌人会陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。若该威能造成火焰伤害，此效果不生效。若你刷新后使用的第一个威能造成重击或使敌人豁免大失败，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结4}。若该威能普通命中或敌人豁免普通失败，则陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}。",
+          "One": "若你在刷新后使用威能，被你命中或豁免失败的敌人会陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。若该威能造成火焰伤害，此效果不生效。",
+          "Three": "若你在刷新后使用威能，被你命中或豁免失败的敌人会陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。若该威能造成火焰伤害，此效果不生效。若你刷新后使用的第一个威能造成重击或使敌人豁免大失败，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结3}。",
+          "Two": "若你在刷新后使用威能，被你命中或豁免失败的敌人会陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结1}。若该威能造成火焰伤害，此效果不生效。若你刷新后使用的第一个威能造成重击或使敌人豁免大失败，该敌人陷入@UUID[Compendium.battlezoo-eldamon-legends-pf2e.pf2e-effects.Item.OyojvmEKkLrUxX1W]{冻结2}。"
+        }
       }
     },
     "Evolution": {
@@ -361,7 +383,8 @@
         "Water": "准备了多少只水元素爱达梦？",
         "Earth": "准备了多少只土元素爱达梦？",
         "Air": "准备了多少只气元素爱达梦？",
-        "Wood": "准备了多少只木元素爱达梦？"
+        "Wood": "准备了多少只木元素爱达梦？",
+        "Ice": "准备了多少只冰元素爱达梦？"
       }
     },
     "Tides": {
@@ -398,7 +421,8 @@
     },
     "ElementalShield": {
       "WoodToggleLabel": "收割植物以强化元素护盾",
-      "WoodRelabel": "经收割植物强化的元素护盾"
+      "WoodRelabel": "经收割植物强化的元素护盾",
+      "Label": "用一只空手持握元素护盾"
     }
   }
 }

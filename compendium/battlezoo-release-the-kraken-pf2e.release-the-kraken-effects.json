@@ -11,7 +11,7 @@
     },
     "Effect: Demon Soul": {
       "name": "效果：恶魔之魂 Effect: Demon Soul",
-      "description": "<p>辉光恶魔绵羊长大至中型，身体燃起火焰，使其打击额外造成1d6火焰伤害。它的羊毛化为一团浓密呛人的黑烟，使其对所有其他生物处于@Compendium[pf2e.conditionitems.DmAIPqOBomZ7H95W]{隐蔽}状态。最后，辉光恶魔绵羊获得烟雾视觉，使它能看穿烟雾。</p>"
+      "description": "<p>嘲弄化身长大至中型，禁忌知识的碎片涌入它的身体。触及这些碎片会使心智在痛苦中扩张，因此它的打击额外造成1d6心灵伤害。它的羊毛化作一团翻腾的浓密阴影，使它对所有其他生物处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}状态。最后，它获得@UUID[Compendium.battlezoo-release-the-kraken-pf2e.release-the-kraken-actions.Item.rBLOVx0Vxwte8Cvv]{侵入性思绪}反应。</p>"
     },
     "Effect: Supercharge Spell": {
       "name": "效果：法术超载 Effect: Supercharge Spell",

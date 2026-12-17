@@ -204,6 +204,26 @@ export default {
       "selector": ".aspect-preview > h4",
       "source": "Abilities",
       "translation": "能力"
+    },
+    {
+      "selector": ".aspect-fusion > legend",
+      "source": "Fusion",
+      "translation": "融合"
+    },
+    {
+      "selector": ".aspect-fuse-more",
+      "source": "Fuse another aspect",
+      "translation": "再融合一个层面"
+    },
+    {
+      "selector": ".aspect-preview dt",
+      "source": "Lower rank",
+      "translation": "低环施法"
+    },
+    {
+      "selector": ".aspect-fusion > p.hint",
+      "source": "The aspect above is the base aspect. The form uses its base statistics, and gains the skills, senses, defenses, traits, Strikes and abilities of every fused aspect. If the aspects contradict each other, the spell fails at the GM's discretion.",
+      "translation": "上方的层面是基础层面。此形态采用其基础数据，并获得每个融合层面的技能、感官、防御、特征、打击和能力。若各层面相互冲突，主持人可以裁定法术失败。"
     }
   ],
   "messages": [

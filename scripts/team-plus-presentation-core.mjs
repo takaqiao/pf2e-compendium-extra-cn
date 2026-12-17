@@ -67,6 +67,9 @@ export function dynamicCandidate(item,rows,uuid=sourceUuid(item)) {
  const text=item.system?.description?.value;
  if(typeof text!=='string')return null;
  const hash=sha256(text);
+ const id=item.variantId??item.appliedOverlays?.get?.('override');
+ const description=id && row.presentation?.overlays?.[id]?.description;
+ if(description && (hash===description.sha256||hash===description.nativeSha256))return row;
  // Exact per-row fingerprints of the description text; this content match is the version check.
  return hash===row.sha256||hash===row.nativeSha256?row:null;
 }

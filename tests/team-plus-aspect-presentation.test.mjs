@@ -3,6 +3,15 @@ import test from 'node:test';
 import {aspectText, isAspectConfigurator, presentAspectPreset} from '../scripts/team-plus-aspect-presentation.mjs';
 import {translateAspectCommand} from '../scripts/team-plus-aspect-macros.mjs';
 
+test('Fusion choices and lower rank preview retain spell labels, counts and modifiers', () => {
+  assert.equal(aspectText('fused', 'Fused aspect 2'), '融合层面 2');
+  assert.equal(aspectText('source', 'Dragon (other spell)'), 'Dragon（其他法术）');
+  assert.equal(aspectText('changed', 'was fused with another aspect'), '原先与另一个层面融合');
+  assert.equal(aspectText('fusion-tooltip', 'No uses of Fuse Aspects left'), 'Fuse Aspects的使用次数已耗尽。');
+  assert.equal(aspectText('Lower rank', '-2 to AC and checks, counted below'), 'AC 和检定 -2，已计入下方数值');
+  assert.equal(aspectText('Skills', 'Fused aspect 2'), 'Fused aspect 2');
+});
+
 const translations = {
   'trait.animal': '动物', 'trait.minion': '仆从', 'trait.agile': '灵巧',
   'sense.darkvision': '黑暗视觉', 'sense.tremorsense': '震动感知',

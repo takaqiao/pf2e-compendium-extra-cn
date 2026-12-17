@@ -32,6 +32,10 @@ export const GALLERY_LABELS = new Map([
   ['Cactiny', '小仙掌'], ['Cactician', '仙掌谋士'], ['Cactitan', '仙掌泰坦'],
   ['Mushrunt', '菇仔'], ['Mushroar', '吼菇'], ['Mushrumble', '轰隆菇'],
   ['Mindragora', '小曼德拉'], ['Maxdragora', '大曼德拉'], ['Allraune', '阿尔劳娜'],
+  ['Flikt', '雪花仔'], ['Reflaket', '映雪花'], ['Refractal', '幻晶雪花'],
+  ['Lemini', '小旅鼠'], ['Lemmice', '冰旅鼠'], ['Dilemmice', '两难旅鼠'],
+  ['Poly', '小极熊'], ['Polarctic', '北极熊'], ['Thalarctic', '极海熊'],
+  ['Tinyma', '雪怪仔'], ['Chutier', '雪怪将'], ['Nyalmogul', '雪怪王'],
 ]);
 
 export const GALLERY_SOURCES = new Map([
@@ -40,6 +44,7 @@ export const GALLERY_SOURCES = new Map([
   ['Eldamon Legends: Fire', '爱达梦传奇：火焰'],
   ['Eldamon Legends: Water', '爱达梦传奇：水'],
   ['Eldamon Legends: Wood', '爱达梦传奇：木'],
+  ['Eldamon Legends: Ice', '爱达梦传奇：冰'],
 ]);
 
 export function installEldamonGalleryDisplay({hooks, getGame}) {

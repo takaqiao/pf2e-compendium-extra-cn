@@ -71,6 +71,16 @@ test('display supports both source systems and the existing Chinese locale alias
   }
 });
 
+test('Journey map status belongs to the segment, not its chosen name', () => {
+  const section = {label: 'Gate (Resolved)', worn: true, reachable: false, current: false};
+  const tooltip = 'Gate (Resolved) — Danger: Gate (Resolved, Inaccessible)';
+  assert.equal(presentation.journeySegmentTooltip({...section, tooltip}, data.ui), 'Gate (Resolved) — 险情: Gate （已解决，无法抵达）');
+  assert.equal(presentation.journeySegmentTooltip({...section, tooltip: section.label}, data.ui), section.label);
+  assert.equal(presentation.journeySegmentTooltip({...section, tooltip, reachable: true}, data.ui), tooltip);
+  assert.equal(adventuresText('Inclemency rules', 'journey', data.ui), '恶劣环境规则');
+  assert.equal(adventuresText('One-way path', 'journey', data.ui), '单向路线');
+});
+
 test('map tooltip translation preserves custom segment names and event notes', () => {
   const rows = ['Start', 'End', 'Danger', 'Peaceful', 'Rolled on the events table'].map((source, index) =>
     ({surface: 'journey', source, after: ['起点', '终点', '险情', '平静', '由事件表掷骰决定'][index]}));
