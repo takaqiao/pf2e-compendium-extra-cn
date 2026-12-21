@@ -1,0 +1,29 @@
+{
+  "entries": {
+    "UANazM5XMYdMkVtX": {
+      "name": "灵敏形态 Nimble Form (CC)",
+      "description": "<p>你的幻灵进化出无比优雅的身姿。幻灵使用灵巧无武装攻击时，你的多重攻击减值在第二次攻击时变为–3，后续攻击时变为–6（原为–4和–8）。</p>"
+    },
+    "val0CdVJxuHkpgFG": {
+      "ruleText": [
+        {
+          "path": [
+            "rules",
+            3,
+            "prompt"
+          ],
+          "source": "PF2E.SpecificRule.Prompt.Attack",
+          "translation": "选择一项无武装攻击。"
+        }
+      ],
+      "name": "能量之心 Energy Heart (CC)",
+      "description": "<p>能量鼓动着幻灵的心脏。</p>\n<p>选择除力场外的一种能量伤害类型。幻灵的一项无武装攻击的伤害类型变为所选类型，并获得该类型的抗力，数值等于你等级的一半（最低为1）。</p>"
+    }
+  },
+  "mapping": {
+    "ruleText": {
+      "path": "system",
+      "converter": "adventures-item-text"
+    }
+  }
+}

@@ -8,12 +8,13 @@ const EXTRA_ID = 'pf2e-compendium-extra-cn';
 const NAMESPACES = {
   '3ds-atlas': 'ATLAS', 'eskie-macros': 'EMP',
   sundry: 'sundry', 'cinematic-cut-ins': 'CINEMATIC', 'pf2e-trigger-trove': 'TRIGGERTROVE',
-  'visual-novel-maker': 'FI',
+  'visual-novel-maker': 'FI', 'pf2e-alchemist-remaster-ducttape': 'ardt',
 };
 const MODULES = [
   ...Object.keys(NAMESPACES),
   'bbmm', 'pf2e-dailies', 'pf2e-runesmith-assistant', 'pf2e-summons-assistant',
   'pf2e-trigger-animations-trove', 'trigger-animations',
+  'pf2e-unified-spellbook', 'tokenizer-2',
 ];
 const languagePath = module => new URL(`../lang/external/${module}.json`, import.meta.url).href;
 const hooks = new Map();

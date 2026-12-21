@@ -1,6 +1,7 @@
 import './scripts/stealthy-i18n.mjs';
 import './scripts/stylish-shop-i18n.mjs';
 import './scripts/module-language-files.mjs';
+import './scripts/unified-spellbook-area.mjs';
 import './scripts/calendaria-i18n.mjs';
 import './scripts/eskie-autorec-display.mjs';
 import './scripts/trigger-animations-display.mjs';

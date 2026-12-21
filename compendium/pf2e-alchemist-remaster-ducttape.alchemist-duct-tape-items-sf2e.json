@@ -1,0 +1,9 @@
+{
+  "label": "炼金术士助手物品（SF2e）",
+  "entries": {
+    "htVOAKfVmVYafFrQ": {
+      "name": "效果：凝血免疫 Effect: Coagulant Immunity",
+      "description": "<p>你免疫带有<em data-start=\"863\" data-end=\"874\">凝血</em>特征的炼金物品所提供的生命值治疗。这些物品的其他效果仍然生效。持续时间为10分钟。</p>"
+    }
+  }
+}

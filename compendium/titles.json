@@ -7937,6 +7937,18 @@
       "cu825MCImBiSaJTQ": "憎恨魔窟 Abomination Vaults"
     }
   },
+  "pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-items": {
+    "folders": {},
+    "titles": {
+      "htVOAKfVmVYafFrQ": "效果：凝血免疫 Effect: Coagulant Immunity"
+    }
+  },
+  "pf2e-alchemist-remaster-ducttape.alchemist-duct-tape-items-sf2e": {
+    "folders": {},
+    "titles": {
+      "htVOAKfVmVYafFrQ": "效果：凝血免疫 Effect: Coagulant Immunity"
+    }
+  },
   "pf2e-animal-companions.AC-Advanced-Maneuvers": {
     "folders": {},
     "titles": {
@@ -7953,12 +7965,38 @@
       "gwHzSEKRGcKrHsqS": "独角兽 Unicorn"
     }
   },
+  "pf2e-animal-companions.AC-Evolution-Feats": {
+    "folders": {},
+    "titles": {
+      "UANazM5XMYdMkVtX": "灵敏形态 Nimble Form (CC)",
+      "val0CdVJxuHkpgFG": "能量之心 Energy Heart (CC)"
+    }
+  },
+  "pf2e-animal-companions.AC-Features": {
+    "folders": {},
+    "titles": {
+      "I8fG26JJS29ZYwfZ": "龙息 Dragon Breath"
+    }
+  },
   "pf2e-animal-companions.AC-Support": {
     "folders": {},
     "titles": {
       "4LPBQsUeZTE3j0de": "独角兽-支援增益 Unicorn Support Benefit",
       "d21ssjt6AbL2guYQ": "犬妖精-支援增益 Cu Sith Support Benefit",
       "hop7JzPCldVWav0R": "巨蜻蜓-支援增益 Giant Dragonfly Support Benefit"
+    }
+  },
+  "pf2e-animal-companions.sf-AC-Evolution-Feats": {
+    "folders": {},
+    "titles": {
+      "UANazM5XMYdMkVtX": "灵敏形态 Nimble Form (CC)",
+      "val0CdVJxuHkpgFG": "能量之心 Energy Heart (CC)"
+    }
+  },
+  "pf2e-animal-companions.sf-AC-Features": {
+    "folders": {},
+    "titles": {
+      "I8fG26JJS29ZYwfZ": "龙息 Dragon Breath"
     }
   },
   "pf2e-bastion-of-blasphemies.bastion-of-blasphemies": {
